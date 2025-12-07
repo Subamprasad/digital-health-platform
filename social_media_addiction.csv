@@ -1,0 +1,2001 @@
+Student_ID,Age,Gender,Academic_Level,Country,Most_Used_Platform,Relationship_Status,Avg_Daily_Usage_Hours,Sleep_Hours_Per_Night,Addicted_Score,Mental_Health_Score,Conflicts_Over_Social_Media,Affects_Academic_Performance
+1001,24,Female,Undergraduate,France,TikTok,Married,3.3,6.9,2,9,6,No
+1002,21,Female,Graduate,Canada,TikTok,Married,11.6,7.1,5,8,9,Yes
+1003,28,Male,Undergraduate,Canada,TikTok,Married,6.9,6.9,4,5,7,Yes
+1004,25,Non-binary,Undergraduate,India,TikTok,In a Relationship,7.9,7.6,3,9,4,Yes
+1005,22,Non-binary,Graduate,Australia,LinkedIn,Married,9.7,7.0,3,8,4,Yes
+1006,24,Female,Graduate,Brazil,Instagram,In a Relationship,8.1,8.2,3,6,3,Yes
+1007,27,Male,Graduate,France,Snapchat,Divorced,7.3,7.2,3,7,5,Yes
+1008,20,Female,Graduate,France,Facebook,Married,10.4,7.0,3,5,4,Yes
+1009,24,Male,Undergraduate,Germany,Twitter,Divorced,5.8,7.1,3,8,5,Yes
+1010,28,Male,Undergraduate,UK,Facebook,Single,10.3,6.0,4,7,4,Yes
+1011,28,Male,Graduate,Australia,Facebook,Married,7.5,7.4,3,10,9,Yes
+1012,25,Male,Undergraduate,USA,Twitter,Single,6.6,8.5,3,7,2,Yes
+1013,22,Female,Undergraduate,France,LinkedIn,Single,6.9,6.3,3,6,3,Yes
+1014,21,Female,Undergraduate,Japan,Instagram,Single,9.5,6.3,4,5,5,Yes
+1015,25,Female,Undergraduate,USA,Twitter,Divorced,8.0,6.8,2,8,3,Yes
+1016,25,Male,Graduate,India,Instagram,In a Relationship,5.5,7.9,2,6,6,Yes
+1017,20,Male,Undergraduate,UK,LinkedIn,Divorced,8.4,7.1,4,7,2,Yes
+1018,23,Male,Undergraduate,UK,Facebook,Divorced,7.4,7.8,3,6,4,Yes
+1019,22,Non-binary,Undergraduate,Brazil,Instagram,Single,11.7,8.2,3,7,4,Yes
+1020,19,Male,Undergraduate,France,LinkedIn,Married,10.1,5.8,3,8,7,Yes
+1021,25,Female,Undergraduate,Germany,LinkedIn,In a Relationship,11.7,6.9,3,5,5,Yes
+1022,29,Female,Undergraduate,China,Snapchat,Single,6.4,7.4,2,8,5,Yes
+1023,23,Male,Graduate,China,Twitter,In a Relationship,8.4,6.8,4,6,5,Yes
+1024,19,Female,Undergraduate,Canada,Snapchat,Divorced,10.6,7.0,4,6,7,Yes
+1025,29,Female,Undergraduate,Japan,Facebook,In a Relationship,9.0,6.4,4,4,5,Yes
+1026,22,Female,High School,USA,Twitter,In a Relationship,10.6,6.7,4,7,7,Yes
+1027,18,Female,Undergraduate,India,Facebook,Married,8.2,5.5,3,6,8,Yes
+1028,29,Male,Undergraduate,Canada,Snapchat,Single,6.1,6.5,3,7,1,Yes
+1029,27,Male,Graduate,UK,LinkedIn,In a Relationship,7.5,7.9,3,8,4,Yes
+1030,23,Female,Undergraduate,USA,Facebook,In a Relationship,12.0,7.2,5,3,10,Yes
+1031,29,Female,Graduate,Australia,Twitter,Divorced,5.8,7.4,3,7,6,Yes
+1032,26,Male,Undergraduate,France,Twitter,Divorced,7.3,6.5,3,7,4,Yes
+1033,18,Female,Undergraduate,India,Facebook,In a Relationship,11.5,7.1,4,6,6,Yes
+1034,28,Female,Undergraduate,Australia,Twitter,Single,9.4,7.8,4,10,4,Yes
+1035,28,Female,Graduate,Germany,LinkedIn,In a Relationship,9.1,6.2,3,8,10,Yes
+1036,27,Male,Undergraduate,France,LinkedIn,In a Relationship,8.4,5.3,3,6,4,Yes
+1037,29,Female,Undergraduate,USA,Twitter,Married,5.7,7.6,3,7,6,Yes
+1038,29,Female,Undergraduate,France,Facebook,Single,6.4,8.0,2,7,3,Yes
+1039,20,Male,Undergraduate,Canada,Snapchat,Married,11.9,6.8,4,7,6,Yes
+1040,29,Male,Undergraduate,Brazil,Twitter,Single,9.3,8.2,4,7,4,Yes
+1041,24,Non-binary,Undergraduate,Canada,Twitter,Single,6.1,8.7,3,10,0,Yes
+1042,21,Male,Undergraduate,Germany,Twitter,Single,11.1,6.0,5,6,6,Yes
+1043,26,Female,Undergraduate,Japan,Twitter,Married,11.0,6.5,4,6,8,Yes
+1044,20,Female,Undergraduate,Australia,Facebook,Married,9.7,6.0,4,9,4,Yes
+1045,22,Male,Graduate,Canada,Snapchat,Married,10.1,5.5,4,4,8,Yes
+1046,20,Female,Graduate,Brazil,Snapchat,Divorced,11.6,5.3,4,8,4,Yes
+1047,24,Male,Graduate,Japan,Instagram,Married,7.4,7.6,3,9,4,Yes
+1048,22,Female,Undergraduate,Canada,Twitter,Divorced,13.9,6.2,5,10,5,Yes
+1049,26,Male,High School,UK,Twitter,Divorced,10.8,7.3,3,5,7,Yes
+1050,24,Female,Undergraduate,Brazil,Instagram,Divorced,9.8,9.1,3,10,2,Yes
+1051,19,Male,Undergraduate,Australia,Snapchat,In a Relationship,9.7,7.0,4,7,4,Yes
+1052,21,Male,Undergraduate,India,TikTok,In a Relationship,10.4,5.7,4,5,6,Yes
+1053,26,Non-binary,High School,China,LinkedIn,In a Relationship,5.3,8.2,3,9,4,Yes
+1054,29,Male,Undergraduate,Japan,TikTok,Divorced,12.0,5.4,4,5,7,Yes
+1055,19,Female,High School,UK,Snapchat,Divorced,12.1,7.9,4,5,6,Yes
+1056,27,Male,Graduate,India,Twitter,Single,11.1,4.4,5,5,5,Yes
+1057,26,Female,Undergraduate,USA,TikTok,Divorced,8.5,6.2,3,7,1,Yes
+1058,27,Male,Undergraduate,Brazil,Facebook,In a Relationship,7.5,7.5,4,7,5,Yes
+1059,22,Non-binary,High School,UK,Facebook,Divorced,7.9,8.0,3,8,0,Yes
+1060,19,Male,Undergraduate,France,Instagram,Divorced,11.4,5.6,4,5,6,Yes
+1061,21,Male,Undergraduate,USA,Snapchat,Single,8.4,5.9,3,7,6,Yes
+1062,29,Male,Graduate,USA,Snapchat,Divorced,7.4,7.0,3,8,2,Yes
+1063,29,Male,Graduate,Japan,TikTok,Married,8.9,8.6,3,8,7,Yes
+1064,24,Female,Undergraduate,Brazil,Twitter,Single,7.5,5.3,3,4,3,Yes
+1065,29,Male,Graduate,UK,Snapchat,Divorced,9.9,6.2,3,8,7,Yes
+1066,25,Female,PhD,Germany,TikTok,Divorced,8.6,7.0,4,6,5,Yes
+1067,20,Male,Graduate,UK,TikTok,Single,6.6,6.2,3,7,1,Yes
+1068,18,Male,Graduate,Canada,LinkedIn,Divorced,8.7,5.9,4,5,7,Yes
+1069,21,Female,Undergraduate,USA,LinkedIn,In a Relationship,12.0,6.0,4,6,10,Yes
+1070,19,Female,Undergraduate,Australia,Snapchat,Married,7.9,7.1,3,7,5,Yes
+1071,25,Male,High School,USA,TikTok,Married,10.4,6.2,3,7,8,Yes
+1072,21,Male,High School,USA,Instagram,In a Relationship,9.6,8.0,3,7,8,Yes
+1073,19,Male,PhD,China,Instagram,Divorced,9.5,7.2,4,6,4,Yes
+1074,23,Female,Undergraduate,France,LinkedIn,Divorced,14.0,6.3,5,2,7,Yes
+1075,23,Female,Graduate,Germany,Snapchat,Married,6.4,8.1,3,9,6,Yes
+1076,27,Male,Graduate,India,Twitter,Divorced,6.7,7.4,3,8,2,Yes
+1077,21,Female,Graduate,India,Instagram,Married,9.4,6.1,4,8,9,Yes
+1078,23,Female,PhD,France,Instagram,Married,13.8,5.7,4,4,5,Yes
+1079,19,Female,Undergraduate,USA,LinkedIn,In a Relationship,9.8,5.4,3,6,8,Yes
+1080,27,Female,High School,India,LinkedIn,Married,8.7,8.7,3,7,4,Yes
+1081,29,Male,Undergraduate,Brazil,Snapchat,Divorced,7.1,7.9,3,7,3,Yes
+1082,19,Male,Undergraduate,Germany,LinkedIn,Divorced,10.5,3.9,4,4,2,Yes
+1083,27,Male,High School,India,Facebook,Single,7.7,8.2,2,9,1,Yes
+1084,21,Male,Undergraduate,France,TikTok,Divorced,10.8,4.9,4,5,5,Yes
+1085,25,Female,Graduate,Canada,Instagram,Single,10.1,7.0,4,6,5,Yes
+1086,24,Female,Undergraduate,India,Facebook,Married,8.3,4.6,4,6,8,Yes
+1087,29,Male,Undergraduate,Germany,Twitter,Divorced,5.5,6.7,2,8,2,Yes
+1088,26,Male,Undergraduate,Japan,Facebook,In a Relationship,8.6,8.1,3,9,8,Yes
+1089,25,Male,Undergraduate,Japan,Snapchat,In a Relationship,11.4,7.7,4,5,8,Yes
+1090,22,Female,High School,Brazil,Twitter,In a Relationship,7.5,7.2,3,7,7,Yes
+1091,19,Male,Graduate,UK,Twitter,Married,10.5,7.2,4,7,5,Yes
+1092,22,Female,Undergraduate,UK,LinkedIn,Married,6.8,5.6,3,4,6,Yes
+1093,25,Male,Graduate,India,Facebook,Single,6.5,7.6,3,8,4,Yes
+1094,27,Male,High School,Australia,Snapchat,In a Relationship,10.8,7.2,4,8,6,Yes
+1095,26,Non-binary,Graduate,Canada,Instagram,Single,9.8,9.1,4,7,6,Yes
+1096,29,Non-binary,Undergraduate,France,LinkedIn,Single,8.5,6.1,4,5,5,Yes
+1097,29,Male,Undergraduate,Canada,Facebook,Divorced,3.2,7.5,2,9,1,No
+1098,29,Female,Undergraduate,Japan,Instagram,Divorced,6.7,7.1,3,8,5,Yes
+1099,26,Female,Graduate,India,Facebook,In a Relationship,9.6,7.3,4,9,2,Yes
+1100,18,Female,Undergraduate,Germany,LinkedIn,Married,7.1,7.8,2,8,2,Yes
+1101,26,Male,Undergraduate,France,Instagram,Divorced,7.7,7.9,3,6,2,Yes
+1102,24,Female,PhD,Canada,LinkedIn,Married,10.3,7.4,3,5,8,Yes
+1103,26,Female,Graduate,Germany,Facebook,Single,5.4,5.7,2,9,1,Yes
+1104,25,Female,Undergraduate,France,Twitter,Single,5.2,4.6,3,7,0,Yes
+1105,18,Male,Graduate,Canada,TikTok,Single,7.0,6.4,3,7,3,Yes
+1106,29,Male,Undergraduate,Brazil,Twitter,Single,8.5,6.7,2,7,4,Yes
+1107,25,Male,Undergraduate,Japan,LinkedIn,In a Relationship,7.5,6.3,2,8,4,Yes
+1108,25,Female,Undergraduate,USA,LinkedIn,Single,10.4,6.0,4,6,3,Yes
+1109,28,Male,Graduate,France,LinkedIn,Divorced,8.2,6.4,3,4,4,Yes
+1110,20,Female,Graduate,Japan,Instagram,Single,13.4,6.6,5,7,8,Yes
+1111,18,Non-binary,Undergraduate,China,Snapchat,Married,7.5,5.8,2,9,3,Yes
+1112,25,Male,Undergraduate,Australia,LinkedIn,Divorced,9.3,6.5,4,9,8,Yes
+1113,20,Female,Undergraduate,India,Twitter,Married,8.0,6.7,3,9,5,Yes
+1114,20,Male,PhD,China,TikTok,Married,10.8,6.9,3,8,6,Yes
+1115,18,Female,PhD,Germany,LinkedIn,In a Relationship,10.2,7.6,4,6,7,Yes
+1116,28,Male,Undergraduate,France,LinkedIn,In a Relationship,6.0,8.8,4,9,5,Yes
+1117,22,Female,Graduate,India,LinkedIn,Married,8.9,5.9,3,8,2,Yes
+1118,27,Female,Graduate,India,Instagram,Married,8.3,4.8,3,3,6,Yes
+1119,24,Female,Undergraduate,China,LinkedIn,Single,7.6,6.6,4,7,5,Yes
+1120,27,Female,High School,China,Twitter,Divorced,9.7,5.0,3,3,7,Yes
+1121,26,Female,Undergraduate,USA,Facebook,Single,6.3,9.8,2,9,3,No
+1122,29,Female,Undergraduate,Canada,Snapchat,In a Relationship,12.0,5.3,3,7,7,Yes
+1123,24,Female,Undergraduate,France,LinkedIn,In a Relationship,10.7,7.0,4,6,9,Yes
+1124,26,Female,Undergraduate,Japan,Instagram,Single,9.1,7.6,3,6,8,Yes
+1125,25,Male,Graduate,UK,Twitter,Divorced,14.3,6.2,4,5,7,Yes
+1126,29,Female,Undergraduate,France,LinkedIn,Married,7.2,9.0,2,9,5,Yes
+1127,19,Female,Undergraduate,France,Instagram,Single,11.0,6.1,4,6,8,Yes
+1128,18,Female,Undergraduate,France,Facebook,In a Relationship,10.4,5.6,3,4,5,Yes
+1129,24,Male,Undergraduate,India,TikTok,Divorced,10.4,5.6,3,6,5,Yes
+1130,24,Female,Undergraduate,Germany,LinkedIn,In a Relationship,11.8,7.0,3,6,13,Yes
+1131,25,Male,Undergraduate,India,Twitter,Divorced,9.7,6.4,4,8,6,Yes
+1132,22,Female,Undergraduate,Germany,Instagram,Divorced,11.3,5.4,4,5,7,Yes
+1133,20,Male,Undergraduate,China,Instagram,Divorced,8.5,7.2,3,10,4,Yes
+1134,29,Female,Undergraduate,UK,LinkedIn,Single,7.4,7.6,3,8,5,Yes
+1135,25,Non-binary,Undergraduate,India,Instagram,Single,11.9,6.5,4,5,8,Yes
+1136,23,Male,Graduate,Germany,TikTok,Single,10.2,7.4,4,5,2,Yes
+1137,28,Non-binary,Undergraduate,India,Instagram,Divorced,8.5,6.8,3,6,4,Yes
+1138,20,Male,Undergraduate,Australia,Snapchat,Divorced,8.1,6.2,3,5,5,Yes
+1139,18,Female,Graduate,India,Snapchat,In a Relationship,11.9,7.0,5,6,8,Yes
+1140,20,Female,Undergraduate,UK,Instagram,Married,8.0,5.9,3,9,5,Yes
+1141,22,Female,High School,UK,LinkedIn,Single,7.0,5.8,3,5,6,Yes
+1142,20,Female,Graduate,Germany,Snapchat,Divorced,9.8,7.7,3,5,5,Yes
+1143,18,Female,Undergraduate,Germany,Twitter,In a Relationship,5.2,6.9,1,8,3,Yes
+1144,22,Male,Undergraduate,China,Snapchat,In a Relationship,10.4,8.1,4,5,9,Yes
+1145,27,Male,Graduate,UK,Instagram,In a Relationship,9.0,7.5,4,6,9,Yes
+1146,24,Female,Graduate,UK,LinkedIn,Single,8.1,6.4,4,7,6,Yes
+1147,24,Female,PhD,USA,Facebook,Single,8.3,7.2,3,7,3,Yes
+1148,28,Female,Undergraduate,France,LinkedIn,Married,7.8,9.4,3,9,5,Yes
+1149,26,Female,Undergraduate,Brazil,LinkedIn,In a Relationship,6.8,7.7,3,9,3,Yes
+1150,27,Male,Undergraduate,India,LinkedIn,Single,8.6,7.3,3,9,5,Yes
+1151,27,Female,Undergraduate,Canada,Twitter,In a Relationship,7.7,6.3,3,7,8,Yes
+1152,29,Male,Undergraduate,China,TikTok,Divorced,8.0,8.6,3,10,5,Yes
+1153,20,Female,Undergraduate,France,Instagram,In a Relationship,9.3,7.9,3,7,10,Yes
+1154,24,Male,Graduate,Brazil,TikTok,Married,8.1,6.2,3,7,2,Yes
+1155,18,Male,Undergraduate,USA,Facebook,Single,10.6,8.3,4,8,6,Yes
+1156,21,Male,Undergraduate,Canada,TikTok,Divorced,11.0,6.5,5,6,7,Yes
+1157,21,Male,Undergraduate,Germany,Instagram,Single,8.4,5.9,3,7,3,Yes
+1158,22,Female,High School,UK,Instagram,Divorced,10.0,5.9,4,9,3,Yes
+1159,24,Male,High School,Australia,Facebook,In a Relationship,9.8,7.4,3,8,4,Yes
+1160,24,Male,Undergraduate,China,Instagram,In a Relationship,6.2,6.2,3,7,5,Yes
+1161,28,Male,High School,Japan,Facebook,Married,10.0,5.4,4,9,5,Yes
+1162,21,Male,Undergraduate,UK,Facebook,Married,13.5,5.5,4,4,12,Yes
+1163,24,Male,Graduate,Australia,Instagram,Divorced,8.6,6.4,2,7,5,Yes
+1164,28,Male,Graduate,Brazil,Snapchat,Married,7.7,6.2,3,6,5,Yes
+1165,20,Female,Undergraduate,Germany,Facebook,Married,9.2,6.2,3,7,6,Yes
+1166,23,Female,Undergraduate,Canada,Instagram,Married,10.2,7.4,3,9,9,Yes
+1167,29,Female,Graduate,Brazil,Snapchat,Married,8.8,6.9,3,5,9,Yes
+1168,19,Male,Graduate,UK,Facebook,In a Relationship,6.6,6.5,3,7,3,Yes
+1169,27,Male,Undergraduate,UK,Snapchat,Married,6.5,6.6,2,9,4,Yes
+1170,26,Female,Graduate,Canada,Twitter,In a Relationship,9.4,6.5,3,5,6,Yes
+1171,22,Female,Undergraduate,Japan,LinkedIn,In a Relationship,8.9,6.6,3,7,5,Yes
+1172,23,Male,Graduate,Australia,Twitter,Single,6.7,6.9,2,5,0,Yes
+1173,29,Male,PhD,Brazil,Snapchat,In a Relationship,10.8,7.3,4,7,6,Yes
+1174,29,Male,High School,Germany,Facebook,In a Relationship,6.2,7.3,2,8,4,Yes
+1175,29,Male,Graduate,UK,Instagram,Married,7.9,7.0,4,10,4,Yes
+1176,29,Male,Undergraduate,Brazil,TikTok,In a Relationship,7.5,8.3,2,9,7,Yes
+1177,21,Female,PhD,Japan,Instagram,Divorced,7.2,8.8,3,5,3,Yes
+1178,28,Female,Undergraduate,Brazil,TikTok,Married,8.4,5.5,3,6,7,Yes
+1179,27,Female,Graduate,Canada,TikTok,Married,9.0,5.1,4,7,5,Yes
+1180,24,Female,High School,Germany,Facebook,Married,7.9,6.5,3,6,7,Yes
+1181,29,Female,Undergraduate,USA,Snapchat,Single,7.1,7.7,3,7,4,Yes
+1182,26,Female,High School,Canada,Instagram,Married,9.6,6.9,3,6,6,Yes
+1183,24,Female,PhD,Brazil,Snapchat,In a Relationship,4.8,8.3,2,10,8,Yes
+1184,18,Male,Graduate,USA,Twitter,Divorced,8.3,6.4,3,5,4,Yes
+1185,18,Male,Graduate,UK,Facebook,Married,10.4,4.5,3,4,6,Yes
+1186,26,Male,Graduate,USA,Facebook,Married,7.3,5.5,3,8,6,Yes
+1187,28,Female,High School,Japan,Twitter,Divorced,6.9,7.5,3,7,2,Yes
+1188,26,Female,Undergraduate,India,Instagram,Married,10.2,7.5,3,6,7,Yes
+1189,21,Male,High School,Japan,LinkedIn,Single,8.1,4.9,3,4,8,Yes
+1190,26,Female,Undergraduate,Canada,Twitter,In a Relationship,12.4,7.6,4,7,5,Yes
+1191,20,Male,Undergraduate,India,Instagram,Divorced,6.1,7.5,2,9,2,Yes
+1192,24,Female,Undergraduate,Canada,TikTok,Divorced,4.4,7.3,3,10,2,Yes
+1193,23,Male,Undergraduate,China,Facebook,Single,10.8,5.8,3,5,5,Yes
+1194,25,Male,Undergraduate,Germany,Instagram,In a Relationship,6.6,8.6,2,9,4,Yes
+1195,28,Female,Undergraduate,France,Snapchat,Single,6.1,8.0,3,9,6,Yes
+1196,26,Male,Undergraduate,UK,Snapchat,In a Relationship,10.4,6.9,2,4,6,Yes
+1197,22,Male,PhD,UK,Facebook,Single,8.2,6.0,3,10,5,Yes
+1198,18,Male,Graduate,China,Twitter,Married,11.8,7.8,5,8,7,Yes
+1199,20,Female,PhD,Brazil,LinkedIn,Single,8.4,6.8,4,7,5,Yes
+1200,27,Female,Undergraduate,Australia,Twitter,Divorced,8.9,7.0,4,6,6,Yes
+1201,29,Male,Undergraduate,Canada,Instagram,Divorced,6.8,7.1,2,9,3,Yes
+1202,25,Female,Graduate,France,Twitter,Divorced,6.8,6.2,3,7,2,Yes
+1203,28,Female,Undergraduate,France,Facebook,Single,11.5,6.6,4,7,6,Yes
+1204,23,Male,Undergraduate,Japan,Instagram,Divorced,11.2,7.0,4,5,7,Yes
+1205,25,Male,Undergraduate,Japan,TikTok,Divorced,7.1,6.5,3,6,5,Yes
+1206,26,Male,Undergraduate,Australia,Twitter,Married,8.0,7.0,4,7,7,Yes
+1207,21,Male,Undergraduate,Brazil,Twitter,Married,12.4,6.2,4,5,8,Yes
+1208,18,Female,Undergraduate,China,LinkedIn,In a Relationship,8.0,7.7,2,8,9,Yes
+1209,18,Male,Undergraduate,USA,Instagram,In a Relationship,8.1,6.5,3,9,5,Yes
+1210,27,Female,High School,Japan,Snapchat,In a Relationship,9.1,6.9,3,8,6,Yes
+1211,21,Female,Undergraduate,Brazil,Twitter,Single,13.9,6.4,4,7,11,Yes
+1212,29,Male,Graduate,Germany,Facebook,In a Relationship,7.9,6.5,3,6,6,Yes
+1213,24,Female,Undergraduate,UK,Twitter,Single,10.9,5.5,4,5,7,Yes
+1214,19,Male,Undergraduate,UK,LinkedIn,Single,7.8,6.2,3,8,2,Yes
+1215,20,Non-binary,Graduate,Brazil,TikTok,In a Relationship,10.3,6.9,4,8,9,Yes
+1216,18,Female,Undergraduate,Australia,LinkedIn,In a Relationship,9.3,6.4,2,8,4,Yes
+1217,22,Female,High School,China,Twitter,Single,12.9,5.8,5,4,4,Yes
+1218,18,Female,Undergraduate,France,Snapchat,Married,13.2,6.6,5,4,10,Yes
+1219,25,Male,Undergraduate,Australia,Twitter,Divorced,13.2,7.0,4,6,6,Yes
+1220,18,Female,Undergraduate,Brazil,Instagram,Divorced,8.6,7.9,3,6,4,Yes
+1221,28,Female,Graduate,China,Twitter,Divorced,8.1,6.2,2,7,5,Yes
+1222,18,Female,Undergraduate,China,Snapchat,Married,10.8,7.3,5,8,7,Yes
+1223,19,Female,Undergraduate,Canada,Instagram,Single,8.5,8.8,3,8,2,Yes
+1224,19,Female,Undergraduate,India,Facebook,In a Relationship,10.1,6.6,4,4,6,Yes
+1225,29,Male,Undergraduate,UK,Instagram,Single,9.6,6.5,3,6,3,Yes
+1226,23,Male,Undergraduate,Brazil,LinkedIn,Single,7.9,6.5,2,8,6,Yes
+1227,24,Female,Undergraduate,France,TikTok,In a Relationship,7.4,5.8,3,7,8,Yes
+1228,22,Male,Undergraduate,India,LinkedIn,Married,7.7,7.7,3,8,4,Yes
+1229,18,Female,High School,Germany,Instagram,Divorced,7.3,6.8,2,10,5,Yes
+1230,18,Female,Undergraduate,Japan,Facebook,Divorced,11.7,6.1,4,6,5,Yes
+1231,20,Male,Undergraduate,Canada,Twitter,Single,8.2,7.5,3,8,7,Yes
+1232,19,Male,Graduate,Japan,Instagram,Married,8.2,7.5,3,9,11,Yes
+1233,22,Female,High School,India,LinkedIn,Divorced,10.3,5.9,3,4,7,Yes
+1234,29,Male,Undergraduate,India,Instagram,Married,7.8,6.3,3,6,5,Yes
+1235,27,Female,Undergraduate,Japan,Instagram,In a Relationship,7.1,6.3,2,6,3,Yes
+1236,23,Male,Graduate,France,Instagram,Single,10.6,8.5,3,8,6,Yes
+1237,24,Female,Undergraduate,France,Facebook,Single,7.7,8.3,3,6,4,Yes
+1238,21,Male,Undergraduate,USA,Snapchat,Married,5.0,8.0,2,9,2,Yes
+1239,24,Female,Graduate,Germany,Snapchat,Divorced,11.5,5.9,3,5,6,Yes
+1240,28,Male,Graduate,France,Instagram,Married,6.3,6.8,3,7,9,Yes
+1241,25,Female,Undergraduate,Germany,Facebook,In a Relationship,7.2,7.3,2,9,7,Yes
+1242,28,Male,Undergraduate,Germany,Facebook,Divorced,6.6,9.2,3,7,1,Yes
+1243,18,Female,Graduate,India,Instagram,Divorced,10.1,6.8,3,6,5,Yes
+1244,23,Female,PhD,Germany,LinkedIn,Married,8.5,7.2,3,10,7,Yes
+1245,25,Male,Graduate,Canada,LinkedIn,In a Relationship,10.6,3.9,4,8,8,Yes
+1246,22,Male,Undergraduate,Japan,TikTok,Divorced,12.5,6.4,4,3,3,Yes
+1247,21,Male,Undergraduate,USA,Instagram,Single,8.0,5.4,3,6,4,Yes
+1248,19,Female,Undergraduate,Brazil,TikTok,In a Relationship,7.9,6.3,3,7,6,Yes
+1249,23,Female,Graduate,Australia,LinkedIn,Divorced,8.0,6.8,4,5,4,Yes
+1250,23,Female,Undergraduate,USA,LinkedIn,Married,9.9,6.2,3,9,3,Yes
+1251,28,Male,Undergraduate,Canada,Instagram,Divorced,7.8,6.2,3,7,4,Yes
+1252,18,Male,Graduate,USA,TikTok,Single,9.0,6.0,3,6,6,Yes
+1253,26,Female,Undergraduate,Germany,TikTok,In a Relationship,5.8,6.9,3,8,4,Yes
+1254,29,Female,Graduate,India,Instagram,Divorced,3.4,7.2,2,9,1,Yes
+1255,28,Non-binary,Undergraduate,Australia,TikTok,Single,6.0,7.1,2,6,6,Yes
+1256,23,Male,Undergraduate,France,Twitter,Divorced,11.5,6.2,4,8,5,Yes
+1257,20,Female,Undergraduate,India,LinkedIn,Divorced,10.5,7.7,4,7,5,Yes
+1258,21,Male,Graduate,Germany,Snapchat,In a Relationship,9.0,4.6,3,8,3,Yes
+1259,29,Male,Undergraduate,Germany,Facebook,Married,9.3,6.8,4,6,5,Yes
+1260,28,Female,Undergraduate,Australia,TikTok,Married,5.4,7.3,2,5,9,No
+1261,21,Female,PhD,Australia,TikTok,Single,9.5,6.4,4,9,8,Yes
+1262,20,Non-binary,Undergraduate,UK,Facebook,Single,6.0,6.4,1,9,4,Yes
+1263,27,Male,Undergraduate,China,TikTok,Single,8.9,6.5,4,8,0,Yes
+1264,20,Male,Undergraduate,China,Facebook,In a Relationship,10.1,4.9,5,7,4,Yes
+1265,20,Female,Undergraduate,India,Instagram,Married,10.2,6.7,4,6,4,Yes
+1266,21,Female,Undergraduate,France,Twitter,Single,11.7,6.6,4,5,3,Yes
+1267,24,Male,Undergraduate,USA,Twitter,Single,10.4,5.7,3,6,4,Yes
+1268,21,Male,Undergraduate,Germany,LinkedIn,Divorced,7.0,8.9,3,9,5,Yes
+1269,26,Male,Undergraduate,Germany,Snapchat,Divorced,10.8,6.3,4,6,4,Yes
+1270,18,Female,Undergraduate,UK,TikTok,Single,9.6,6.6,4,4,4,Yes
+1271,25,Male,Undergraduate,India,Snapchat,Divorced,4.7,8.6,3,9,2,No
+1272,24,Male,Undergraduate,India,Instagram,Divorced,8.6,8.9,4,10,6,Yes
+1273,19,Male,Undergraduate,Japan,Twitter,Divorced,11.1,5.2,4,5,7,Yes
+1274,25,Male,Undergraduate,Australia,Instagram,In a Relationship,6.6,6.4,2,10,6,Yes
+1275,18,Male,Undergraduate,France,Instagram,Single,12.7,6.0,4,4,9,Yes
+1276,28,Female,Undergraduate,Australia,TikTok,Single,6.2,6.3,2,8,2,Yes
+1277,29,Male,Graduate,France,Instagram,Divorced,6.8,7.8,2,6,7,Yes
+1278,26,Female,Undergraduate,Canada,Twitter,In a Relationship,7.1,6.1,3,6,4,Yes
+1279,26,Male,Graduate,Brazil,Snapchat,Divorced,5.0,8.5,3,7,0,Yes
+1280,19,Female,PhD,China,Twitter,In a Relationship,7.8,7.5,2,10,3,Yes
+1281,24,Female,Undergraduate,China,TikTok,Single,7.4,8.1,2,7,1,Yes
+1282,27,Female,Undergraduate,France,Twitter,Divorced,7.9,6.0,3,6,2,Yes
+1283,20,Female,Undergraduate,China,Facebook,Single,3.6,7.1,1,8,4,No
+1284,24,Male,Graduate,Australia,Snapchat,In a Relationship,10.2,7.4,4,6,6,Yes
+1285,29,Male,Undergraduate,Germany,Facebook,Married,9.2,7.3,3,8,4,Yes
+1286,27,Female,High School,Australia,Facebook,In a Relationship,10.6,6.1,4,3,4,Yes
+1287,26,Non-binary,Undergraduate,France,LinkedIn,Married,5.4,7.0,3,6,5,Yes
+1288,21,Female,Graduate,India,TikTok,Single,8.8,6.2,3,8,7,Yes
+1289,29,Female,Graduate,Australia,Instagram,Single,9.7,6.4,4,6,5,Yes
+1290,18,Female,Undergraduate,China,Facebook,Divorced,12.1,5.2,4,4,8,Yes
+1291,19,Male,Undergraduate,UK,Twitter,Married,12.8,4.9,4,3,9,Yes
+1292,18,Male,Undergraduate,Japan,Instagram,In a Relationship,10.2,7.5,4,8,4,Yes
+1293,29,Female,Undergraduate,Germany,Twitter,Single,7.7,6.6,4,8,5,Yes
+1294,22,Female,Graduate,China,Twitter,Married,6.1,8.2,2,10,3,Yes
+1295,22,Male,Undergraduate,UK,Instagram,In a Relationship,11.3,6.9,3,4,7,Yes
+1296,28,Female,Undergraduate,France,Instagram,Married,7.1,7.2,2,6,4,Yes
+1297,24,Male,High School,Canada,Twitter,In a Relationship,8.9,6.0,4,8,6,Yes
+1298,26,Female,Graduate,UK,TikTok,In a Relationship,8.3,5.5,3,7,6,Yes
+1299,26,Male,Graduate,Brazil,Snapchat,In a Relationship,3.6,7.0,2,8,3,Yes
+1300,20,Male,Undergraduate,Canada,LinkedIn,In a Relationship,8.0,8.3,3,8,5,Yes
+1301,20,Female,Graduate,USA,Snapchat,Married,10.5,7.3,2,5,8,Yes
+1302,20,Male,Undergraduate,Germany,TikTok,Married,9.5,6.0,3,5,6,Yes
+1303,21,Female,Undergraduate,China,LinkedIn,Divorced,10.3,6.0,4,6,5,Yes
+1304,25,Female,Undergraduate,USA,Instagram,Married,10.2,5.5,3,6,11,Yes
+1305,23,Female,High School,Australia,LinkedIn,Married,7.4,5.3,2,6,8,Yes
+1306,25,Male,Undergraduate,France,Twitter,Divorced,7.6,7.0,3,7,3,Yes
+1307,18,Male,Graduate,Germany,Snapchat,Married,9.7,8.3,3,8,7,Yes
+1308,25,Male,High School,India,LinkedIn,In a Relationship,10.1,8.2,4,7,7,Yes
+1309,21,Non-binary,Undergraduate,Canada,Twitter,Single,8.9,7.3,3,6,5,Yes
+1310,28,Female,Undergraduate,India,TikTok,Single,4.4,6.7,2,7,2,Yes
+1311,18,Female,Undergraduate,USA,LinkedIn,Divorced,9.6,5.1,3,3,5,Yes
+1312,25,Female,Graduate,UK,Twitter,Married,10.1,7.5,4,8,7,Yes
+1313,21,Female,Undergraduate,UK,TikTok,Married,12.1,6.6,5,8,7,Yes
+1314,23,Female,Undergraduate,France,Instagram,Divorced,9.6,6.2,4,5,4,Yes
+1315,25,Male,Graduate,USA,TikTok,Single,5.6,6.7,2,6,0,Yes
+1316,21,Female,Undergraduate,Japan,TikTok,In a Relationship,8.6,7.3,3,6,8,Yes
+1317,20,Male,Undergraduate,Germany,Snapchat,Married,10.6,5.6,4,6,8,Yes
+1318,26,Female,Undergraduate,Canada,Twitter,Divorced,10.1,6.7,3,6,9,Yes
+1319,20,Female,Undergraduate,UK,LinkedIn,In a Relationship,10.6,5.2,4,5,5,Yes
+1320,26,Female,PhD,UK,Snapchat,Divorced,7.9,9.0,2,8,3,Yes
+1321,19,Male,Graduate,India,Facebook,Divorced,11.5,5.6,4,6,8,Yes
+1322,19,Male,Undergraduate,India,TikTok,Divorced,8.5,7.4,3,8,5,Yes
+1323,19,Male,Graduate,China,Facebook,Single,10.2,5.3,4,5,8,Yes
+1324,23,Male,Undergraduate,Australia,Snapchat,Single,10.5,6.3,3,6,8,Yes
+1325,20,Male,High School,Japan,Twitter,Divorced,10.8,7.3,4,4,1,Yes
+1326,26,Female,Undergraduate,India,Snapchat,Married,9.6,7.7,3,8,7,Yes
+1327,21,Female,Undergraduate,India,Twitter,In a Relationship,10.5,7.2,4,7,8,Yes
+1328,18,Male,Undergraduate,Germany,Twitter,Married,7.9,6.7,3,9,6,Yes
+1329,21,Male,Undergraduate,China,Instagram,Single,9.4,5.9,3,7,4,Yes
+1330,18,Male,Graduate,India,TikTok,In a Relationship,8.2,5.7,3,6,9,Yes
+1331,22,Female,Undergraduate,Canada,Snapchat,Divorced,8.6,8.2,3,5,4,Yes
+1332,21,Female,Undergraduate,Germany,Twitter,Married,7.1,7.0,3,5,0,Yes
+1333,25,Female,High School,Australia,Snapchat,Married,9.3,6.9,4,8,6,Yes
+1334,25,Female,High School,USA,Snapchat,Divorced,4.7,8.5,3,10,6,No
+1335,24,Non-binary,Undergraduate,Germany,Twitter,Married,10.0,7.1,3,9,5,Yes
+1336,20,Female,Undergraduate,USA,LinkedIn,Single,9.6,6.4,3,8,7,Yes
+1337,18,Male,Graduate,UK,Facebook,Divorced,13.8,6.7,4,5,9,Yes
+1338,18,Female,Undergraduate,China,TikTok,Married,9.6,5.9,4,3,6,Yes
+1339,29,Male,High School,Australia,TikTok,Divorced,7.4,5.3,3,7,4,Yes
+1340,28,Female,Undergraduate,China,LinkedIn,In a Relationship,9.4,8.0,3,6,7,Yes
+1341,20,Male,Undergraduate,Australia,Instagram,Divorced,9.3,6.1,4,6,4,Yes
+1342,23,Female,High School,China,LinkedIn,Married,9.5,6.3,4,7,5,Yes
+1343,24,Female,Graduate,Germany,Instagram,Single,10.8,6.2,5,5,8,Yes
+1344,23,Female,Undergraduate,China,Instagram,Divorced,8.5,6.1,3,5,4,Yes
+1345,23,Female,Undergraduate,Brazil,LinkedIn,Divorced,11.4,7.4,4,6,4,Yes
+1346,23,Male,Undergraduate,Australia,TikTok,Married,5.6,7.5,3,5,6,Yes
+1347,20,Male,Undergraduate,USA,Facebook,Single,12.8,5.8,4,4,7,Yes
+1348,23,Male,Undergraduate,Australia,TikTok,Single,5.4,5.9,3,6,0,Yes
+1349,25,Male,Graduate,UK,TikTok,In a Relationship,11.3,6.6,5,6,6,Yes
+1350,28,Female,Undergraduate,Canada,TikTok,In a Relationship,4.3,4.9,1,6,1,Yes
+1351,28,Male,Graduate,Brazil,LinkedIn,Married,12.0,6.4,4,5,13,Yes
+1352,19,Non-binary,Undergraduate,France,LinkedIn,Single,10.1,7.8,3,6,4,Yes
+1353,22,Female,Graduate,Australia,LinkedIn,Single,7.3,7.0,4,10,2,Yes
+1354,18,Female,Undergraduate,India,TikTok,In a Relationship,13.7,7.2,5,7,8,Yes
+1355,29,Male,Undergraduate,Germany,Facebook,In a Relationship,5.6,5.9,2,7,3,Yes
+1356,18,Female,Undergraduate,Germany,Instagram,Married,9.5,8.6,3,8,6,Yes
+1357,22,Female,Graduate,China,Snapchat,Single,14.4,6.9,5,7,10,Yes
+1358,29,Female,Undergraduate,China,Instagram,Divorced,8.6,7.2,3,7,4,Yes
+1359,20,Female,High School,Germany,Instagram,In a Relationship,5.5,6.6,2,6,2,Yes
+1360,21,Female,High School,Japan,Snapchat,Married,8.9,5.9,3,6,4,Yes
+1361,20,Male,Graduate,Brazil,TikTok,Single,8.9,6.6,3,5,5,Yes
+1362,18,Female,Undergraduate,Brazil,Facebook,Single,10.4,7.6,3,6,4,Yes
+1363,18,Male,Graduate,USA,Facebook,In a Relationship,9.9,5.2,4,5,7,Yes
+1364,29,Male,Undergraduate,Australia,Instagram,Married,8.9,6.7,3,8,12,Yes
+1365,29,Male,Undergraduate,France,Snapchat,Divorced,4.7,8.0,2,7,0,No
+1366,22,Male,High School,Germany,Twitter,In a Relationship,8.1,7.7,3,6,3,Yes
+1367,23,Male,PhD,Australia,TikTok,Married,9.6,7.3,4,6,5,Yes
+1368,20,Male,Undergraduate,Brazil,Instagram,Single,8.1,5.4,4,5,0,Yes
+1369,29,Non-binary,Graduate,UK,Facebook,Divorced,10.0,7.6,3,6,8,Yes
+1370,26,Female,Undergraduate,Germany,LinkedIn,Married,6.9,7.0,1,8,3,Yes
+1371,22,Non-binary,Undergraduate,Australia,LinkedIn,Divorced,9.5,5.5,3,5,3,Yes
+1372,25,Male,Undergraduate,Brazil,Snapchat,Married,8.4,6.7,3,7,4,Yes
+1373,18,Male,Undergraduate,Canada,Snapchat,Married,8.0,4.8,3,6,3,Yes
+1374,22,Female,Graduate,Brazil,Instagram,Married,9.3,7.2,3,8,7,Yes
+1375,20,Male,Graduate,China,Twitter,Married,7.0,6.8,3,7,4,Yes
+1376,29,Male,Graduate,India,Facebook,Divorced,6.9,5.7,3,8,0,Yes
+1377,18,Female,Graduate,Japan,Instagram,In a Relationship,10.1,6.2,3,7,6,Yes
+1378,21,Male,Undergraduate,Japan,Twitter,Divorced,6.5,6.3,3,8,4,Yes
+1379,22,Female,Undergraduate,China,Snapchat,Married,10.4,5.8,4,5,6,Yes
+1380,24,Female,PhD,China,LinkedIn,Divorced,9.3,4.3,3,6,6,Yes
+1381,18,Male,High School,Germany,TikTok,Divorced,11.1,4.7,3,6,9,Yes
+1382,20,Male,Graduate,Canada,LinkedIn,Divorced,9.6,6.3,4,5,6,Yes
+1383,19,Female,Graduate,Canada,Facebook,Married,7.5,6.5,3,9,6,Yes
+1384,26,Male,Undergraduate,Germany,Facebook,Divorced,8.4,7.7,3,10,6,Yes
+1385,27,Male,PhD,Australia,LinkedIn,Single,9.4,6.0,4,5,9,Yes
+1386,23,Non-binary,Undergraduate,Germany,LinkedIn,Married,6.6,6.5,3,7,2,Yes
+1387,27,Male,Undergraduate,France,Twitter,Divorced,6.0,6.6,2,7,4,Yes
+1388,20,Female,High School,France,Instagram,Single,9.1,6.4,3,5,3,Yes
+1389,25,Non-binary,Undergraduate,Japan,Snapchat,Divorced,7.9,6.9,3,6,4,Yes
+1390,25,Male,Undergraduate,Brazil,Twitter,In a Relationship,8.6,6.3,3,8,4,Yes
+1391,19,Male,Undergraduate,Germany,TikTok,Divorced,9.2,7.2,4,7,6,Yes
+1392,23,Male,Graduate,Germany,LinkedIn,Divorced,9.3,8.9,3,10,5,Yes
+1393,24,Male,Graduate,Australia,TikTok,In a Relationship,11.2,5.5,4,5,11,Yes
+1394,19,Male,Undergraduate,USA,TikTok,Married,10.9,6.8,4,7,7,Yes
+1395,28,Female,Undergraduate,Japan,Twitter,In a Relationship,8.1,6.8,3,6,5,Yes
+1396,27,Male,Graduate,Japan,Snapchat,Married,6.0,8.1,3,8,4,Yes
+1397,19,Female,High School,Japan,Facebook,In a Relationship,8.4,6.9,3,7,11,Yes
+1398,27,Non-binary,High School,Brazil,Instagram,Divorced,9.9,5.8,3,3,6,Yes
+1399,18,Female,Undergraduate,China,Facebook,Divorced,9.1,5.5,4,5,7,Yes
+1400,25,Female,Undergraduate,UK,Snapchat,Married,6.7,7.6,3,9,7,Yes
+1401,18,Male,Undergraduate,USA,Facebook,Married,14.2,4.8,5,5,11,Yes
+1402,26,Female,PhD,Brazil,LinkedIn,Single,11.4,7.5,4,4,3,Yes
+1403,28,Female,Undergraduate,France,LinkedIn,Single,7.8,7.4,2,7,3,Yes
+1404,23,Male,Undergraduate,Australia,Twitter,Divorced,6.8,7.1,3,4,2,Yes
+1405,24,Male,Undergraduate,China,TikTok,Divorced,10.2,5.2,4,6,5,Yes
+1406,27,Female,Undergraduate,France,Snapchat,Single,7.2,7.6,3,10,3,Yes
+1407,24,Male,Undergraduate,China,Snapchat,Single,10.6,8.0,3,9,2,Yes
+1408,27,Male,Graduate,Canada,Facebook,Married,7.2,6.5,3,9,6,Yes
+1409,20,Male,Graduate,Japan,Twitter,In a Relationship,12.9,5.3,3,6,4,Yes
+1410,19,Male,Undergraduate,China,Facebook,Married,8.8,6.6,3,8,8,Yes
+1411,26,Female,Graduate,India,Facebook,Single,13.1,6.5,4,5,7,Yes
+1412,25,Female,Graduate,Japan,Snapchat,Divorced,9.0,6.1,3,6,7,Yes
+1413,29,Female,Graduate,Japan,Facebook,Single,10.6,7.3,4,8,6,Yes
+1414,27,Male,High School,Australia,TikTok,Divorced,7.1,8.8,3,9,3,Yes
+1415,24,Male,High School,USA,Facebook,Divorced,6.2,7.4,3,5,0,Yes
+1416,26,Female,Undergraduate,France,TikTok,Divorced,3.8,7.1,1,10,1,Yes
+1417,21,Male,Undergraduate,China,Snapchat,Divorced,12.0,6.6,4,5,4,Yes
+1418,21,Male,Undergraduate,China,Twitter,In a Relationship,9.5,7.8,4,6,7,Yes
+1419,18,Female,Undergraduate,Canada,LinkedIn,Single,7.5,7.0,2,9,3,Yes
+1420,25,Male,Graduate,Japan,TikTok,Married,11.2,6.8,4,7,9,Yes
+1421,29,Female,Graduate,Germany,Twitter,Divorced,10.1,7.2,4,5,8,Yes
+1422,20,Male,Graduate,UK,Twitter,Divorced,12.4,5.3,4,5,3,Yes
+1423,24,Male,Undergraduate,Germany,TikTok,Married,6.1,7.5,3,7,5,Yes
+1424,29,Male,Undergraduate,China,Snapchat,Married,10.3,5.1,3,4,7,Yes
+1425,19,Non-binary,Undergraduate,Germany,Instagram,Divorced,10.6,5.8,4,1,6,Yes
+1426,19,Female,Undergraduate,Australia,Twitter,Married,12.7,7.2,4,4,10,Yes
+1427,24,Female,Undergraduate,India,Twitter,Married,9.9,7.4,3,6,10,Yes
+1428,23,Female,Undergraduate,China,Snapchat,In a Relationship,9.3,6.3,3,2,4,Yes
+1429,20,Male,Undergraduate,China,Snapchat,Married,12.1,7.9,4,4,5,Yes
+1430,26,Female,Graduate,India,Facebook,Single,10.1,5.2,4,6,5,Yes
+1431,27,Male,Undergraduate,France,Snapchat,Single,10.4,6.2,4,4,6,Yes
+1432,23,Female,Graduate,India,Twitter,Single,8.0,7.1,3,7,5,Yes
+1433,27,Male,Undergraduate,Germany,TikTok,Divorced,7.9,4.0,3,3,2,Yes
+1434,27,Female,Undergraduate,Australia,Instagram,Single,4.7,7.1,1,9,0,Yes
+1435,23,Male,Undergraduate,Canada,Facebook,In a Relationship,7.9,5.7,3,6,8,Yes
+1436,18,Male,Undergraduate,France,TikTok,Single,11.6,5.2,4,4,7,Yes
+1437,21,Female,Undergraduate,Brazil,Instagram,Divorced,10.5,6.2,4,2,4,Yes
+1438,27,Male,Undergraduate,Canada,Instagram,In a Relationship,6.2,5.2,2,5,1,Yes
+1439,23,Male,Undergraduate,USA,Instagram,Single,11.6,5.5,5,6,4,Yes
+1440,23,Male,Undergraduate,USA,LinkedIn,In a Relationship,14.9,4.0,4,6,11,Yes
+1441,28,Male,Undergraduate,USA,TikTok,In a Relationship,6.2,7.2,2,7,6,Yes
+1442,29,Female,Graduate,USA,Facebook,Divorced,7.4,7.0,2,7,1,Yes
+1443,22,Female,Undergraduate,Australia,Facebook,Divorced,8.0,6.5,3,6,5,Yes
+1444,18,Female,Graduate,Canada,Instagram,In a Relationship,9.8,7.5,4,9,7,Yes
+1445,25,Female,Undergraduate,Japan,TikTok,Single,9.1,6.3,3,6,7,Yes
+1446,22,Male,Graduate,UK,LinkedIn,Divorced,7.8,6.8,3,8,3,Yes
+1447,29,Female,Graduate,France,Instagram,In a Relationship,7.2,6.0,3,7,4,Yes
+1448,29,Male,Undergraduate,Brazil,Snapchat,Married,8.0,4.5,3,6,6,Yes
+1449,29,Male,Undergraduate,Germany,Facebook,Married,8.7,6.5,4,5,6,Yes
+1450,22,Female,Graduate,China,Twitter,Divorced,12.1,5.9,5,8,4,Yes
+1451,24,Male,Undergraduate,USA,Instagram,Single,8.8,8.4,3,10,8,Yes
+1452,21,Female,Undergraduate,Brazil,Snapchat,Married,8.3,7.4,2,10,9,Yes
+1453,23,Male,High School,China,Facebook,Married,10.4,6.0,4,4,5,Yes
+1454,21,Female,Graduate,UK,LinkedIn,Married,10.2,6.6,4,7,8,Yes
+1455,20,Female,Graduate,Brazil,TikTok,Single,9.2,7.5,3,6,2,Yes
+1456,24,Female,Undergraduate,Canada,Facebook,Single,9.8,7.0,3,7,8,Yes
+1457,25,Female,Undergraduate,Brazil,TikTok,Divorced,7.8,8.5,3,8,5,Yes
+1458,21,Female,Undergraduate,USA,TikTok,Divorced,8.3,6.0,3,6,6,Yes
+1459,19,Male,Undergraduate,UK,LinkedIn,Married,6.0,8.1,3,8,4,Yes
+1460,29,Female,PhD,Germany,LinkedIn,Single,7.1,6.5,3,10,6,Yes
+1461,27,Male,Undergraduate,Japan,Instagram,In a Relationship,4.7,7.5,3,8,7,Yes
+1462,20,Female,High School,India,Instagram,Married,8.3,6.2,3,3,6,Yes
+1463,18,Female,Undergraduate,USA,Facebook,Divorced,11.2,6.2,5,5,3,Yes
+1464,25,Female,Graduate,China,LinkedIn,Single,5.6,7.4,2,6,4,Yes
+1465,20,Male,High School,UK,Snapchat,Divorced,9.2,7.2,3,5,4,Yes
+1466,29,Male,Undergraduate,Canada,Facebook,Divorced,7.9,6.9,2,8,8,Yes
+1467,27,Female,Undergraduate,Australia,Twitter,Single,7.7,4.4,3,7,4,Yes
+1468,24,Male,Undergraduate,UK,TikTok,Married,7.8,6.8,3,6,6,Yes
+1469,27,Male,Undergraduate,China,TikTok,Single,8.9,8.1,2,7,6,Yes
+1470,22,Male,Undergraduate,India,Instagram,Married,10.1,6.4,3,5,7,Yes
+1471,27,Female,Undergraduate,India,Snapchat,Divorced,8.2,8.3,3,10,5,Yes
+1472,22,Female,Graduate,France,LinkedIn,Single,8.3,6.6,3,8,3,Yes
+1473,24,Male,Graduate,Japan,LinkedIn,In a Relationship,10.5,4.9,3,6,5,Yes
+1474,26,Male,PhD,China,Instagram,Married,5.8,6.7,3,6,3,Yes
+1475,29,Male,Undergraduate,India,Twitter,In a Relationship,9.2,6.1,2,4,6,Yes
+1476,22,Female,PhD,France,Facebook,Married,10.0,6.3,4,8,7,Yes
+1477,18,Female,Undergraduate,France,Facebook,Single,10.4,5.3,4,8,6,Yes
+1478,27,Male,Undergraduate,France,Snapchat,In a Relationship,8.2,6.8,3,4,7,Yes
+1479,27,Male,High School,UK,Instagram,Single,4.4,7.0,2,10,2,Yes
+1480,18,Male,High School,France,Instagram,Married,12.8,7.4,4,6,6,Yes
+1481,19,Female,Undergraduate,USA,Twitter,Married,11.5,5.1,4,5,9,Yes
+1482,23,Female,Undergraduate,China,Facebook,Married,7.1,7.2,4,5,3,Yes
+1483,26,Male,Undergraduate,USA,Instagram,Married,9.9,6.9,3,4,5,Yes
+1484,25,Male,Undergraduate,Australia,LinkedIn,Divorced,9.0,7.4,3,4,5,Yes
+1485,22,Male,Undergraduate,India,Snapchat,Married,8.0,6.4,3,8,8,Yes
+1486,18,Non-binary,Undergraduate,Japan,Facebook,In a Relationship,12.4,6.4,4,5,9,Yes
+1487,24,Male,Undergraduate,France,Twitter,Married,7.9,7.2,3,8,6,Yes
+1488,22,Female,Graduate,Canada,Snapchat,Single,11.9,4.6,4,6,7,Yes
+1489,23,Female,Graduate,Canada,TikTok,Divorced,10.1,6.2,3,6,3,Yes
+1490,24,Male,Undergraduate,India,LinkedIn,In a Relationship,10.7,6.4,3,9,6,Yes
+1491,20,Male,Undergraduate,Australia,Twitter,Divorced,10.8,6.5,3,5,4,Yes
+1492,29,Male,Undergraduate,Canada,Snapchat,Divorced,8.9,6.7,3,6,3,Yes
+1493,27,Female,Graduate,USA,Instagram,Divorced,8.6,7.1,4,6,4,Yes
+1494,20,Female,Undergraduate,Brazil,TikTok,Single,8.1,8.7,3,9,4,Yes
+1495,22,Female,Undergraduate,UK,Twitter,Divorced,9.3,6.0,3,8,4,Yes
+1496,23,Female,High School,Germany,Instagram,Divorced,10.8,6.8,3,5,5,Yes
+1497,26,Male,Undergraduate,Canada,LinkedIn,Married,9.8,7.8,4,5,1,Yes
+1498,29,Non-binary,Undergraduate,Japan,TikTok,Single,8.8,4.9,2,8,5,Yes
+1499,22,Female,Graduate,France,Facebook,In a Relationship,5.0,7.5,2,7,4,Yes
+1500,18,Male,Undergraduate,Japan,Instagram,In a Relationship,9.6,4.9,4,5,6,Yes
+1501,21,Non-binary,Undergraduate,China,Snapchat,In a Relationship,8.8,8.9,3,6,4,Yes
+1502,22,Female,Graduate,UK,Twitter,Single,7.0,7.5,2,8,7,Yes
+1503,29,Female,Graduate,USA,TikTok,In a Relationship,9.6,6.9,4,5,10,Yes
+1504,27,Female,Undergraduate,Australia,Instagram,Single,4.1,5.5,1,9,0,Yes
+1505,27,Female,Undergraduate,UK,Facebook,Married,9.9,6.0,3,5,6,Yes
+1506,22,Female,Undergraduate,Germany,Twitter,Married,11.9,5.7,4,6,10,Yes
+1507,24,Male,Graduate,Brazil,Twitter,Single,8.4,8.5,3,6,3,Yes
+1508,21,Male,Undergraduate,Canada,Instagram,In a Relationship,9.3,7.3,3,9,5,Yes
+1509,18,Female,Graduate,Australia,Facebook,Single,11.9,4.6,4,4,5,Yes
+1510,22,Male,Undergraduate,Australia,LinkedIn,Single,7.7,7.3,3,7,4,Yes
+1511,24,Male,Undergraduate,Canada,LinkedIn,Divorced,10.1,5.0,3,4,10,Yes
+1512,27,Male,High School,Canada,TikTok,Single,6.4,5.4,3,7,5,Yes
+1513,27,Male,Undergraduate,Canada,Instagram,Divorced,5.8,7.6,2,6,1,Yes
+1514,23,Female,Undergraduate,Canada,TikTok,Married,9.6,7.3,4,7,6,Yes
+1515,22,Female,Undergraduate,Canada,LinkedIn,Divorced,9.1,7.1,3,5,4,Yes
+1516,21,Male,Undergraduate,Australia,Twitter,Single,6.0,9.0,3,8,1,Yes
+1517,19,Male,PhD,India,TikTok,Married,12.6,6.5,5,6,6,Yes
+1518,21,Male,Undergraduate,India,Facebook,Divorced,8.6,6.9,3,5,6,Yes
+1519,27,Female,Graduate,Japan,Snapchat,Single,9.2,5.4,4,6,4,Yes
+1520,27,Female,High School,India,LinkedIn,Married,11.4,7.1,5,7,8,Yes
+1521,20,Male,Undergraduate,Germany,LinkedIn,Divorced,10.1,4.8,3,6,9,Yes
+1522,27,Female,Undergraduate,India,Facebook,Single,10.7,8.4,4,10,4,Yes
+1523,18,Female,Undergraduate,Australia,TikTok,Single,8.3,7.6,3,6,5,Yes
+1524,25,Female,Graduate,Canada,Instagram,In a Relationship,11.4,9.1,3,7,6,Yes
+1525,22,Female,Undergraduate,France,Twitter,In a Relationship,7.5,7.3,3,10,7,Yes
+1526,21,Male,High School,France,Snapchat,Divorced,8.3,7.7,2,5,7,Yes
+1527,25,Female,Undergraduate,Germany,Instagram,Divorced,5.7,6.9,3,4,5,Yes
+1528,24,Male,Undergraduate,China,Instagram,Divorced,9.3,6.6,3,7,5,Yes
+1529,19,Female,Undergraduate,Australia,Facebook,Single,11.1,5.3,4,7,5,Yes
+1530,18,Female,Graduate,USA,TikTok,Divorced,11.5,4.8,4,2,6,Yes
+1531,29,Female,Graduate,UK,LinkedIn,Single,4.9,7.5,3,8,3,No
+1532,28,Female,Undergraduate,Japan,LinkedIn,Divorced,8.7,6.6,3,5,5,Yes
+1533,21,Male,Undergraduate,USA,Facebook,Single,10.2,5.4,4,6,4,Yes
+1534,25,Female,Undergraduate,Australia,TikTok,Single,9.8,5.6,4,6,4,Yes
+1535,29,Non-binary,Undergraduate,India,Facebook,In a Relationship,6.3,7.1,2,10,5,Yes
+1536,19,Female,Undergraduate,Canada,LinkedIn,Married,4.8,6.2,2,6,6,Yes
+1537,20,Male,Undergraduate,USA,Instagram,Single,11.0,6.7,5,7,7,Yes
+1538,29,Male,Undergraduate,UK,Twitter,Divorced,7.5,5.8,3,8,3,Yes
+1539,18,Male,Undergraduate,China,TikTok,In a Relationship,10.6,6.7,3,6,5,Yes
+1540,18,Female,High School,France,Snapchat,Divorced,9.8,5.4,3,3,6,Yes
+1541,20,Female,Undergraduate,China,Snapchat,Divorced,10.1,5.3,3,6,7,Yes
+1542,28,Male,Undergraduate,UK,Instagram,Single,9.5,4.2,3,4,4,Yes
+1543,22,Female,Undergraduate,Canada,Facebook,Single,5.5,7.0,2,5,1,Yes
+1544,29,Female,Graduate,India,Facebook,Married,10.1,7.9,4,7,6,Yes
+1545,20,Female,High School,UK,LinkedIn,Single,9.2,8.0,3,8,8,Yes
+1546,18,Female,Undergraduate,Japan,Instagram,Single,13.3,6.3,5,4,7,Yes
+1547,18,Female,Undergraduate,UK,LinkedIn,Married,9.1,4.6,3,7,9,Yes
+1548,25,Female,Graduate,Australia,LinkedIn,Divorced,7.2,7.8,3,9,2,Yes
+1549,27,Male,Undergraduate,India,Snapchat,Married,7.9,7.0,2,7,8,Yes
+1550,28,Female,Undergraduate,Canada,LinkedIn,Married,9.0,6.2,4,7,8,Yes
+1551,29,Female,Undergraduate,France,LinkedIn,Married,7.3,8.1,2,9,5,Yes
+1552,29,Female,Graduate,France,Snapchat,In a Relationship,8.9,7.3,4,8,8,Yes
+1553,19,Female,PhD,UK,Facebook,Divorced,9.0,8.6,3,4,7,Yes
+1554,20,Female,Undergraduate,Australia,TikTok,In a Relationship,9.7,5.1,4,2,5,Yes
+1555,19,Male,Graduate,USA,Twitter,In a Relationship,14.3,4.5,5,6,8,Yes
+1556,20,Male,Graduate,China,LinkedIn,Single,10.3,5.3,3,5,6,Yes
+1557,24,Male,Graduate,China,TikTok,Married,9.7,6.3,4,5,7,Yes
+1558,18,Male,Undergraduate,China,Snapchat,Married,7.1,8.5,3,10,6,No
+1559,27,Female,Undergraduate,USA,TikTok,In a Relationship,10.9,5.7,3,4,9,Yes
+1560,25,Non-binary,Undergraduate,Australia,Twitter,Single,10.7,5.8,4,5,6,Yes
+1561,27,Male,Graduate,China,TikTok,Single,6.8,7.4,3,8,3,Yes
+1562,27,Male,Undergraduate,Japan,TikTok,Single,10.3,7.3,4,6,5,Yes
+1563,27,Female,Undergraduate,USA,TikTok,Divorced,8.9,4.4,3,8,8,Yes
+1564,19,Male,Undergraduate,USA,TikTok,In a Relationship,9.9,7.6,4,6,7,Yes
+1565,20,Female,Graduate,Canada,Instagram,Divorced,12.2,5.5,4,6,9,Yes
+1566,26,Female,Graduate,Canada,LinkedIn,Single,7.4,6.8,3,7,7,Yes
+1567,24,Female,Undergraduate,India,Snapchat,Single,7.4,8.3,3,9,2,Yes
+1568,21,Male,Graduate,Japan,Twitter,Single,9.8,6.3,4,4,6,Yes
+1569,27,Male,Undergraduate,Japan,Snapchat,Married,9.3,5.1,3,2,4,Yes
+1570,22,Female,Graduate,India,Instagram,In a Relationship,11.1,4.9,3,5,11,Yes
+1571,19,Female,Undergraduate,Japan,Instagram,Married,9.5,6.5,4,5,7,Yes
+1572,28,Male,Undergraduate,Germany,Instagram,Divorced,6.3,6.7,1,10,3,Yes
+1573,25,Female,Graduate,Brazil,LinkedIn,Married,13.7,6.0,5,5,7,Yes
+1574,21,Male,Undergraduate,China,Instagram,In a Relationship,7.2,6.5,3,7,4,Yes
+1575,26,Female,Graduate,Canada,TikTok,Married,8.5,8.0,3,7,7,Yes
+1576,22,Male,Undergraduate,India,Snapchat,Single,10.8,6.4,4,5,6,Yes
+1577,26,Female,Undergraduate,India,Facebook,Divorced,10.7,4.6,4,5,5,Yes
+1578,21,Male,Undergraduate,Japan,Twitter,Divorced,8.3,7.6,3,9,6,Yes
+1579,27,Male,Undergraduate,USA,Instagram,Single,4.5,9.2,3,9,2,No
+1580,22,Male,Undergraduate,France,Snapchat,Single,8.0,7.0,4,7,2,Yes
+1581,26,Male,High School,UK,Instagram,Single,10.1,6.7,5,8,6,Yes
+1582,25,Female,Undergraduate,UK,LinkedIn,In a Relationship,9.9,5.7,3,3,5,Yes
+1583,20,Non-binary,High School,India,Instagram,Married,10.9,6.1,4,8,4,Yes
+1584,18,Male,PhD,China,Instagram,Divorced,11.4,6.8,3,5,6,Yes
+1585,20,Male,PhD,Germany,Instagram,Married,12.3,7.3,4,7,6,Yes
+1586,21,Female,Undergraduate,China,Instagram,Single,7.8,7.3,3,8,4,Yes
+1587,19,Female,Graduate,India,Twitter,Single,7.4,8.7,3,5,5,Yes
+1588,18,Female,Undergraduate,China,Snapchat,Married,10.7,6.5,4,6,9,Yes
+1589,24,Male,Undergraduate,Canada,LinkedIn,Divorced,6.7,5.9,3,9,4,Yes
+1590,25,Male,Graduate,China,Instagram,In a Relationship,6.1,6.0,3,7,2,Yes
+1591,24,Female,Graduate,Japan,Instagram,Married,11.2,7.6,4,6,6,Yes
+1592,22,Male,Undergraduate,Japan,Instagram,Single,9.7,7.6,4,6,5,Yes
+1593,29,Female,Graduate,Germany,Instagram,Single,7.9,5.2,3,8,4,Yes
+1594,18,Male,Undergraduate,Canada,TikTok,In a Relationship,10.1,6.3,3,5,5,Yes
+1595,24,Female,PhD,France,TikTok,Married,8.6,6.5,3,9,5,Yes
+1596,24,Male,High School,USA,Facebook,In a Relationship,11.2,5.6,4,7,9,Yes
+1597,26,Female,Undergraduate,Canada,Instagram,In a Relationship,5.4,5.8,3,9,6,Yes
+1598,20,Female,Undergraduate,Australia,Facebook,Divorced,6.5,6.3,3,7,3,Yes
+1599,26,Female,Undergraduate,Brazil,Twitter,Divorced,6.5,6.1,3,6,5,Yes
+1600,18,Male,Undergraduate,India,Facebook,Single,10.6,5.0,4,6,3,Yes
+1601,18,Female,Graduate,Australia,Snapchat,Married,13.6,6.8,4,8,10,Yes
+1602,21,Female,Undergraduate,Germany,TikTok,Divorced,11.1,6.6,4,9,7,Yes
+1603,26,Female,Undergraduate,Australia,TikTok,Single,9.6,6.1,2,3,6,Yes
+1604,23,Female,Undergraduate,Japan,Instagram,Married,8.8,4.6,3,10,7,Yes
+1605,28,Female,Undergraduate,China,Instagram,Single,5.3,6.9,3,8,1,Yes
+1606,20,Female,Undergraduate,USA,Twitter,Divorced,10.6,6.9,3,7,6,Yes
+1607,18,Male,Undergraduate,UK,LinkedIn,Single,14.1,5.1,5,3,6,Yes
+1608,21,Female,Undergraduate,India,Twitter,Married,8.9,5.5,3,5,7,Yes
+1609,29,Female,Undergraduate,UK,Snapchat,Married,6.7,6.9,4,5,4,Yes
+1610,26,Male,Undergraduate,China,Instagram,Single,7.9,7.2,3,10,3,Yes
+1611,20,Male,Graduate,Japan,Instagram,Married,10.8,4.4,4,4,7,Yes
+1612,29,Male,Graduate,Japan,Twitter,Single,8.0,8.2,4,8,5,Yes
+1613,26,Female,High School,China,Twitter,Married,10.2,5.2,3,5,8,Yes
+1614,24,Female,Undergraduate,India,Twitter,Single,8.7,6.3,3,5,8,Yes
+1615,29,Female,Undergraduate,UK,TikTok,Single,7.3,8.1,3,8,4,Yes
+1616,21,Female,High School,Canada,Facebook,Single,9.9,6.6,3,6,3,Yes
+1617,20,Male,Undergraduate,Japan,Facebook,In a Relationship,8.5,7.8,3,9,8,Yes
+1618,27,Male,Undergraduate,UK,Instagram,Married,11.7,7.8,4,5,9,Yes
+1619,22,Male,Undergraduate,France,TikTok,Divorced,10.8,4.9,5,4,5,Yes
+1620,22,Male,Undergraduate,UK,Twitter,Single,7.0,7.9,3,9,3,Yes
+1621,20,Male,High School,France,Instagram,In a Relationship,8.1,8.1,3,8,5,Yes
+1622,29,Male,Graduate,France,TikTok,Divorced,8.9,6.3,4,7,3,Yes
+1623,26,Female,PhD,Japan,Snapchat,Single,8.8,6.4,4,5,2,Yes
+1624,21,Female,Undergraduate,India,LinkedIn,Divorced,10.0,4.6,5,6,7,Yes
+1625,28,Non-binary,Undergraduate,Germany,TikTok,In a Relationship,7.6,7.6,3,10,7,Yes
+1626,22,Female,Graduate,Japan,Instagram,Divorced,10.1,4.0,3,7,5,Yes
+1627,21,Female,Graduate,India,Facebook,Single,9.1,7.6,3,7,3,Yes
+1628,22,Male,Undergraduate,India,Twitter,Divorced,10.3,5.0,3,2,7,Yes
+1629,24,Female,High School,Australia,LinkedIn,Divorced,10.3,7.8,3,7,2,Yes
+1630,26,Female,High School,China,Snapchat,Single,11.6,6.7,4,6,6,Yes
+1631,24,Male,Undergraduate,China,LinkedIn,In a Relationship,7.8,7.8,3,6,8,Yes
+1632,22,Male,Undergraduate,China,LinkedIn,In a Relationship,9.2,5.8,4,5,3,Yes
+1633,27,Female,High School,Brazil,TikTok,Divorced,5.8,5.8,2,6,3,Yes
+1634,27,Male,Undergraduate,Japan,Instagram,Married,11.9,4.5,5,5,7,Yes
+1635,24,Female,High School,India,Instagram,Divorced,4.8,8.4,2,8,3,No
+1636,27,Female,Graduate,Australia,LinkedIn,Married,11.6,6.9,3,6,7,Yes
+1637,22,Male,Undergraduate,France,Twitter,Divorced,9.4,7.3,3,10,6,Yes
+1638,20,Male,High School,Germany,Instagram,In a Relationship,10.4,6.7,4,6,10,Yes
+1639,24,Male,Undergraduate,Germany,LinkedIn,Divorced,8.5,7.3,3,5,9,Yes
+1640,28,Male,Undergraduate,France,Instagram,Divorced,8.1,6.5,4,5,4,Yes
+1641,28,Male,PhD,UK,Twitter,Married,9.2,7.0,3,7,8,Yes
+1642,19,Female,Undergraduate,UK,Snapchat,In a Relationship,6.5,6.2,2,10,6,Yes
+1643,29,Male,Undergraduate,China,LinkedIn,Married,6.5,6.7,3,6,6,Yes
+1644,26,Female,Graduate,Japan,Facebook,Divorced,6.7,10.0,3,6,6,No
+1645,27,Male,Undergraduate,Brazil,Facebook,Single,9.1,6.7,4,9,3,Yes
+1646,27,Female,Graduate,Australia,LinkedIn,Divorced,8.2,4.8,3,10,3,Yes
+1647,29,Male,Undergraduate,Germany,TikTok,Divorced,9.0,6.2,3,8,4,Yes
+1648,18,Male,Undergraduate,China,Snapchat,Married,10.3,5.4,3,6,5,Yes
+1649,23,Female,High School,USA,TikTok,Single,11.1,6.5,4,6,6,Yes
+1650,24,Female,Undergraduate,China,Facebook,Single,7.3,6.0,2,8,5,Yes
+1651,25,Male,Graduate,USA,Twitter,Married,8.7,6.5,4,8,8,Yes
+1652,27,Female,Graduate,Canada,LinkedIn,In a Relationship,10.4,5.7,4,6,7,Yes
+1653,26,Male,Undergraduate,India,Instagram,Single,10.2,6.7,3,5,7,Yes
+1654,19,Female,Undergraduate,France,Facebook,Single,6.8,6.4,3,8,0,Yes
+1655,28,Male,Graduate,India,Snapchat,Married,6.0,7.5,2,8,10,Yes
+1656,27,Male,Graduate,China,Facebook,In a Relationship,8.0,8.7,4,7,7,Yes
+1657,19,Female,High School,India,Snapchat,In a Relationship,9.3,5.5,4,6,6,Yes
+1658,22,Female,Undergraduate,Australia,Snapchat,Divorced,9.1,7.4,3,6,5,Yes
+1659,22,Male,Undergraduate,Canada,LinkedIn,Divorced,10.8,3.9,4,5,5,Yes
+1660,23,Female,Graduate,Brazil,Snapchat,Married,9.6,6.3,3,7,3,Yes
+1661,20,Female,High School,Canada,TikTok,In a Relationship,10.3,6.7,4,7,7,Yes
+1662,25,Male,Undergraduate,Germany,Twitter,Married,9.9,5.8,3,5,9,Yes
+1663,18,Female,Graduate,Australia,Facebook,Divorced,12.1,4.4,3,5,8,Yes
+1664,23,Male,High School,India,Twitter,Married,2.9,7.5,3,10,4,No
+1665,21,Female,Undergraduate,Brazil,Instagram,Married,8.6,8.2,3,9,8,Yes
+1666,18,Female,Undergraduate,India,Facebook,Single,8.2,6.6,3,7,5,Yes
+1667,24,Female,Undergraduate,Japan,Twitter,Single,9.8,7.1,3,8,5,Yes
+1668,26,Male,Undergraduate,Japan,Twitter,Single,7.5,8.0,3,7,2,Yes
+1669,21,Male,Undergraduate,UK,LinkedIn,Divorced,9.6,9.0,3,10,4,Yes
+1670,21,Male,Undergraduate,Canada,LinkedIn,Married,11.1,5.3,4,5,7,Yes
+1671,23,Male,Undergraduate,Brazil,Instagram,Single,7.8,5.9,2,8,4,Yes
+1672,29,Male,Graduate,Japan,Snapchat,Single,8.5,6.4,3,6,6,Yes
+1673,20,Female,Graduate,UK,Facebook,Single,12.7,6.7,4,6,5,Yes
+1674,29,Male,Undergraduate,Australia,LinkedIn,Divorced,9.5,4.3,3,6,2,Yes
+1675,23,Male,Undergraduate,Brazil,Facebook,Divorced,5.8,7.8,1,9,6,Yes
+1676,24,Female,Undergraduate,UK,Instagram,Married,8.2,6.9,3,6,4,Yes
+1677,28,Male,Undergraduate,France,LinkedIn,Married,8.7,6.2,3,7,7,Yes
+1678,27,Female,Undergraduate,Brazil,LinkedIn,Married,9.3,7.0,3,6,7,Yes
+1679,27,Male,Undergraduate,China,Snapchat,Single,7.7,7.7,3,9,3,Yes
+1680,20,Female,High School,UK,Facebook,In a Relationship,8.3,7.8,4,6,7,Yes
+1681,24,Male,High School,India,Facebook,Divorced,8.9,6.7,4,7,2,Yes
+1682,20,Male,Undergraduate,China,Facebook,Single,7.4,7.2,3,7,7,Yes
+1683,19,Female,Undergraduate,France,Snapchat,Single,12.0,6.5,4,8,11,Yes
+1684,29,Male,Undergraduate,Japan,LinkedIn,Married,11.5,7.5,4,8,10,Yes
+1685,27,Female,Undergraduate,USA,Instagram,Married,9.0,7.0,4,9,5,Yes
+1686,21,Male,Undergraduate,UK,Facebook,Single,8.9,7.3,4,6,0,Yes
+1687,29,Male,Graduate,Australia,Twitter,Divorced,9.7,7.4,3,6,6,Yes
+1688,25,Female,Graduate,UK,Snapchat,Divorced,10.1,8.4,3,7,2,Yes
+1689,26,Male,Undergraduate,USA,TikTok,Single,7.8,6.2,2,8,3,Yes
+1690,24,Female,Undergraduate,France,Instagram,In a Relationship,8.7,8.3,4,8,9,Yes
+1691,18,Non-binary,Undergraduate,France,Twitter,In a Relationship,8.8,9.2,3,7,10,Yes
+1692,20,Female,Undergraduate,China,Facebook,Divorced,9.9,6.0,3,5,8,Yes
+1693,29,Female,Undergraduate,Brazil,TikTok,Married,8.4,6.5,4,9,6,Yes
+1694,26,Male,Graduate,Australia,Instagram,In a Relationship,6.8,6.6,3,8,7,Yes
+1695,29,Male,Undergraduate,China,Snapchat,In a Relationship,5.7,7.8,3,8,1,Yes
+1696,18,Male,Graduate,Australia,TikTok,Married,7.3,5.0,2,6,3,Yes
+1697,26,Female,Undergraduate,Australia,LinkedIn,In a Relationship,9.2,6.1,2,8,6,Yes
+1698,25,Non-binary,Undergraduate,USA,TikTok,Single,8.6,6.4,3,5,6,Yes
+1699,18,Male,Graduate,China,Twitter,In a Relationship,9.8,6.2,3,6,6,Yes
+1700,23,Female,Undergraduate,Australia,Instagram,Married,9.9,6.1,3,6,9,Yes
+1701,22,Male,Undergraduate,Germany,Twitter,Single,7.4,6.4,3,5,1,Yes
+1702,23,Female,Undergraduate,USA,Twitter,In a Relationship,6.9,7.7,2,7,6,Yes
+1703,27,Male,High School,France,Facebook,Divorced,8.7,7.2,3,10,5,Yes
+1704,29,Non-binary,PhD,USA,Snapchat,Single,4.3,9.1,2,8,4,No
+1705,22,Female,Undergraduate,India,TikTok,Single,8.7,7.5,4,7,3,Yes
+1706,23,Male,PhD,India,Instagram,Divorced,13.9,4.8,4,1,7,Yes
+1707,22,Male,PhD,Australia,LinkedIn,Divorced,6.5,6.9,3,7,0,Yes
+1708,28,Male,Graduate,China,Snapchat,In a Relationship,7.1,6.7,3,6,5,Yes
+1709,29,Male,Undergraduate,France,Snapchat,In a Relationship,3.6,7.7,1,8,6,No
+1710,22,Male,Undergraduate,USA,Instagram,Married,8.7,7.8,3,8,6,Yes
+1711,21,Female,Graduate,China,Snapchat,Married,13.3,6.2,4,3,7,Yes
+1712,20,Female,Undergraduate,USA,Facebook,Single,10.5,6.6,4,7,7,Yes
+1713,20,Female,Undergraduate,USA,Snapchat,Divorced,8.4,6.8,3,6,9,Yes
+1714,21,Male,Undergraduate,Germany,Facebook,Divorced,13.8,6.7,5,3,11,Yes
+1715,26,Female,Undergraduate,India,TikTok,Married,4.9,6.7,3,9,5,No
+1716,19,Female,Undergraduate,USA,TikTok,Single,10.7,4.9,3,4,7,Yes
+1717,26,Male,Undergraduate,Germany,Twitter,Single,8.5,7.4,4,7,8,Yes
+1718,18,Female,Undergraduate,India,Facebook,Married,9.5,7.0,4,6,7,Yes
+1719,18,Female,Graduate,Germany,LinkedIn,Married,11.6,7.6,4,7,9,Yes
+1720,22,Male,Undergraduate,China,TikTok,Married,6.8,4.6,2,6,5,Yes
+1721,23,Male,Graduate,Brazil,Snapchat,In a Relationship,9.6,6.5,3,6,12,Yes
+1722,23,Female,Undergraduate,India,Instagram,Single,9.4,6.7,3,5,6,Yes
+1723,20,Male,Graduate,Japan,Instagram,Single,7.9,5.3,3,6,3,Yes
+1724,24,Female,Undergraduate,Brazil,Facebook,Single,12.7,6.0,4,6,5,Yes
+1725,26,Female,Graduate,China,LinkedIn,Married,8.0,8.0,3,8,2,Yes
+1726,28,Female,High School,USA,Twitter,Married,7.7,8.9,2,10,3,Yes
+1727,29,Male,Graduate,France,Snapchat,Married,5.7,8.1,3,9,3,No
+1728,27,Male,High School,China,Facebook,Married,7.9,6.5,3,9,8,Yes
+1729,25,Female,Graduate,Germany,Instagram,Divorced,13.3,7.3,4,8,7,Yes
+1730,23,Female,PhD,Germany,Facebook,Married,8.5,7.6,3,8,4,Yes
+1731,29,Male,Undergraduate,Germany,Snapchat,In a Relationship,8.8,6.2,2,8,5,Yes
+1732,25,Female,Undergraduate,Germany,LinkedIn,Divorced,10.5,5.8,4,6,6,Yes
+1733,29,Female,Graduate,China,LinkedIn,Divorced,7.4,6.7,2,9,7,Yes
+1734,22,Male,Undergraduate,France,TikTok,Married,8.4,5.7,3,4,4,Yes
+1735,25,Male,Graduate,UK,Snapchat,Single,9.5,6.3,3,6,6,Yes
+1736,27,Female,Undergraduate,Germany,TikTok,Married,7.7,7.3,3,8,5,Yes
+1737,29,Male,Undergraduate,UK,TikTok,Single,7.1,8.0,3,9,3,No
+1738,21,Male,PhD,France,TikTok,Married,11.3,5.9,3,6,5,Yes
+1739,27,Male,Undergraduate,France,Facebook,Married,8.1,8.2,3,5,7,Yes
+1740,25,Male,Graduate,Brazil,Instagram,Single,11.0,7.0,4,6,5,Yes
+1741,27,Female,Undergraduate,India,LinkedIn,Single,8.0,7.5,3,9,3,Yes
+1742,29,Female,Undergraduate,Japan,Facebook,Single,5.2,6.3,2,7,5,Yes
+1743,19,Male,Undergraduate,Australia,Instagram,Single,2.9,9.4,2,10,4,No
+1744,29,Female,Undergraduate,Japan,LinkedIn,In a Relationship,4.1,7.9,2,10,3,Yes
+1745,29,Female,Undergraduate,China,Snapchat,Single,4.5,7.0,2,8,3,No
+1746,22,Female,Undergraduate,Australia,LinkedIn,Married,9.7,6.0,4,6,9,Yes
+1747,26,Male,Undergraduate,France,LinkedIn,Married,6.5,6.7,2,8,5,Yes
+1748,21,Male,Undergraduate,Japan,LinkedIn,In a Relationship,5.5,6.2,2,8,6,Yes
+1749,28,Non-binary,Graduate,Canada,Twitter,Single,7.7,7.8,3,8,3,Yes
+1750,23,Female,Undergraduate,India,Snapchat,Married,6.8,6.1,2,8,5,Yes
+1751,18,Male,Undergraduate,Japan,Facebook,In a Relationship,10.9,6.7,3,4,6,Yes
+1752,26,Male,Undergraduate,India,Facebook,Married,9.3,6.2,4,6,10,Yes
+1753,18,Male,Undergraduate,UK,Instagram,In a Relationship,11.1,7.0,4,4,7,Yes
+1754,22,Female,Graduate,China,Facebook,In a Relationship,4.1,8.2,2,9,2,No
+1755,21,Female,Undergraduate,India,TikTok,Divorced,9.5,5.9,2,7,3,Yes
+1756,29,Female,High School,UK,LinkedIn,Divorced,7.6,6.8,4,7,4,Yes
+1757,20,Male,Undergraduate,Germany,Facebook,Single,7.2,5.5,4,5,2,Yes
+1758,23,Female,Undergraduate,UK,Instagram,Divorced,4.7,9.0,3,8,1,No
+1759,19,Female,Graduate,China,Instagram,In a Relationship,9.6,7.6,4,10,8,Yes
+1760,20,Male,High School,Brazil,TikTok,Married,11.7,4.8,4,7,9,Yes
+1761,22,Female,Graduate,Germany,Instagram,Married,4.0,6.5,2,7,1,Yes
+1762,26,Non-binary,Undergraduate,France,Twitter,Single,6.7,6.9,3,7,5,Yes
+1763,19,Male,Undergraduate,USA,LinkedIn,Divorced,10.1,6.5,3,6,5,Yes
+1764,27,Female,Graduate,UK,LinkedIn,Single,10.4,5.8,4,8,7,Yes
+1765,25,Male,Undergraduate,UK,LinkedIn,In a Relationship,8.0,5.7,2,4,9,Yes
+1766,19,Female,Undergraduate,India,Snapchat,Divorced,13.7,6.3,4,4,4,Yes
+1767,28,Female,High School,France,Facebook,Single,4.4,9.1,3,10,4,No
+1768,22,Female,High School,Japan,Twitter,Married,5.2,7.3,1,9,8,Yes
+1769,24,Female,Undergraduate,Canada,Facebook,Married,10.8,6.1,4,5,8,Yes
+1770,25,Male,High School,Australia,Twitter,Single,3.9,7.0,1,8,3,Yes
+1771,18,Female,Undergraduate,UK,Facebook,Single,10.9,5.3,4,6,6,Yes
+1772,23,Female,Undergraduate,Japan,TikTok,Single,8.4,6.1,3,6,6,Yes
+1773,18,Male,Undergraduate,Canada,Instagram,In a Relationship,8.2,7.9,3,6,7,Yes
+1774,19,Female,Undergraduate,Australia,Instagram,In a Relationship,8.9,4.6,3,5,2,Yes
+1775,18,Female,Undergraduate,USA,TikTok,Married,7.4,7.0,2,8,5,Yes
+1776,28,Male,Undergraduate,India,Twitter,In a Relationship,7.4,6.9,3,4,5,Yes
+1777,22,Female,PhD,Japan,Snapchat,In a Relationship,9.2,6.7,4,7,8,Yes
+1778,27,Female,High School,India,Twitter,Divorced,7.4,7.6,3,9,6,Yes
+1779,26,Male,Graduate,Australia,Instagram,In a Relationship,7.2,7.0,2,7,5,Yes
+1780,23,Non-binary,Undergraduate,Brazil,Snapchat,Divorced,9.5,6.1,3,6,2,Yes
+1781,28,Male,Undergraduate,UK,Facebook,In a Relationship,11.3,5.6,4,4,8,Yes
+1782,28,Male,Undergraduate,Germany,Snapchat,Married,7.5,8.2,3,8,4,Yes
+1783,18,Male,High School,Canada,Twitter,Single,11.6,7.3,4,5,5,Yes
+1784,18,Female,High School,France,TikTok,Married,8.1,9.7,4,10,11,Yes
+1785,19,Female,Undergraduate,China,Facebook,In a Relationship,7.1,6.7,3,7,4,Yes
+1786,26,Male,Undergraduate,UK,Twitter,Single,9.3,6.0,3,3,2,Yes
+1787,20,Male,Graduate,Germany,Facebook,Single,9.1,7.1,3,8,6,Yes
+1788,18,Female,Undergraduate,China,Snapchat,Single,12.3,6.6,4,8,8,Yes
+1789,22,Male,Undergraduate,Japan,Instagram,Divorced,11.9,6.9,4,7,8,Yes
+1790,24,Female,Graduate,China,Twitter,Married,10.5,7.3,4,8,9,Yes
+1791,23,Female,Undergraduate,USA,TikTok,Divorced,10.6,7.0,3,7,6,Yes
+1792,29,Female,Undergraduate,UK,Snapchat,Single,0.9,8.9,1,10,1,No
+1793,18,Non-binary,Undergraduate,India,Twitter,Married,10.9,7.6,3,8,9,Yes
+1794,22,Male,Graduate,Brazil,TikTok,Married,10.9,7.6,3,8,11,Yes
+1795,22,Non-binary,Graduate,France,Twitter,In a Relationship,6.7,4.7,2,7,3,Yes
+1796,23,Female,Undergraduate,India,Snapchat,Divorced,9.0,6.9,4,4,3,Yes
+1797,20,Female,Undergraduate,Germany,Twitter,Divorced,7.5,6.0,3,5,5,Yes
+1798,22,Male,Graduate,UK,Facebook,In a Relationship,11.3,7.4,3,5,8,Yes
+1799,24,Female,Undergraduate,Brazil,Snapchat,Divorced,6.9,4.7,3,2,0,Yes
+1800,22,Male,High School,China,Twitter,Single,7.6,8.3,3,7,3,Yes
+1801,22,Male,Undergraduate,UK,Instagram,Single,8.3,5.9,3,9,5,Yes
+1802,22,Male,Undergraduate,China,Twitter,Divorced,13.7,4.9,3,2,7,Yes
+1803,27,Female,Undergraduate,Japan,Facebook,In a Relationship,10.2,6.8,4,7,6,Yes
+1804,27,Female,Undergraduate,USA,TikTok,Married,11.4,5.9,4,6,12,Yes
+1805,20,Female,Undergraduate,Australia,TikTok,Divorced,6.0,8.9,2,9,3,Yes
+1806,18,Female,High School,UK,TikTok,Married,7.5,8.2,4,10,6,Yes
+1807,22,Male,Graduate,Germany,Instagram,In a Relationship,11.9,5.7,4,5,8,Yes
+1808,26,Female,Undergraduate,China,Facebook,Married,4.9,8.3,2,10,5,Yes
+1809,18,Male,Undergraduate,India,Snapchat,In a Relationship,8.7,6.1,4,6,6,Yes
+1810,20,Female,Undergraduate,Japan,TikTok,In a Relationship,13.7,5.4,4,5,5,Yes
+1811,21,Female,Undergraduate,Germany,Facebook,Single,7.5,7.6,3,7,2,Yes
+1812,18,Female,Undergraduate,France,Twitter,Single,6.4,8.5,2,7,3,Yes
+1813,18,Female,High School,Australia,Instagram,In a Relationship,10.1,6.0,4,4,9,Yes
+1814,25,Male,Graduate,Japan,Facebook,Divorced,5.0,6.9,2,9,2,Yes
+1815,19,Male,Graduate,USA,Facebook,Single,12.3,6.5,4,8,4,Yes
+1816,29,Female,Undergraduate,Australia,Snapchat,In a Relationship,6.0,6.2,2,8,7,Yes
+1817,25,Male,Undergraduate,China,Facebook,Married,6.4,8.6,2,9,8,Yes
+1818,24,Male,Undergraduate,Germany,Snapchat,Married,8.9,5.8,3,4,3,Yes
+1819,27,Female,Graduate,France,Instagram,Divorced,7.4,6.3,2,8,4,Yes
+1820,27,Female,Graduate,Canada,Instagram,Married,8.7,8.5,3,5,1,Yes
+1821,19,Male,Undergraduate,USA,Twitter,Married,10.8,6.6,3,4,7,Yes
+1822,23,Male,High School,Brazil,Snapchat,In a Relationship,8.6,8.7,3,10,10,Yes
+1823,23,Female,Graduate,China,Snapchat,Married,6.7,6.8,3,7,6,Yes
+1824,20,Female,Undergraduate,Canada,TikTok,Married,11.1,8.9,3,7,5,Yes
+1825,28,Male,Undergraduate,UK,TikTok,Married,6.6,7.6,3,9,3,Yes
+1826,19,Male,High School,France,Twitter,Married,8.1,6.0,3,8,4,Yes
+1827,29,Male,Undergraduate,India,Instagram,In a Relationship,8.1,6.0,3,6,5,Yes
+1828,18,Male,Graduate,Brazil,LinkedIn,Married,6.1,5.6,1,7,1,Yes
+1829,23,Male,PhD,Germany,TikTok,Divorced,9.8,5.2,3,6,6,Yes
+1830,29,Female,Undergraduate,France,Facebook,Single,8.2,6.1,4,4,5,Yes
+1831,22,Female,Undergraduate,Australia,Instagram,Divorced,11.4,5.3,4,5,5,Yes
+1832,28,Female,High School,Japan,LinkedIn,Single,7.0,4.4,3,7,8,Yes
+1833,26,Male,Undergraduate,Australia,Facebook,Divorced,11.0,7.2,3,6,5,Yes
+1834,18,Female,Undergraduate,Australia,Snapchat,Single,11.1,7.1,4,6,8,Yes
+1835,24,Male,Undergraduate,UK,Instagram,Single,8.7,7.0,3,8,2,Yes
+1836,22,Non-binary,Undergraduate,USA,Twitter,Single,12.8,4.9,4,5,7,Yes
+1837,22,Female,Undergraduate,India,Snapchat,Single,9.4,8.2,3,8,6,Yes
+1838,19,Male,High School,Brazil,Snapchat,In a Relationship,8.8,6.5,3,4,5,Yes
+1839,28,Female,Undergraduate,USA,Facebook,Divorced,8.2,5.9,3,7,4,Yes
+1840,20,Male,High School,France,Snapchat,Single,8.5,7.0,4,5,3,Yes
+1841,24,Female,Undergraduate,Australia,TikTok,Divorced,9.5,6.8,4,7,4,Yes
+1842,23,Male,PhD,UK,Instagram,Married,11.6,3.8,4,3,7,Yes
+1843,29,Male,Undergraduate,France,TikTok,Single,7.8,6.8,3,8,1,Yes
+1844,19,Female,Undergraduate,Japan,Facebook,Divorced,10.0,6.6,3,9,6,Yes
+1845,23,Male,Graduate,India,LinkedIn,In a Relationship,10.6,6.0,3,6,8,Yes
+1846,19,Female,PhD,Brazil,Facebook,Divorced,12.2,4.8,3,5,5,Yes
+1847,19,Male,Undergraduate,Japan,Instagram,Single,8.9,5.4,3,8,5,Yes
+1848,19,Female,Graduate,UK,Snapchat,Married,10.1,7.0,3,7,5,Yes
+1849,28,Female,Undergraduate,India,Twitter,Divorced,9.6,7.3,3,7,2,Yes
+1850,20,Female,Undergraduate,France,Facebook,Married,10.3,6.0,4,6,6,Yes
+1851,19,Male,Undergraduate,Australia,Instagram,In a Relationship,6.1,7.5,2,10,6,Yes
+1852,21,Male,Undergraduate,Australia,Twitter,Divorced,11.4,5.8,5,4,6,Yes
+1853,26,Male,Undergraduate,China,Snapchat,Divorced,9.4,5.7,3,5,4,Yes
+1854,23,Male,Undergraduate,Australia,LinkedIn,In a Relationship,10.2,6.7,3,7,8,Yes
+1855,18,Female,Undergraduate,Canada,Facebook,In a Relationship,7.6,5.7,3,10,4,Yes
+1856,25,Female,Undergraduate,Australia,LinkedIn,In a Relationship,8.9,8.6,3,8,4,Yes
+1857,29,Female,Undergraduate,Canada,Instagram,Single,9.5,5.1,3,3,4,Yes
+1858,24,Female,Undergraduate,Germany,LinkedIn,Single,7.0,7.2,3,8,2,Yes
+1859,27,Female,Undergraduate,Canada,LinkedIn,Divorced,7.0,7.1,3,7,1,Yes
+1860,20,Female,Graduate,India,Instagram,Divorced,11.3,6.4,3,7,7,Yes
+1861,18,Male,Graduate,Japan,Instagram,Divorced,8.7,8.2,5,5,9,Yes
+1862,22,Female,Graduate,India,Facebook,Married,8.8,4.0,4,3,3,Yes
+1863,21,Female,Undergraduate,Japan,LinkedIn,In a Relationship,7.3,7.3,4,7,5,Yes
+1864,27,Female,Graduate,China,Twitter,Divorced,11.8,6.0,4,8,6,Yes
+1865,25,Male,Undergraduate,Germany,Instagram,In a Relationship,9.6,7.1,4,5,3,Yes
+1866,18,Male,Undergraduate,Japan,Snapchat,Single,9.5,6.6,3,6,4,Yes
+1867,27,Male,High School,Japan,LinkedIn,In a Relationship,7.3,6.8,3,5,5,Yes
+1868,18,Female,Undergraduate,UK,Instagram,Married,7.5,5.7,3,7,7,Yes
+1869,29,Female,Undergraduate,USA,Twitter,Married,7.6,6.2,2,7,4,Yes
+1870,21,Male,Undergraduate,USA,Facebook,In a Relationship,10.7,9.5,4,5,6,Yes
+1871,25,Non-binary,Graduate,UK,LinkedIn,Married,7.0,7.5,3,10,7,Yes
+1872,22,Male,Undergraduate,Australia,Instagram,Married,9.4,7.6,4,4,8,Yes
+1873,19,Male,Undergraduate,UK,Instagram,Single,9.1,6.3,4,9,6,Yes
+1874,23,Male,PhD,Japan,Snapchat,Divorced,11.8,5.4,4,7,2,Yes
+1875,22,Female,Undergraduate,Japan,Snapchat,Married,7.9,7.6,3,8,5,Yes
+1876,19,Female,Undergraduate,UK,LinkedIn,Divorced,11.4,4.4,4,6,9,Yes
+1877,28,Male,Undergraduate,UK,Instagram,In a Relationship,10.8,5.7,3,5,7,Yes
+1878,28,Female,Undergraduate,Australia,LinkedIn,In a Relationship,7.2,6.6,4,5,5,Yes
+1879,28,Male,High School,India,Instagram,Married,6.8,7.9,3,8,5,Yes
+1880,20,Female,High School,Germany,Snapchat,In a Relationship,11.4,6.7,4,4,11,Yes
+1881,26,Female,Undergraduate,France,Twitter,Single,4.8,6.8,3,8,1,Yes
+1882,24,Female,Undergraduate,Japan,TikTok,Married,9.7,6.9,3,5,8,Yes
+1883,24,Male,Undergraduate,Germany,TikTok,Married,5.6,6.9,3,9,5,Yes
+1884,28,Non-binary,Undergraduate,UK,Instagram,Married,10.4,7.5,4,7,4,Yes
+1885,23,Female,Undergraduate,Australia,Snapchat,In a Relationship,8.5,7.0,3,8,6,Yes
+1886,25,Male,Graduate,Canada,Facebook,In a Relationship,8.4,8.5,4,8,5,Yes
+1887,21,Female,High School,Australia,Facebook,Married,8.0,6.5,4,10,3,Yes
+1888,25,Male,Undergraduate,Brazil,TikTok,Divorced,5.4,8.4,2,10,5,No
+1889,21,Female,Undergraduate,Brazil,Twitter,In a Relationship,11.9,6.3,3,8,6,Yes
+1890,25,Male,Undergraduate,Germany,TikTok,In a Relationship,8.3,6.1,3,5,8,Yes
+1891,26,Female,Undergraduate,USA,Instagram,Married,14.8,8.4,5,5,8,Yes
+1892,20,Female,Undergraduate,Brazil,Twitter,Divorced,8.0,8.1,2,4,7,Yes
+1893,20,Male,Graduate,Brazil,Facebook,Married,8.3,7.0,3,6,5,Yes
+1894,28,Male,Graduate,India,Snapchat,In a Relationship,6.2,7.8,2,8,6,Yes
+1895,19,Male,Undergraduate,Canada,Snapchat,Married,9.4,5.5,4,7,6,Yes
+1896,27,Male,Graduate,India,Instagram,Married,11.4,5.2,4,4,3,Yes
+1897,20,Male,Undergraduate,Canada,TikTok,Married,11.6,7.4,3,7,4,Yes
+1898,20,Female,Undergraduate,China,Instagram,Divorced,6.6,7.0,3,9,0,Yes
+1899,22,Male,Undergraduate,France,Snapchat,Married,11.6,6.1,4,5,8,Yes
+1900,22,Male,Undergraduate,Japan,Facebook,In a Relationship,10.6,6.1,3,4,7,Yes
+1901,19,Female,Graduate,Brazil,Snapchat,Married,10.8,6.5,4,6,9,Yes
+1902,29,Male,Undergraduate,Japan,Twitter,Divorced,6.4,6.8,3,8,2,Yes
+1903,27,Female,Undergraduate,Brazil,LinkedIn,Single,7.0,4.9,3,5,0,Yes
+1904,23,Female,Graduate,India,Snapchat,Divorced,9.3,8.0,3,7,7,Yes
+1905,22,Female,High School,France,Snapchat,Married,8.1,6.7,3,5,8,Yes
+1906,23,Female,Undergraduate,India,LinkedIn,Single,11.6,8.1,4,8,7,Yes
+1907,18,Female,High School,India,Twitter,Married,8.8,4.9,2,7,9,Yes
+1908,22,Male,Graduate,Canada,TikTok,Divorced,5.3,5.4,3,7,2,Yes
+1909,26,Male,Graduate,USA,Snapchat,Single,5.8,6.9,2,9,3,Yes
+1910,29,Male,Undergraduate,Australia,Instagram,Single,5.3,8.2,2,9,1,Yes
+1911,27,Female,Undergraduate,Germany,Snapchat,Married,7.7,5.6,3,9,4,Yes
+1912,19,Male,Undergraduate,Japan,Instagram,Married,10.2,5.2,3,4,4,Yes
+1913,18,Female,Graduate,China,Twitter,Divorced,10.1,6.9,3,7,4,Yes
+1914,27,Non-binary,Undergraduate,Brazil,Snapchat,Married,9.1,6.3,3,8,12,Yes
+1915,28,Female,Undergraduate,India,Twitter,Single,7.5,7.4,3,10,1,Yes
+1916,26,Female,Graduate,USA,Twitter,In a Relationship,8.0,6.5,3,8,4,Yes
+1917,27,Male,Undergraduate,India,TikTok,In a Relationship,11.7,6.6,4,4,8,Yes
+1918,26,Female,Undergraduate,France,Snapchat,Divorced,10.8,7.7,4,4,10,Yes
+1919,26,Female,Undergraduate,Canada,Instagram,Married,9.2,5.4,3,6,5,Yes
+1920,23,Male,PhD,China,Instagram,Divorced,10.8,7.6,4,7,4,Yes
+1921,25,Male,Undergraduate,Australia,Snapchat,In a Relationship,4.7,5.6,2,9,6,Yes
+1922,28,Female,High School,France,LinkedIn,In a Relationship,6.4,7.6,3,6,6,Yes
+1923,18,Female,Undergraduate,UK,TikTok,Married,9.1,8.1,3,8,5,Yes
+1924,27,Female,Undergraduate,China,TikTok,Single,6.6,6.5,2,3,2,Yes
+1925,21,Female,Undergraduate,India,TikTok,Married,6.3,7.7,3,7,6,Yes
+1926,18,Female,Undergraduate,France,Instagram,In a Relationship,10.8,5.9,4,7,7,Yes
+1927,25,Female,PhD,Australia,Twitter,Single,11.4,6.9,3,4,6,Yes
+1928,18,Male,Undergraduate,USA,LinkedIn,Divorced,10.0,4.2,3,3,5,Yes
+1929,20,Male,Undergraduate,USA,TikTok,In a Relationship,10.9,6.5,4,5,8,Yes
+1930,21,Male,Undergraduate,Japan,Instagram,Divorced,9.3,7.0,3,7,6,Yes
+1931,25,Female,Undergraduate,Australia,Instagram,Single,7.7,8.2,3,6,0,Yes
+1932,23,Female,Graduate,USA,Twitter,Divorced,10.8,7.3,4,6,4,Yes
+1933,27,Female,Undergraduate,France,Snapchat,In a Relationship,5.3,7.0,3,7,5,Yes
+1934,29,Male,Undergraduate,Japan,Snapchat,Married,4.1,7.7,3,10,6,No
+1935,24,Female,Undergraduate,USA,TikTok,Divorced,5.9,5.7,3,6,2,Yes
+1936,25,Female,Undergraduate,China,TikTok,In a Relationship,10.3,8.1,4,7,3,Yes
+1937,19,Female,Undergraduate,Canada,LinkedIn,In a Relationship,10.0,7.2,3,7,9,Yes
+1938,27,Female,High School,UK,Twitter,Single,9.0,4.8,3,5,6,Yes
+1939,28,Male,Graduate,Australia,TikTok,In a Relationship,11.4,6.5,4,7,8,Yes
+1940,25,Female,Graduate,France,Twitter,Married,6.3,7.4,3,9,4,Yes
+1941,20,Male,Undergraduate,Brazil,Instagram,Married,12.0,5.4,3,4,9,Yes
+1942,24,Male,PhD,India,TikTok,Divorced,8.0,6.9,3,7,3,Yes
+1943,20,Female,Undergraduate,France,Instagram,Divorced,8.5,5.9,3,5,6,Yes
+1944,24,Female,Undergraduate,USA,Facebook,Divorced,9.0,5.2,3,7,8,Yes
+1945,28,Female,Undergraduate,France,Twitter,Divorced,8.5,6.1,3,7,3,Yes
+1946,29,Female,Undergraduate,Brazil,Facebook,Married,7.4,7.1,3,7,7,Yes
+1947,19,Female,Undergraduate,India,TikTok,Single,11.0,7.3,4,7,4,Yes
+1948,27,Female,Undergraduate,Japan,Instagram,Divorced,8.4,6.8,3,8,6,Yes
+1949,23,Female,Undergraduate,USA,TikTok,Single,8.6,7.6,3,9,4,Yes
+1950,20,Male,Undergraduate,Germany,Facebook,In a Relationship,8.8,7.3,4,8,9,Yes
+1951,20,Male,Undergraduate,USA,TikTok,In a Relationship,10.1,5.4,4,7,6,Yes
+1952,26,Male,Graduate,UK,LinkedIn,Divorced,5.7,7.8,2,10,1,Yes
+1953,24,Male,Undergraduate,Germany,Snapchat,In a Relationship,6.7,7.7,2,6,5,Yes
+1954,22,Male,High School,UK,Facebook,Single,8.5,8.5,3,9,4,Yes
+1955,29,Male,Undergraduate,Brazil,TikTok,Single,8.9,7.1,3,6,5,Yes
+1956,27,Male,Undergraduate,Australia,Instagram,In a Relationship,12.5,4.9,5,4,8,Yes
+1957,24,Non-binary,Graduate,India,TikTok,Divorced,8.5,6.2,3,7,5,Yes
+1958,26,Male,Undergraduate,Canada,Instagram,Single,4.9,5.4,2,6,3,Yes
+1959,18,Female,Undergraduate,Japan,Snapchat,Single,8.4,7.3,3,6,3,Yes
+1960,24,Male,Graduate,Canada,TikTok,Married,10.1,8.1,3,7,8,Yes
+1961,23,Female,Undergraduate,China,Snapchat,Divorced,7.1,4.5,3,6,2,Yes
+1962,27,Male,High School,China,Facebook,Married,5.6,8.9,3,8,9,Yes
+1963,29,Male,Undergraduate,Brazil,Instagram,In a Relationship,9.1,7.1,3,5,7,Yes
+1964,26,Female,Graduate,Australia,LinkedIn,In a Relationship,9.3,5.5,3,8,8,Yes
+1965,18,Male,Undergraduate,China,Facebook,Married,7.1,7.2,3,6,5,Yes
+1966,21,Male,Undergraduate,USA,Instagram,Divorced,7.6,5.8,2,6,2,Yes
+1967,26,Male,Undergraduate,France,Snapchat,Single,10.9,6.8,4,8,7,Yes
+1968,21,Male,Undergraduate,UK,Twitter,In a Relationship,11.1,6.4,4,7,8,Yes
+1969,27,Male,Undergraduate,China,TikTok,Divorced,5.8,7.5,2,8,0,Yes
+1970,20,Male,Undergraduate,Brazil,Snapchat,Divorced,5.6,6.2,3,6,7,Yes
+1971,26,Female,High School,UK,Instagram,In a Relationship,8.9,5.9,4,6,8,Yes
+1972,19,Female,Graduate,USA,Instagram,In a Relationship,9.2,7.1,4,5,6,Yes
+1973,21,Female,Graduate,Australia,Instagram,Divorced,9.8,6.0,3,6,6,Yes
+1974,23,Male,Undergraduate,India,Instagram,Single,10.3,6.6,3,6,6,Yes
+1975,19,Female,Graduate,Canada,TikTok,Married,7.9,7.3,3,7,7,Yes
+1976,25,Male,High School,USA,Facebook,In a Relationship,7.7,6.6,2,6,4,Yes
+1977,25,Male,Undergraduate,Japan,LinkedIn,Married,6.8,8.1,3,5,6,Yes
+1978,18,Female,Undergraduate,Germany,Twitter,Divorced,8.3,6.6,3,9,5,Yes
+1979,29,Male,Graduate,Brazil,TikTok,Married,8.9,6.4,4,8,9,Yes
+1980,20,Male,Graduate,Canada,Instagram,Single,9.9,5.9,4,7,5,Yes
+1981,27,Female,Undergraduate,Japan,TikTok,Divorced,5.1,8.3,3,9,3,Yes
+1982,26,Female,Graduate,India,Snapchat,Single,9.9,5.8,3,6,3,Yes
+1983,22,Female,Undergraduate,Japan,LinkedIn,Divorced,8.5,8.0,3,6,4,Yes
+1984,23,Female,Graduate,Australia,Instagram,Single,10.5,6.6,3,5,7,Yes
+1985,21,Non-binary,PhD,Germany,Twitter,Divorced,7.4,9.6,3,10,2,No
+1986,27,Male,Undergraduate,UK,Instagram,Single,6.3,6.4,3,10,2,Yes
+1987,19,Male,Graduate,Canada,LinkedIn,Divorced,10.3,7.7,3,6,3,Yes
+1988,28,Male,High School,Germany,Twitter,Single,5.8,7.6,2,8,0,Yes
+1989,25,Male,Undergraduate,France,LinkedIn,Divorced,8.1,6.3,3,8,2,Yes
+1990,28,Male,Undergraduate,USA,Twitter,Single,5.6,7.7,2,8,4,Yes
+1991,23,Female,Undergraduate,France,Facebook,In a Relationship,8.2,7.2,3,7,6,Yes
+1992,22,Female,Graduate,USA,Facebook,Married,9.1,6.3,4,6,5,Yes
+1993,26,Female,Undergraduate,Australia,TikTok,Divorced,8.4,7.2,4,6,9,Yes
+1994,18,Male,Undergraduate,Germany,TikTok,Single,9.3,7.8,3,7,3,Yes
+1995,22,Female,Graduate,India,Twitter,In a Relationship,9.9,7.0,4,6,8,Yes
+1996,23,Female,PhD,China,Instagram,Divorced,9.3,6.2,4,3,5,Yes
+1997,22,Female,High School,Japan,Snapchat,Divorced,9.0,6.2,3,7,5,Yes
+1998,23,Male,PhD,China,Snapchat,Divorced,7.7,6.8,3,10,0,Yes
+1999,23,Female,High School,Germany,Instagram,Married,11.1,7.4,3,6,10,Yes
+2000,24,Male,Graduate,France,Instagram,Single,9.6,5.8,3,6,5,Yes
+2001,21,Male,Undergraduate,China,Facebook,Single,7.3,7.3,2,6,5,Yes
+2002,28,Male,Undergraduate,Brazil,Snapchat,Divorced,9.3,5.0,3,4,7,Yes
+2003,25,Female,Undergraduate,China,Twitter,Divorced,10.4,7.0,3,6,9,Yes
+2004,24,Female,Undergraduate,USA,LinkedIn,Divorced,8.6,7.5,3,8,2,Yes
+2005,26,Male,Undergraduate,Brazil,TikTok,In a Relationship,8.4,8.8,4,8,5,Yes
+2006,24,Male,High School,Canada,LinkedIn,Divorced,4.7,8.2,2,8,1,No
+2007,20,Male,Undergraduate,China,Facebook,Married,7.9,6.4,3,8,4,Yes
+2008,20,Male,Graduate,Brazil,Snapchat,Single,11.3,4.8,5,5,8,Yes
+2009,25,Male,Undergraduate,Germany,Instagram,Married,7.0,7.5,4,8,3,Yes
+2010,22,Male,Undergraduate,Japan,Snapchat,Divorced,8.9,6.3,3,8,4,Yes
+2011,21,Female,Undergraduate,Canada,Twitter,In a Relationship,7.7,7.2,3,9,3,Yes
+2012,25,Male,High School,India,Facebook,Divorced,9.1,5.9,3,8,6,Yes
+2013,23,Male,Graduate,India,Instagram,Divorced,9.8,6.4,4,4,5,Yes
+2014,19,Male,Graduate,Australia,LinkedIn,Divorced,10.6,4.7,4,6,7,Yes
+2015,21,Female,Undergraduate,China,Twitter,Divorced,7.1,5.9,2,9,5,Yes
+2016,29,Female,Undergraduate,Japan,LinkedIn,Divorced,8.0,5.6,3,4,1,Yes
+2017,28,Female,Graduate,UK,TikTok,Single,11.2,7.2,4,6,6,Yes
+2018,21,Male,Undergraduate,Brazil,Facebook,Married,10.9,5.5,3,5,5,Yes
+2019,23,Female,Graduate,Canada,Twitter,In a Relationship,9.2,8.0,3,7,7,Yes
+2020,23,Male,Undergraduate,Germany,Twitter,Divorced,5.1,6.4,3,9,1,Yes
+2021,18,Female,Graduate,China,LinkedIn,In a Relationship,9.5,8.7,3,5,10,Yes
+2022,25,Female,Undergraduate,Germany,Instagram,Single,11.9,4.3,5,5,11,Yes
+2023,23,Female,Undergraduate,UK,TikTok,Married,11.6,6.7,4,5,7,Yes
+2024,20,Female,PhD,Australia,LinkedIn,Divorced,10.5,6.5,3,8,5,Yes
+2025,26,Female,Undergraduate,UK,Twitter,Single,7.0,5.7,2,7,0,Yes
+2026,19,Male,Undergraduate,USA,Facebook,Single,9.9,6.0,4,6,2,Yes
+2027,28,Female,Undergraduate,France,Twitter,Married,9.5,6.3,3,5,8,Yes
+2028,25,Male,Undergraduate,Canada,Snapchat,Divorced,10.5,6.7,3,10,5,Yes
+2029,27,Female,Undergraduate,France,Facebook,Married,8.8,5.7,3,7,7,Yes
+2030,20,Male,Undergraduate,UK,Facebook,Married,11.3,6.7,4,4,6,Yes
+2031,29,Male,High School,Australia,Twitter,In a Relationship,7.7,7.0,3,6,6,Yes
+2032,22,Male,Undergraduate,Australia,Instagram,In a Relationship,9.0,7.4,4,8,1,Yes
+2033,23,Male,Graduate,India,Facebook,Married,8.1,5.9,4,5,5,Yes
+2034,27,Female,Undergraduate,China,Snapchat,In a Relationship,9.0,6.2,3,5,7,Yes
+2035,23,Female,Undergraduate,India,LinkedIn,Single,11.0,7.8,3,8,9,Yes
+2036,21,Male,Undergraduate,Canada,Instagram,Married,10.8,5.5,4,7,7,Yes
+2037,20,Male,High School,Canada,Instagram,Divorced,7.2,5.5,2,6,5,Yes
+2038,21,Female,Undergraduate,Canada,Instagram,Divorced,7.1,6.3,3,9,2,Yes
+2039,18,Male,Undergraduate,Germany,Facebook,Single,12.2,4.4,4,3,7,Yes
+2040,21,Female,Undergraduate,India,Instagram,Divorced,9.8,8.2,4,10,4,Yes
+2041,18,Female,Undergraduate,Germany,Twitter,Divorced,10.4,6.2,4,7,9,Yes
+2042,29,Female,Undergraduate,France,Instagram,Married,8.2,6.5,3,7,5,Yes
+2043,18,Female,High School,China,Snapchat,Single,13.5,6.7,4,5,6,Yes
+2044,27,Male,Undergraduate,UK,TikTok,Married,7.3,6.2,3,6,7,Yes
+2045,23,Female,Undergraduate,Brazil,Snapchat,Single,11.2,6.1,3,2,7,Yes
+2046,22,Male,Undergraduate,India,Facebook,Married,9.7,5.8,3,6,6,Yes
+2047,28,Male,Undergraduate,Brazil,Instagram,Married,4.8,5.5,2,7,5,Yes
+2048,21,Female,Graduate,Australia,Instagram,In a Relationship,7.8,6.9,3,4,4,Yes
+2049,28,Male,Undergraduate,India,Twitter,Divorced,6.8,8.0,3,9,4,Yes
+2050,20,Female,Undergraduate,France,LinkedIn,Single,11.8,6.3,4,5,7,Yes
+2051,18,Female,High School,India,Instagram,Divorced,12.5,7.0,4,8,5,Yes
+2052,23,Female,High School,Germany,Snapchat,In a Relationship,9.7,5.4,3,5,6,Yes
+2053,19,Female,Undergraduate,China,Facebook,Single,8.8,5.9,3,8,3,Yes
+2054,25,Male,Undergraduate,UK,TikTok,In a Relationship,6.8,5.7,2,6,3,Yes
+2055,27,Male,Graduate,Japan,Instagram,Divorced,10.5,6.8,3,6,6,Yes
+2056,22,Female,Undergraduate,UK,TikTok,Married,6.6,6.7,4,8,4,Yes
+2057,24,Male,PhD,UK,Instagram,In a Relationship,8.6,6.4,3,7,7,Yes
+2058,27,Female,High School,Australia,Facebook,In a Relationship,12.9,6.7,4,6,8,Yes
+2059,29,Female,High School,France,LinkedIn,Married,6.8,6.5,4,4,7,Yes
+2060,19,Female,High School,Brazil,Snapchat,Divorced,7.3,8.0,3,8,0,Yes
+2061,25,Male,Undergraduate,France,Facebook,In a Relationship,5.1,7.5,2,8,2,Yes
+2062,19,Male,Undergraduate,Japan,TikTok,Divorced,14.6,5.4,4,1,6,Yes
+2063,21,Male,Undergraduate,Australia,Instagram,Married,10.1,4.9,4,6,9,Yes
+2064,18,Male,High School,China,TikTok,Single,8.3,7.4,3,6,5,Yes
+2065,22,Female,Graduate,UK,Snapchat,In a Relationship,8.8,7.0,4,8,6,Yes
+2066,26,Male,Graduate,Germany,Facebook,Divorced,7.1,7.3,3,8,3,Yes
+2067,18,Male,Undergraduate,Australia,TikTok,Married,6.3,7.4,3,7,6,Yes
+2068,26,Male,High School,Canada,TikTok,Married,10.0,6.0,4,8,6,Yes
+2069,28,Female,Undergraduate,India,Snapchat,In a Relationship,8.1,6.6,2,9,8,Yes
+2070,25,Female,Undergraduate,France,Instagram,Single,10.0,6.0,2,6,5,Yes
+2071,23,Male,Undergraduate,Australia,TikTok,In a Relationship,9.0,7.9,4,9,9,Yes
+2072,24,Male,Undergraduate,Canada,Snapchat,Divorced,9.1,6.4,2,6,3,Yes
+2073,20,Male,Undergraduate,Brazil,Instagram,Married,5.1,6.6,2,9,4,Yes
+2074,18,Male,Undergraduate,Japan,LinkedIn,Single,11.8,7.5,4,6,4,Yes
+2075,22,Female,PhD,Japan,Instagram,Divorced,7.0,8.2,3,10,7,Yes
+2076,29,Female,Undergraduate,UK,LinkedIn,In a Relationship,6.1,7.3,3,9,5,Yes
+2077,29,Male,Graduate,UK,Facebook,Married,6.7,6.9,4,8,3,Yes
+2078,19,Male,Undergraduate,Australia,Snapchat,In a Relationship,5.7,6.8,2,4,3,Yes
+2079,22,Non-binary,Undergraduate,Australia,Instagram,Single,8.0,6.8,4,8,5,Yes
+2080,25,Male,Undergraduate,China,LinkedIn,Single,7.3,6.0,2,5,0,Yes
+2081,28,Female,High School,India,LinkedIn,Single,7.2,7.4,2,8,3,Yes
+2082,26,Male,High School,USA,Facebook,Single,5.0,8.9,2,10,1,No
+2083,19,Female,Undergraduate,Brazil,Twitter,Single,11.7,6.8,3,7,6,Yes
+2084,29,Male,Undergraduate,UK,Snapchat,In a Relationship,8.6,5.6,3,8,7,Yes
+2085,20,Female,Undergraduate,USA,Twitter,Single,7.9,7.3,3,7,4,Yes
+2086,20,Non-binary,Undergraduate,USA,Instagram,Single,8.4,6.9,3,5,4,Yes
+2087,18,Male,Undergraduate,India,Snapchat,Married,11.7,6.7,3,5,8,Yes
+2088,25,Male,High School,Germany,Facebook,Single,8.1,6.0,3,6,8,Yes
+2089,23,Male,Undergraduate,Germany,Instagram,Married,6.5,7.0,3,8,8,Yes
+2090,29,Male,Undergraduate,UK,Snapchat,Married,7.6,7.7,3,9,5,Yes
+2091,25,Male,High School,Canada,Snapchat,Married,6.4,6.0,3,8,7,Yes
+2092,28,Male,PhD,India,Twitter,In a Relationship,6.6,6.6,2,10,7,Yes
+2093,26,Female,Undergraduate,India,Instagram,In a Relationship,8.3,6.5,3,5,5,Yes
+2094,22,Male,Graduate,France,Facebook,Divorced,11.3,7.3,3,8,6,Yes
+2095,29,Male,Undergraduate,USA,Facebook,Divorced,11.8,7.4,5,7,7,Yes
+2096,20,Female,Undergraduate,France,Instagram,Married,12.3,4.2,5,4,7,Yes
+2097,22,Male,Undergraduate,USA,Instagram,In a Relationship,9.1,7.6,4,6,6,Yes
+2098,22,Female,High School,Germany,LinkedIn,Single,13.7,7.1,5,5,6,Yes
+2099,22,Male,Undergraduate,UK,TikTok,Divorced,10.3,7.6,3,6,5,Yes
+2100,20,Female,Graduate,Brazil,Twitter,In a Relationship,7.6,6.3,2,9,5,Yes
+2101,28,Female,Undergraduate,Germany,Instagram,Single,8.2,6.5,3,8,5,Yes
+2102,27,Female,Undergraduate,India,Instagram,Single,6.9,5.4,3,8,4,Yes
+2103,21,Non-binary,Undergraduate,Brazil,TikTok,In a Relationship,6.9,4.9,3,7,7,Yes
+2104,26,Male,Graduate,Australia,TikTok,Divorced,6.1,6.7,1,7,8,Yes
+2105,27,Non-binary,High School,Brazil,Snapchat,In a Relationship,7.9,6.9,3,8,5,Yes
+2106,26,Male,Undergraduate,Brazil,Facebook,Divorced,9.9,6.7,3,7,5,Yes
+2107,19,Male,Undergraduate,Germany,Twitter,Married,11.9,7.0,4,6,9,Yes
+2108,25,Male,Graduate,India,Snapchat,In a Relationship,6.1,10.0,3,10,7,No
+2109,25,Female,PhD,Brazil,Instagram,In a Relationship,8.0,6.4,3,5,7,Yes
+2110,24,Male,Undergraduate,Germany,TikTok,Divorced,9.8,5.5,4,6,3,Yes
+2111,25,Female,Graduate,Germany,LinkedIn,Divorced,8.9,7.2,3,7,3,Yes
+2112,20,Female,Graduate,Brazil,Facebook,In a Relationship,11.0,6.6,3,5,8,Yes
+2113,23,Female,Undergraduate,USA,Snapchat,Single,8.1,6.2,3,8,3,Yes
+2114,18,Female,Undergraduate,India,LinkedIn,Single,12.5,7.0,4,8,3,Yes
+2115,24,Male,Undergraduate,Japan,Facebook,Single,8.8,5.9,2,8,3,Yes
+2116,18,Male,PhD,Brazil,LinkedIn,Married,11.5,6.1,3,5,6,Yes
+2117,26,Male,Undergraduate,France,TikTok,Married,7.6,6.8,3,8,4,Yes
+2118,18,Male,Graduate,France,Snapchat,Divorced,10.1,5.5,5,7,10,Yes
+2119,18,Male,Undergraduate,Australia,Snapchat,Married,6.8,5.3,2,7,6,Yes
+2120,24,Male,Graduate,India,Facebook,Single,7.1,7.2,2,7,4,Yes
+2121,19,Male,Undergraduate,Germany,LinkedIn,In a Relationship,9.4,8.0,4,8,9,Yes
+2122,22,Non-binary,Undergraduate,China,TikTok,Married,9.4,7.6,3,10,10,Yes
+2123,25,Female,Graduate,UK,Instagram,Married,14.0,6.9,5,6,10,Yes
+2124,25,Male,Graduate,Canada,Snapchat,Single,7.8,6.0,3,5,6,Yes
+2125,20,Female,Graduate,China,Instagram,Married,6.8,7.2,2,6,4,Yes
+2126,24,Male,High School,India,TikTok,Divorced,12.2,4.7,4,4,4,Yes
+2127,20,Male,Undergraduate,India,Snapchat,In a Relationship,11.8,6.4,4,4,10,Yes
+2128,23,Female,Undergraduate,Brazil,Snapchat,Single,6.7,8.4,4,8,5,Yes
+2129,23,Female,Undergraduate,Brazil,LinkedIn,Divorced,9.9,7.9,3,10,7,Yes
+2130,20,Male,Undergraduate,China,Instagram,Single,11.3,8.3,4,6,6,Yes
+2131,24,Non-binary,Undergraduate,Germany,LinkedIn,Divorced,9.1,7.6,3,5,3,Yes
+2132,20,Female,Undergraduate,Australia,Twitter,In a Relationship,10.3,6.9,4,6,6,Yes
+2133,25,Female,PhD,Brazil,Instagram,In a Relationship,7.3,7.8,4,8,8,Yes
+2134,27,Female,Undergraduate,Canada,Instagram,Divorced,9.2,7.3,4,5,3,Yes
+2135,21,Female,Undergraduate,Canada,Twitter,Divorced,8.4,5.9,3,5,5,Yes
+2136,18,Male,Undergraduate,Australia,TikTok,Divorced,4.7,5.8,2,10,1,Yes
+2137,21,Male,Undergraduate,USA,TikTok,Divorced,9.8,7.4,3,8,5,Yes
+2138,24,Male,Undergraduate,USA,Snapchat,Divorced,5.4,9.3,2,8,1,No
+2139,28,Male,Graduate,India,Facebook,Divorced,10.0,7.4,3,5,5,Yes
+2140,21,Female,Graduate,Brazil,LinkedIn,In a Relationship,7.1,5.0,3,6,5,Yes
+2141,23,Male,Graduate,France,Facebook,Divorced,4.1,6.9,2,6,0,No
+2142,26,Non-binary,PhD,China,Snapchat,Married,4.9,7.1,3,7,6,Yes
+2143,18,Female,Undergraduate,Japan,Facebook,In a Relationship,9.9,4.7,4,8,8,Yes
+2144,22,Female,Undergraduate,Australia,Instagram,Single,9.6,5.2,3,6,5,Yes
+2145,28,Female,Undergraduate,India,Instagram,In a Relationship,5.2,7.2,3,7,2,Yes
+2146,24,Female,Undergraduate,France,Twitter,Single,6.7,7.3,3,9,1,Yes
+2147,18,Male,Undergraduate,Brazil,Twitter,Single,10.0,5.5,3,4,10,Yes
+2148,21,Female,Undergraduate,France,Snapchat,Married,11.3,4.9,4,4,2,Yes
+2149,23,Male,Undergraduate,France,Snapchat,Divorced,6.6,8.2,2,5,1,Yes
+2150,19,Female,Undergraduate,Australia,Snapchat,Divorced,10.6,6.0,4,8,10,Yes
+2151,27,Male,Undergraduate,India,Instagram,In a Relationship,4.7,7.1,2,8,9,Yes
+2152,22,Female,Undergraduate,Germany,Facebook,Divorced,9.8,6.0,4,5,8,Yes
+2153,28,Female,Undergraduate,Canada,LinkedIn,Married,9.5,5.8,3,7,8,Yes
+2154,27,Male,Undergraduate,China,Snapchat,In a Relationship,9.2,7.9,4,6,5,Yes
+2155,18,Male,Undergraduate,India,Snapchat,In a Relationship,12.0,5.3,4,4,5,Yes
+2156,23,Non-binary,Graduate,Japan,Instagram,In a Relationship,10.9,6.5,4,5,8,Yes
+2157,23,Female,High School,France,LinkedIn,Divorced,12.7,6.1,4,3,5,Yes
+2158,21,Female,Undergraduate,Germany,Instagram,Divorced,9.6,4.6,4,4,8,Yes
+2159,25,Female,Graduate,Australia,LinkedIn,Divorced,12.3,6.4,4,5,2,Yes
+2160,21,Male,Undergraduate,UK,Instagram,In a Relationship,7.5,5.3,4,6,6,Yes
+2161,25,Male,Undergraduate,China,Facebook,In a Relationship,8.2,7.4,3,5,8,Yes
+2162,25,Male,Undergraduate,China,Snapchat,Single,8.4,5.6,3,6,6,Yes
+2163,22,Female,Undergraduate,Canada,TikTok,Single,7.1,7.5,3,8,5,Yes
+2164,21,Male,Graduate,UK,TikTok,Divorced,4.7,6.9,2,9,3,Yes
+2165,29,Female,Graduate,Brazil,Snapchat,In a Relationship,9.5,5.9,3,5,7,Yes
+2166,19,Female,Undergraduate,UK,Snapchat,Divorced,7.9,7.0,2,7,6,Yes
+2167,28,Female,Undergraduate,France,Snapchat,Divorced,7.2,5.4,3,6,4,Yes
+2168,20,Female,Undergraduate,France,Snapchat,Single,12.8,6.0,5,3,7,Yes
+2169,20,Non-binary,Undergraduate,France,LinkedIn,Married,10.7,7.2,4,6,7,Yes
+2170,21,Male,Undergraduate,France,Facebook,Divorced,12.9,7.1,4,7,6,Yes
+2171,21,Female,Undergraduate,India,TikTok,Married,9.6,6.1,3,7,4,Yes
+2172,27,Female,Undergraduate,China,Twitter,Married,9.3,6.3,3,7,4,Yes
+2173,28,Female,Undergraduate,UK,TikTok,In a Relationship,7.5,5.4,3,2,5,Yes
+2174,28,Female,High School,China,TikTok,In a Relationship,6.3,6.3,3,6,5,Yes
+2175,22,Male,Undergraduate,Japan,Instagram,Divorced,10.3,4.9,3,6,3,Yes
+2176,21,Male,Undergraduate,UK,Snapchat,Single,8.5,7.2,3,10,2,Yes
+2177,28,Female,Graduate,India,Snapchat,Single,9.3,7.4,3,7,4,Yes
+2178,27,Male,High School,Japan,Snapchat,Divorced,7.1,6.5,3,7,5,Yes
+2179,25,Female,Undergraduate,China,Instagram,Divorced,8.2,5.7,3,6,0,Yes
+2180,23,Female,Graduate,Japan,Facebook,Single,8.8,7.0,3,5,3,Yes
+2181,23,Male,Undergraduate,Canada,Facebook,Married,11.2,5.5,5,6,8,Yes
+2182,25,Female,Undergraduate,Japan,Twitter,Divorced,7.8,7.5,2,5,6,Yes
+2183,24,Male,High School,UK,Facebook,Married,11.2,8.3,4,7,12,Yes
+2184,27,Female,Undergraduate,France,Facebook,Divorced,6.4,6.2,3,7,3,Yes
+2185,28,Female,Undergraduate,France,Snapchat,Divorced,8.5,6.0,3,7,4,Yes
+2186,29,Female,Undergraduate,Brazil,LinkedIn,Married,6.4,5.6,4,5,5,Yes
+2187,27,Male,Undergraduate,China,TikTok,Married,10.4,6.6,4,5,8,Yes
+2188,25,Male,Graduate,Canada,Facebook,Single,7.0,7.0,3,8,3,Yes
+2189,19,Female,Undergraduate,UK,Facebook,Divorced,8.4,6.5,4,7,4,Yes
+2190,26,Female,High School,UK,Instagram,In a Relationship,5.9,7.1,2,7,2,Yes
+2191,18,Female,Graduate,Australia,Twitter,In a Relationship,10.2,5.4,4,4,4,Yes
+2192,25,Male,Undergraduate,USA,LinkedIn,Divorced,9.8,4.9,4,7,6,Yes
+2193,29,Male,Graduate,China,Instagram,Divorced,8.8,5.9,3,6,4,Yes
+2194,28,Male,Undergraduate,UK,Snapchat,Divorced,7.7,4.9,3,4,6,Yes
+2195,29,Female,Graduate,Germany,TikTok,Married,6.5,6.1,3,7,6,Yes
+2196,29,Male,Undergraduate,UK,Twitter,In a Relationship,7.2,7.2,3,6,3,Yes
+2197,21,Male,Graduate,Australia,Instagram,In a Relationship,8.9,6.7,3,7,10,Yes
+2198,21,Female,Graduate,Japan,Facebook,In a Relationship,9.9,4.7,3,7,7,Yes
+2199,22,Male,Undergraduate,India,Facebook,Divorced,9.6,7.6,4,5,3,Yes
+2200,25,Non-binary,Undergraduate,India,Twitter,Married,12.1,6.0,4,6,7,Yes
+2201,22,Female,Undergraduate,Germany,Facebook,Divorced,9.3,5.3,3,6,2,Yes
+2202,25,Female,Undergraduate,Germany,Instagram,Single,9.3,6.2,3,3,5,Yes
+2203,27,Male,Undergraduate,Brazil,Instagram,Single,8.3,6.2,3,8,4,Yes
+2204,18,Male,Undergraduate,India,Facebook,In a Relationship,9.3,5.7,3,9,11,Yes
+2205,29,Female,Undergraduate,Japan,Facebook,Divorced,8.5,7.5,3,7,5,Yes
+2206,27,Female,Undergraduate,India,Snapchat,Single,7.4,5.8,3,9,8,Yes
+2207,26,Female,Undergraduate,USA,TikTok,Single,8.3,6.9,3,5,2,Yes
+2208,23,Male,Undergraduate,China,Twitter,Divorced,11.3,5.0,3,4,5,Yes
+2209,20,Female,High School,India,Instagram,Married,8.6,6.7,3,7,8,Yes
+2210,25,Female,High School,France,Twitter,Divorced,9.4,6.9,4,5,6,Yes
+2211,26,Female,Undergraduate,Brazil,Snapchat,Divorced,3.4,7.8,1,9,2,Yes
+2212,23,Female,Undergraduate,Australia,Instagram,Married,8.6,6.8,4,8,4,Yes
+2213,28,Female,Undergraduate,Germany,Snapchat,In a Relationship,7.0,6.7,2,6,1,Yes
+2214,24,Female,Undergraduate,USA,Snapchat,In a Relationship,9.0,5.6,4,8,6,Yes
+2215,18,Male,Undergraduate,Germany,LinkedIn,In a Relationship,9.5,5.5,4,3,6,Yes
+2216,22,Female,Graduate,Brazil,Facebook,Married,9.5,6.9,3,6,7,Yes
+2217,22,Male,High School,UK,LinkedIn,Single,8.4,5.5,2,6,1,Yes
+2218,27,Male,Undergraduate,USA,Twitter,Married,9.0,5.2,3,5,5,Yes
+2219,21,Male,Undergraduate,Canada,Twitter,Divorced,6.0,8.5,3,8,4,No
+2220,23,Male,Graduate,USA,Facebook,Married,9.2,6.4,4,9,8,Yes
+2221,24,Male,Graduate,Brazil,LinkedIn,Single,6.9,7.6,3,10,4,Yes
+2222,26,Male,High School,Australia,Twitter,Single,10.7,7.3,3,8,5,Yes
+2223,18,Female,Undergraduate,USA,LinkedIn,Divorced,8.1,6.8,3,9,2,Yes
+2224,23,Female,Graduate,Brazil,Facebook,In a Relationship,11.0,6.0,4,5,9,Yes
+2225,24,Male,Undergraduate,Japan,Instagram,Single,8.8,6.3,4,5,6,Yes
+2226,20,Female,Undergraduate,China,Snapchat,Single,5.9,8.7,2,7,2,Yes
+2227,25,Female,Undergraduate,India,Snapchat,Single,6.8,6.4,3,6,5,Yes
+2228,22,Male,Undergraduate,Japan,LinkedIn,Divorced,10.9,6.5,4,5,5,Yes
+2229,26,Male,Graduate,Brazil,Twitter,Single,10.0,7.2,4,7,4,Yes
+2230,22,Female,PhD,France,LinkedIn,In a Relationship,6.6,7.3,2,8,7,Yes
+2231,26,Female,Graduate,UK,LinkedIn,Divorced,11.5,7.4,4,6,6,Yes
+2232,27,Female,Undergraduate,India,TikTok,In a Relationship,8.2,6.4,2,7,5,Yes
+2233,21,Male,Graduate,France,Snapchat,Single,11.2,7.0,3,8,3,Yes
+2234,26,Male,High School,Australia,Facebook,Single,6.0,5.3,3,5,1,Yes
+2235,22,Male,Undergraduate,Germany,LinkedIn,In a Relationship,8.3,8.1,3,9,8,Yes
+2236,27,Male,Graduate,Canada,TikTok,Divorced,9.0,7.8,3,4,5,Yes
+2237,26,Male,Undergraduate,India,TikTok,Divorced,7.8,6.5,3,6,2,Yes
+2238,20,Male,Undergraduate,Japan,Snapchat,In a Relationship,3.8,7.9,2,10,2,Yes
+2239,21,Female,Undergraduate,UK,Snapchat,Single,9.0,7.5,4,8,9,Yes
+2240,26,Female,Graduate,France,Snapchat,Married,4.5,6.3,2,7,5,Yes
+2241,27,Male,Undergraduate,Brazil,Facebook,In a Relationship,6.1,6.9,2,9,7,Yes
+2242,28,Female,Undergraduate,India,TikTok,In a Relationship,5.2,5.9,2,8,8,Yes
+2243,23,Male,Undergraduate,Germany,Twitter,In a Relationship,11.3,7.4,5,7,6,Yes
+2244,19,Male,Graduate,Brazil,Facebook,Single,12.7,6.9,4,5,10,Yes
+2245,24,Male,Graduate,France,Instagram,Divorced,9.5,6.3,4,8,3,Yes
+2246,19,Female,Undergraduate,UK,LinkedIn,Single,9.3,6.2,4,5,6,Yes
+2247,28,Non-binary,Undergraduate,USA,Snapchat,In a Relationship,8.1,6.6,4,6,6,Yes
+2248,19,Female,Undergraduate,Germany,TikTok,Single,12.1,5.3,4,8,7,Yes
+2249,28,Male,PhD,Brazil,LinkedIn,Single,4.0,7.2,2,8,2,Yes
+2250,18,Female,Undergraduate,Germany,Facebook,In a Relationship,7.8,5.8,3,4,7,Yes
+2251,28,Male,Graduate,Australia,Instagram,Single,10.0,7.4,3,8,8,Yes
+2252,28,Female,Undergraduate,Brazil,Facebook,Married,10.4,7.6,4,9,9,Yes
+2253,29,Female,Graduate,India,Facebook,Single,9.0,7.6,4,7,4,Yes
+2254,28,Male,Graduate,USA,Twitter,Single,5.9,5.9,2,4,1,Yes
+2255,20,Female,Undergraduate,USA,LinkedIn,Divorced,11.6,6.1,4,5,5,Yes
+2256,23,Female,PhD,Canada,Twitter,Divorced,11.7,6.8,4,9,7,Yes
+2257,25,Male,Undergraduate,Germany,Facebook,In a Relationship,10.0,7.3,3,7,8,Yes
+2258,26,Female,Undergraduate,Japan,Instagram,In a Relationship,3.4,5.7,1,9,6,Yes
+2259,24,Male,Undergraduate,USA,TikTok,Divorced,9.0,7.4,3,8,3,Yes
+2260,21,Female,Graduate,USA,TikTok,Married,10.6,5.2,3,7,5,Yes
+2261,23,Female,Undergraduate,Australia,LinkedIn,Single,8.0,6.6,2,10,2,Yes
+2262,22,Female,Undergraduate,China,Snapchat,Married,9.6,7.8,4,9,6,Yes
+2263,25,Female,Undergraduate,Australia,Snapchat,Married,7.6,8.0,4,8,6,Yes
+2264,18,Female,Undergraduate,Australia,TikTok,Divorced,8.3,8.1,4,6,5,Yes
+2265,18,Male,Undergraduate,China,Facebook,In a Relationship,13.0,5.0,3,5,6,Yes
+2266,28,Female,Undergraduate,Germany,Facebook,Single,8.4,5.9,3,6,2,Yes
+2267,23,Male,Graduate,Brazil,Twitter,In a Relationship,6.8,6.4,2,8,4,Yes
+2268,27,Female,Undergraduate,UK,LinkedIn,Married,5.4,7.0,2,7,8,Yes
+2269,29,Male,Undergraduate,Japan,Twitter,Married,6.1,7.3,3,7,4,Yes
+2270,19,Male,Undergraduate,USA,Snapchat,In a Relationship,8.1,8.1,3,8,3,Yes
+2271,22,Female,Undergraduate,Canada,TikTok,In a Relationship,9.5,5.6,3,5,8,Yes
+2272,18,Male,Graduate,Japan,Facebook,Divorced,11.0,5.7,3,6,5,Yes
+2273,24,Female,Graduate,Brazil,TikTok,In a Relationship,9.8,8.0,3,8,5,Yes
+2274,18,Male,Undergraduate,China,Instagram,In a Relationship,8.5,5.6,3,9,5,Yes
+2275,21,Male,Graduate,Japan,TikTok,Divorced,11.2,7.0,4,5,5,Yes
+2276,26,Female,Graduate,USA,Instagram,In a Relationship,10.9,6.3,4,7,7,Yes
+2277,18,Male,Graduate,Japan,Twitter,Married,9.5,7.0,4,4,9,Yes
+2278,21,Male,Undergraduate,UK,Twitter,In a Relationship,7.3,6.1,3,7,7,Yes
+2279,23,Female,PhD,China,Snapchat,Single,9.2,7.3,3,7,5,Yes
+2280,23,Male,Undergraduate,Japan,TikTok,Married,13.3,5.4,3,6,11,Yes
+2281,29,Female,Undergraduate,USA,TikTok,Divorced,5.7,5.7,2,6,2,Yes
+2282,25,Male,High School,USA,Instagram,Married,7.5,7.4,4,8,4,Yes
+2283,18,Male,Undergraduate,Japan,Twitter,Divorced,10.1,4.0,4,7,6,Yes
+2284,24,Female,Undergraduate,Germany,Instagram,Single,9.9,5.9,4,4,5,Yes
+2285,18,Male,Undergraduate,Canada,Twitter,Single,6.0,7.4,2,5,0,Yes
+2286,24,Male,Undergraduate,France,Instagram,Married,11.4,7.0,4,8,11,Yes
+2287,20,Male,Graduate,Australia,Twitter,In a Relationship,12.2,7.4,4,5,6,Yes
+2288,28,Male,Graduate,China,Instagram,Married,7.2,8.7,2,9,7,Yes
+2289,25,Female,Undergraduate,France,Twitter,Married,14.0,7.4,4,8,10,Yes
+2290,20,Male,Graduate,Brazil,LinkedIn,Single,12.1,6.4,3,7,0,Yes
+2291,18,Female,Graduate,Brazil,Instagram,Divorced,12.3,7.3,4,5,7,Yes
+2292,25,Female,Graduate,USA,TikTok,Married,11.0,6.5,4,4,11,Yes
+2293,20,Male,Undergraduate,Brazil,Snapchat,In a Relationship,11.9,6.9,4,5,7,Yes
+2294,19,Female,Undergraduate,Germany,LinkedIn,Single,9.8,5.9,3,6,1,Yes
+2295,18,Male,Graduate,Canada,LinkedIn,Married,9.8,7.0,4,6,7,Yes
+2296,20,Non-binary,Undergraduate,Brazil,Instagram,Married,7.7,6.4,4,9,7,Yes
+2297,19,Male,Undergraduate,UK,Snapchat,In a Relationship,8.6,6.5,4,8,6,Yes
+2298,19,Female,Undergraduate,Canada,TikTok,Married,9.2,7.1,3,6,5,Yes
+2299,23,Female,Undergraduate,Germany,LinkedIn,Married,9.1,8.7,3,9,4,Yes
+2300,29,Male,Undergraduate,France,TikTok,Married,11.0,6.7,5,8,4,Yes
+2301,18,Female,Undergraduate,Canada,Twitter,Married,5.8,7.1,2,7,1,No
+2302,19,Female,Undergraduate,Canada,Snapchat,In a Relationship,12.5,5.3,4,6,8,Yes
+2303,23,Male,Graduate,France,Facebook,Married,7.0,7.8,2,6,6,Yes
+2304,20,Male,Graduate,Germany,Twitter,Married,9.4,6.3,3,6,7,Yes
+2305,21,Female,Undergraduate,Brazil,Snapchat,Married,8.0,7.2,3,6,7,Yes
+2306,18,Female,PhD,USA,Instagram,Single,13.7,6.6,4,7,8,Yes
+2307,25,Non-binary,Undergraduate,China,Instagram,In a Relationship,7.6,8.1,3,7,8,Yes
+2308,24,Female,Undergraduate,France,TikTok,Single,9.8,7.4,5,7,5,Yes
+2309,24,Female,Graduate,France,LinkedIn,Single,9.9,5.3,3,7,6,Yes
+2310,20,Female,Graduate,France,Facebook,In a Relationship,7.3,5.2,3,10,6,Yes
+2311,27,Male,Graduate,France,Instagram,Single,8.0,7.5,3,7,4,Yes
+2312,27,Male,Undergraduate,China,Snapchat,Single,10.6,6.5,4,5,5,Yes
+2313,20,Female,Graduate,China,LinkedIn,Single,7.9,7.2,3,7,4,Yes
+2314,19,Female,Undergraduate,Brazil,LinkedIn,In a Relationship,11.5,8.0,3,5,11,Yes
+2315,29,Male,Graduate,Japan,Snapchat,Married,7.1,6.3,2,6,8,Yes
+2316,18,Male,Graduate,Japan,LinkedIn,Divorced,12.3,7.4,4,7,3,Yes
+2317,24,Female,Undergraduate,India,Instagram,Divorced,12.3,5.5,5,4,7,Yes
+2318,24,Female,Undergraduate,France,Snapchat,In a Relationship,4.8,8.8,3,10,4,No
+2319,29,Male,Graduate,France,Snapchat,Divorced,5.1,8.0,3,9,5,No
+2320,19,Male,Undergraduate,Canada,TikTok,In a Relationship,8.9,5.2,2,6,6,Yes
+2321,24,Male,High School,Japan,Facebook,In a Relationship,11.7,5.8,3,6,8,Yes
+2322,25,Male,Graduate,Brazil,TikTok,Divorced,9.7,8.5,3,7,4,Yes
+2323,18,Male,Undergraduate,USA,Facebook,Single,7.5,8.7,3,5,5,Yes
+2324,26,Male,Graduate,India,Snapchat,Married,9.8,7.1,3,7,4,Yes
+2325,24,Female,Undergraduate,India,LinkedIn,Divorced,7.0,7.3,3,8,3,Yes
+2326,20,Male,Undergraduate,Brazil,Facebook,Divorced,11.3,6.5,3,5,4,Yes
+2327,25,Female,Graduate,USA,Snapchat,Divorced,9.7,7.0,4,8,4,Yes
+2328,24,Female,Undergraduate,Canada,Snapchat,Divorced,7.0,6.8,3,8,2,Yes
+2329,28,Male,Undergraduate,China,TikTok,In a Relationship,7.9,8.0,2,8,8,No
+2330,25,Female,Graduate,Australia,TikTok,In a Relationship,11.0,6.9,4,6,7,Yes
+2331,23,Male,Undergraduate,Japan,LinkedIn,Married,5.2,6.3,2,9,8,Yes
+2332,26,Female,Undergraduate,France,Twitter,Married,9.0,7.3,3,5,6,Yes
+2333,22,Male,Undergraduate,Brazil,Instagram,Divorced,7.0,7.1,3,7,1,Yes
+2334,20,Female,Graduate,Japan,Twitter,Divorced,9.6,6.2,3,8,4,Yes
+2335,20,Female,Graduate,France,Twitter,Divorced,10.5,8.3,4,8,6,Yes
+2336,18,Male,Graduate,Australia,LinkedIn,Married,14.0,6.0,4,4,12,Yes
+2337,29,Male,Undergraduate,Australia,Facebook,Divorced,7.7,4.9,2,7,3,Yes
+2338,25,Female,Graduate,China,LinkedIn,Single,11.5,6.0,4,5,9,Yes
+2339,19,Female,Undergraduate,Germany,LinkedIn,Married,8.1,7.8,3,8,6,Yes
+2340,20,Male,Undergraduate,Australia,Snapchat,Single,8.6,5.8,4,7,3,Yes
+2341,25,Female,Undergraduate,Japan,Snapchat,Divorced,9.8,7.5,3,9,6,Yes
+2342,25,Male,Graduate,UK,Snapchat,In a Relationship,9.0,5.7,3,7,9,Yes
+2343,28,Female,Graduate,UK,Instagram,Single,7.3,8.2,4,10,5,Yes
+2344,21,Male,Undergraduate,France,Facebook,Married,8.7,6.1,3,4,4,Yes
+2345,21,Female,Undergraduate,France,Facebook,Single,12.1,5.8,4,2,7,Yes
+2346,22,Male,Graduate,Germany,Snapchat,Married,8.6,6.3,3,3,11,Yes
+2347,23,Male,High School,UK,Twitter,Divorced,7.0,7.5,2,9,0,Yes
+2348,22,Male,PhD,France,Instagram,Single,7.5,8.7,3,9,4,Yes
+2349,24,Male,Undergraduate,Australia,Twitter,In a Relationship,10.1,6.5,3,5,6,Yes
+2350,19,Female,Undergraduate,France,TikTok,Single,14.3,5.8,5,4,5,Yes
+2351,24,Male,Undergraduate,India,Facebook,In a Relationship,7.8,6.3,3,7,8,Yes
+2352,27,Female,Undergraduate,Germany,Facebook,Married,12.5,4.5,4,3,5,Yes
+2353,24,Male,Graduate,Brazil,Twitter,Divorced,8.8,6.2,3,5,4,Yes
+2354,18,Male,Undergraduate,USA,Instagram,Divorced,9.4,5.3,4,5,7,Yes
+2355,24,Male,Graduate,Canada,Facebook,In a Relationship,7.0,5.1,3,5,7,Yes
+2356,22,Male,Undergraduate,USA,Twitter,Married,8.8,6.6,3,7,8,Yes
+2357,20,Male,Undergraduate,USA,LinkedIn,Divorced,8.1,6.2,4,9,4,Yes
+2358,20,Male,High School,China,LinkedIn,Married,7.9,8.2,3,6,6,Yes
+2359,21,Female,Undergraduate,Brazil,Instagram,In a Relationship,6.1,6.2,2,7,4,Yes
+2360,29,Male,PhD,France,Twitter,In a Relationship,11.3,7.0,3,7,6,Yes
+2361,19,Female,Undergraduate,China,LinkedIn,Single,11.9,6.9,3,7,8,Yes
+2362,19,Female,Undergraduate,USA,Instagram,Divorced,10.3,7.8,4,6,6,Yes
+2363,18,Male,Undergraduate,India,Snapchat,Divorced,9.7,6.4,4,7,7,Yes
+2364,22,Male,Undergraduate,Canada,Instagram,Single,9.2,7.9,3,8,3,Yes
+2365,21,Non-binary,Undergraduate,USA,TikTok,In a Relationship,7.8,7.4,4,7,4,Yes
+2366,28,Female,Graduate,UK,Snapchat,In a Relationship,5.7,8.3,4,6,6,Yes
+2367,27,Female,Undergraduate,Brazil,Twitter,In a Relationship,9.6,9.0,3,6,2,Yes
+2368,19,Male,Undergraduate,Brazil,Snapchat,In a Relationship,9.3,6.5,3,8,2,Yes
+2369,20,Female,Undergraduate,Brazil,Snapchat,Married,10.3,6.6,4,8,9,Yes
+2370,24,Female,PhD,Germany,Twitter,Divorced,5.5,6.8,2,8,1,Yes
+2371,24,Female,Undergraduate,Germany,Twitter,Divorced,8.2,8.3,4,10,4,Yes
+2372,29,Non-binary,High School,Australia,LinkedIn,In a Relationship,5.5,9.8,2,9,6,No
+2373,21,Male,Undergraduate,Japan,TikTok,In a Relationship,10.4,7.2,4,5,9,Yes
+2374,22,Male,Undergraduate,Canada,Twitter,In a Relationship,11.2,4.7,5,5,7,Yes
+2375,22,Female,Undergraduate,China,Facebook,Divorced,12.1,5.3,4,7,5,Yes
+2376,23,Female,Undergraduate,France,Facebook,Divorced,7.7,8.0,3,7,3,Yes
+2377,26,Male,Graduate,USA,TikTok,In a Relationship,6.1,5.9,3,7,6,Yes
+2378,19,Male,Undergraduate,Japan,Instagram,Married,9.0,6.0,3,8,8,Yes
+2379,22,Male,Graduate,France,Instagram,Single,7.8,6.2,4,8,6,Yes
+2380,29,Male,Undergraduate,China,Facebook,Single,8.7,6.6,4,7,2,Yes
+2381,20,Female,Undergraduate,Japan,Twitter,Single,6.8,7.2,3,8,8,Yes
+2382,21,Female,Undergraduate,France,TikTok,Divorced,5.9,5.2,2,8,2,Yes
+2383,27,Male,Undergraduate,India,Instagram,Divorced,7.5,5.3,2,7,4,Yes
+2384,23,Male,Graduate,Germany,Instagram,Single,10.5,4.9,3,7,6,Yes
+2385,29,Male,Undergraduate,China,Snapchat,Single,5.7,5.8,3,8,1,Yes
+2386,25,Male,Undergraduate,Canada,Facebook,Married,10.3,6.5,4,6,6,Yes
+2387,18,Female,Undergraduate,UK,Twitter,Divorced,10.7,6.6,4,7,8,Yes
+2388,27,Non-binary,PhD,India,TikTok,Divorced,11.3,7.3,3,6,9,Yes
+2389,25,Female,Undergraduate,Germany,Instagram,Single,7.0,7.5,3,6,4,Yes
+2390,28,Male,Graduate,Brazil,Snapchat,Married,4.8,6.7,2,6,6,Yes
+2391,24,Female,Undergraduate,Germany,Facebook,Married,10.0,6.7,4,6,8,Yes
+2392,18,Female,High School,Japan,Facebook,Single,10.6,7.5,4,7,5,Yes
+2393,19,Female,Undergraduate,Australia,TikTok,Single,10.2,6.2,3,9,4,Yes
+2394,20,Male,Undergraduate,India,Instagram,Divorced,7.5,6.6,3,8,2,Yes
+2395,18,Male,Undergraduate,Brazil,TikTok,Single,11.6,5.3,3,5,4,Yes
+2396,26,Male,High School,Japan,TikTok,In a Relationship,7.1,6.1,2,7,9,Yes
+2397,25,Male,Graduate,China,LinkedIn,Married,9.0,7.3,4,6,8,Yes
+2398,19,Male,Graduate,Canada,Snapchat,Single,8.9,6.7,3,7,7,Yes
+2399,26,Male,Graduate,Germany,Facebook,In a Relationship,9.1,8.6,4,7,7,Yes
+2400,24,Female,Undergraduate,China,LinkedIn,Married,6.4,6.4,3,7,3,Yes
+2401,26,Female,Undergraduate,Brazil,Twitter,In a Relationship,9.4,7.4,3,8,8,Yes
+2402,23,Male,High School,Japan,Facebook,In a Relationship,10.3,6.8,4,5,10,Yes
+2403,23,Male,Graduate,Australia,Facebook,Single,9.2,6.5,3,6,6,Yes
+2404,28,Female,Graduate,Germany,Snapchat,Married,11.3,5.9,3,5,5,Yes
+2405,21,Female,Undergraduate,Canada,Twitter,In a Relationship,9.8,7.1,4,7,4,Yes
+2406,27,Female,Undergraduate,Australia,Instagram,Divorced,10.0,7.0,3,8,6,Yes
+2407,27,Non-binary,Undergraduate,France,Twitter,Married,8.4,6.9,3,7,6,Yes
+2408,19,Female,Undergraduate,Japan,Instagram,Divorced,11.5,6.7,4,6,6,Yes
+2409,24,Non-binary,Undergraduate,China,Twitter,Single,5.7,7.2,2,9,1,Yes
+2410,22,Male,Undergraduate,Germany,TikTok,Divorced,9.3,5.0,4,7,5,Yes
+2411,28,Male,Graduate,Germany,Twitter,Married,5.7,7.2,3,8,3,Yes
+2412,23,Male,Undergraduate,Brazil,LinkedIn,In a Relationship,9.3,6.3,3,9,7,Yes
+2413,19,Male,High School,Canada,LinkedIn,In a Relationship,10.6,8.4,4,8,9,Yes
+2414,22,Male,PhD,UK,Snapchat,Married,10.8,7.0,4,7,9,Yes
+2415,27,Female,Undergraduate,France,Instagram,In a Relationship,9.2,6.8,3,5,4,Yes
+2416,21,Female,High School,Australia,Facebook,Divorced,8.7,7.2,3,4,5,Yes
+2417,26,Female,Undergraduate,India,Snapchat,In a Relationship,6.9,5.9,4,7,4,Yes
+2418,23,Male,High School,India,LinkedIn,In a Relationship,4.3,6.7,3,10,7,Yes
+2419,19,Female,Undergraduate,Germany,LinkedIn,Divorced,9.9,6.2,3,7,7,Yes
+2420,18,Female,Graduate,Brazil,Instagram,Divorced,12.3,6.5,4,7,6,Yes
+2421,22,Male,Undergraduate,USA,LinkedIn,Divorced,9.4,6.2,3,6,9,Yes
+2422,26,Female,Undergraduate,Germany,LinkedIn,Single,8.2,6.3,4,7,3,Yes
+2423,23,Male,Undergraduate,India,Instagram,Divorced,9.3,5.5,4,6,5,Yes
+2424,27,Male,Undergraduate,India,LinkedIn,Divorced,7.4,6.9,3,5,5,Yes
+2425,29,Female,Graduate,France,Facebook,Single,8.2,6.9,3,10,8,Yes
+2426,24,Male,Graduate,China,TikTok,In a Relationship,8.0,7.2,2,9,9,Yes
+2427,22,Male,High School,USA,Snapchat,Divorced,7.4,6.2,2,8,5,Yes
+2428,27,Female,Graduate,Germany,Facebook,Married,8.0,7.2,4,9,4,Yes
+2429,23,Female,Undergraduate,France,Facebook,Divorced,8.8,5.6,3,5,3,Yes
+2430,22,Male,PhD,Brazil,TikTok,Divorced,13.0,5.8,5,6,8,Yes
+2431,28,Male,Undergraduate,France,Snapchat,Single,6.4,7.3,2,7,1,Yes
+2432,26,Male,PhD,Germany,Facebook,Married,8.1,6.5,3,7,7,Yes
+2433,23,Female,Graduate,Japan,LinkedIn,In a Relationship,8.5,5.2,4,3,8,Yes
+2434,28,Male,Undergraduate,UK,TikTok,In a Relationship,7.1,5.5,3,6,3,Yes
+2435,25,Male,Undergraduate,Germany,Snapchat,Married,9.6,6.8,4,4,8,Yes
+2436,19,Female,PhD,Canada,Twitter,Divorced,14.3,6.4,5,3,9,Yes
+2437,29,Female,Graduate,India,Instagram,Single,7.2,7.3,3,7,3,Yes
+2438,26,Male,High School,USA,LinkedIn,Married,9.4,7.2,3,6,6,Yes
+2439,22,Female,Graduate,USA,TikTok,Married,5.4,6.9,1,8,1,Yes
+2440,24,Female,Undergraduate,China,Instagram,In a Relationship,8.0,7.5,3,10,6,Yes
+2441,27,Male,High School,UK,Twitter,Single,11.3,6.6,4,5,3,Yes
+2442,18,Male,Undergraduate,Canada,Facebook,Married,9.9,5.9,4,6,6,Yes
+2443,27,Female,Undergraduate,India,Facebook,Single,9.2,7.1,3,8,4,Yes
+2444,22,Male,Graduate,USA,Snapchat,Divorced,8.0,7.1,3,6,2,Yes
+2445,29,Female,Undergraduate,Canada,TikTok,In a Relationship,8.3,8.4,4,7,4,Yes
+2446,27,Male,Graduate,France,TikTok,Divorced,11.5,7.7,4,6,3,Yes
+2447,19,Male,High School,China,Snapchat,Single,7.5,6.8,2,8,6,Yes
+2448,29,Male,Undergraduate,Germany,Instagram,Divorced,12.2,5.8,4,3,6,Yes
+2449,23,Male,Undergraduate,Germany,Facebook,In a Relationship,5.9,8.7,2,7,7,No
+2450,28,Male,Undergraduate,Japan,Facebook,Single,7.0,7.5,3,10,3,Yes
+2451,18,Male,High School,India,TikTok,Married,8.3,6.6,3,2,5,Yes
+2452,20,Female,Undergraduate,Canada,TikTok,Divorced,9.1,4.6,4,5,4,Yes
+2453,22,Non-binary,Undergraduate,Australia,Snapchat,In a Relationship,7.5,6.1,3,9,0,Yes
+2454,21,Female,Undergraduate,USA,Twitter,Married,7.6,6.0,3,10,7,Yes
+2455,20,Female,Undergraduate,Brazil,Instagram,In a Relationship,7.2,6.8,3,8,5,Yes
+2456,27,Male,Undergraduate,Brazil,LinkedIn,Single,9.5,7.2,4,9,5,Yes
+2457,22,Non-binary,Graduate,Germany,Twitter,Single,8.7,7.5,3,6,0,Yes
+2458,28,Male,Graduate,Australia,Twitter,Divorced,7.0,8.5,3,7,3,Yes
+2459,25,Female,Undergraduate,Brazil,TikTok,In a Relationship,9.2,7.6,3,10,6,Yes
+2460,28,Non-binary,Undergraduate,UK,TikTok,In a Relationship,5.0,5.9,3,7,5,Yes
+2461,21,Female,Undergraduate,UK,TikTok,In a Relationship,10.0,7.5,2,4,7,Yes
+2462,18,Non-binary,PhD,India,Twitter,Single,9.8,8.3,3,8,4,Yes
+2463,28,Female,High School,Australia,Instagram,Divorced,7.9,8.5,3,8,5,Yes
+2464,24,Male,Undergraduate,UK,TikTok,In a Relationship,9.8,5.3,4,6,9,Yes
+2465,25,Male,Undergraduate,UK,Facebook,In a Relationship,11.9,6.0,4,2,7,Yes
+2466,20,Female,Undergraduate,Germany,Instagram,Married,10.2,7.4,4,3,4,Yes
+2467,23,Male,Undergraduate,Brazil,Facebook,In a Relationship,8.6,5.6,3,7,4,Yes
+2468,19,Female,Graduate,India,Instagram,Divorced,7.4,5.2,3,6,5,Yes
+2469,24,Non-binary,Undergraduate,Canada,TikTok,Married,4.0,7.7,2,8,7,No
+2470,25,Male,Undergraduate,France,LinkedIn,Married,8.9,6.0,4,7,3,Yes
+2471,23,Female,Undergraduate,USA,Snapchat,Married,6.5,5.4,4,6,3,Yes
+2472,23,Female,High School,USA,TikTok,Single,3.9,8.6,2,9,1,No
+2473,22,Female,Graduate,China,Twitter,Married,8.5,6.9,3,6,2,Yes
+2474,25,Non-binary,Undergraduate,France,LinkedIn,In a Relationship,9.1,6.1,3,8,6,Yes
+2475,18,Female,Graduate,France,Twitter,Single,11.5,5.3,3,2,6,Yes
+2476,27,Non-binary,Undergraduate,USA,Instagram,Single,10.3,6.6,4,5,6,Yes
+2477,21,Female,High School,USA,Twitter,Single,11.2,6.8,4,8,5,Yes
+2478,21,Male,PhD,Canada,LinkedIn,Single,11.2,6.6,4,5,5,Yes
+2479,20,Male,Undergraduate,Australia,LinkedIn,Single,6.7,5.5,3,7,1,Yes
+2480,20,Female,Graduate,Australia,TikTok,Single,9.3,7.1,3,9,1,Yes
+2481,21,Male,Undergraduate,Canada,Facebook,Single,10.6,7.1,3,7,5,Yes
+2482,28,Female,Graduate,Brazil,TikTok,Married,8.1,6.4,3,10,7,Yes
+2483,18,Female,High School,France,Instagram,Divorced,9.7,7.6,4,9,5,Yes
+2484,28,Male,Undergraduate,Japan,Twitter,In a Relationship,8.1,5.9,3,6,8,Yes
+2485,28,Female,Graduate,France,Facebook,In a Relationship,8.5,8.0,2,6,7,Yes
+2486,19,Female,Graduate,China,Snapchat,Married,9.6,6.7,3,6,8,Yes
+2487,26,Female,Graduate,USA,LinkedIn,Married,6.7,6.5,3,8,6,Yes
+2488,27,Male,Graduate,France,Facebook,Single,4.8,7.0,2,9,6,Yes
+2489,19,Male,Graduate,USA,Facebook,Divorced,9.4,7.6,4,8,4,Yes
+2490,22,Male,Undergraduate,France,TikTok,Single,9.3,6.8,3,5,6,Yes
+2491,26,Female,Undergraduate,China,Snapchat,Married,8.5,7.4,3,6,7,Yes
+2492,26,Male,Undergraduate,Brazil,LinkedIn,Single,10.3,7.5,3,7,7,Yes
+2493,25,Female,Undergraduate,Japan,Instagram,In a Relationship,10.9,5.8,4,9,8,Yes
+2494,18,Male,Undergraduate,UK,Instagram,In a Relationship,9.8,6.7,4,5,7,Yes
+2495,18,Male,Undergraduate,Canada,Facebook,Single,9.8,6.3,3,6,6,Yes
+2496,26,Female,Undergraduate,Canada,Facebook,Divorced,9.5,7.6,3,6,6,Yes
+2497,28,Female,Undergraduate,Japan,Twitter,Single,8.9,6.3,3,7,6,Yes
+2498,25,Male,Undergraduate,France,Snapchat,Single,7.7,6.9,3,5,7,Yes
+2499,27,Male,Undergraduate,UK,LinkedIn,Divorced,9.5,8.9,4,8,5,Yes
+2500,26,Male,Undergraduate,China,Facebook,Divorced,8.1,8.1,4,9,2,Yes
+2501,24,Female,Graduate,Australia,Twitter,Divorced,8.5,5.7,2,4,5,Yes
+2502,20,Female,Graduate,France,Snapchat,In a Relationship,10.5,7.3,4,8,6,Yes
+2503,20,Male,Undergraduate,Brazil,LinkedIn,Single,9.0,7.3,3,5,4,Yes
+2504,19,Male,Undergraduate,USA,Instagram,Married,10.0,5.4,4,6,6,Yes
+2505,22,Male,Undergraduate,India,Twitter,Divorced,9.8,6.4,3,7,3,Yes
+2506,29,Female,High School,France,Snapchat,Divorced,9.4,5.6,3,7,0,Yes
+2507,29,Non-binary,Undergraduate,India,Twitter,Single,9.3,4.2,3,5,8,Yes
+2508,20,Male,Undergraduate,France,Facebook,Married,10.1,6.3,4,7,6,Yes
+2509,23,Female,High School,Japan,TikTok,Single,3.8,6.9,1,6,0,No
+2510,19,Male,Undergraduate,India,Instagram,Single,10.3,5.4,3,7,6,Yes
+2511,29,Male,PhD,France,Facebook,Divorced,8.6,6.7,3,6,6,Yes
+2512,20,Female,PhD,Canada,Facebook,Divorced,10.8,4.3,3,5,5,Yes
+2513,22,Female,Undergraduate,India,Snapchat,In a Relationship,7.3,6.9,4,7,3,Yes
+2514,29,Female,High School,France,Twitter,Married,3.6,7.5,2,10,1,Yes
+2515,28,Female,Undergraduate,Australia,Instagram,Married,9.6,7.2,3,7,11,Yes
+2516,28,Male,Undergraduate,USA,Facebook,Divorced,5.6,5.6,2,8,0,Yes
+2517,18,Female,Graduate,Australia,Snapchat,Divorced,12.4,8.3,4,8,3,Yes
+2518,18,Male,Undergraduate,UK,Instagram,Divorced,8.8,8.4,3,7,4,Yes
+2519,27,Female,Graduate,France,Twitter,Married,6.1,6.3,3,8,7,Yes
+2520,26,Male,Undergraduate,Germany,Facebook,In a Relationship,9.1,8.1,3,8,10,Yes
+2521,24,Female,PhD,Brazil,LinkedIn,Married,10.0,7.4,3,8,7,Yes
+2522,18,Male,Undergraduate,Australia,Facebook,Divorced,11.1,5.9,4,5,5,Yes
+2523,29,Male,Graduate,India,Facebook,Divorced,8.8,6.1,3,5,2,Yes
+2524,25,Female,Undergraduate,Japan,Instagram,In a Relationship,7.2,6.4,2,9,8,Yes
+2525,20,Male,Undergraduate,Brazil,Instagram,Single,6.5,9.9,2,10,3,No
+2526,25,Female,Undergraduate,Germany,Instagram,Single,7.8,8.2,3,7,4,Yes
+2527,22,Male,Undergraduate,China,Instagram,Married,6.9,6.8,3,10,6,Yes
+2528,18,Male,Graduate,France,Snapchat,Single,10.9,6.2,4,5,6,Yes
+2529,24,Male,Graduate,Japan,TikTok,Single,10.5,7.3,3,7,5,Yes
+2530,22,Male,Graduate,France,Snapchat,Married,9.5,7.4,3,9,9,Yes
+2531,23,Female,Undergraduate,UK,Facebook,Divorced,9.0,5.7,4,8,1,Yes
+2532,23,Male,Graduate,Germany,Snapchat,Single,8.4,7.0,2,6,5,Yes
+2533,25,Female,High School,France,Twitter,Divorced,10.6,5.9,3,7,6,Yes
+2534,26,Female,Undergraduate,India,LinkedIn,Married,4.7,7.4,2,8,4,Yes
+2535,19,Male,Undergraduate,UK,Instagram,Divorced,7.4,6.8,3,8,5,Yes
+2536,26,Female,Undergraduate,Canada,Twitter,Divorced,12.1,7.2,4,6,7,Yes
+2537,29,Female,Undergraduate,China,LinkedIn,Married,5.3,6.9,3,7,7,Yes
+2538,28,Female,Undergraduate,Germany,Twitter,Divorced,9.1,6.8,3,5,4,Yes
+2539,27,Male,Undergraduate,USA,Facebook,Single,9.7,4.7,3,7,4,Yes
+2540,26,Male,Graduate,Japan,Instagram,Single,4.5,7.6,2,7,3,No
+2541,27,Female,Undergraduate,Australia,Twitter,Single,4.7,6.5,3,10,2,Yes
+2542,27,Female,Undergraduate,France,Facebook,Single,10.7,4.9,3,5,2,Yes
+2543,24,Female,Undergraduate,Japan,Instagram,Divorced,6.9,8.1,2,9,5,Yes
+2544,18,Male,Undergraduate,Japan,TikTok,Single,8.1,6.7,3,9,0,Yes
+2545,24,Female,Undergraduate,USA,Facebook,Divorced,7.8,4.8,3,5,5,Yes
+2546,27,Male,Undergraduate,USA,Snapchat,In a Relationship,6.3,6.3,2,8,10,Yes
+2547,22,Female,Undergraduate,UK,Instagram,Divorced,10.3,6.5,4,7,6,Yes
+2548,23,Male,Undergraduate,Germany,Twitter,Single,6.6,7.0,2,7,2,Yes
+2549,27,Female,Undergraduate,India,LinkedIn,In a Relationship,4.3,6.9,2,8,3,Yes
+2550,24,Male,Graduate,China,Twitter,Married,11.1,3.0,4,5,8,Yes
+2551,22,Male,Undergraduate,USA,Snapchat,Divorced,6.9,6.4,3,10,3,Yes
+2552,24,Female,Undergraduate,USA,Snapchat,Single,7.3,8.0,4,7,5,Yes
+2553,26,Male,Graduate,Australia,Twitter,Single,10.1,7.9,3,7,8,Yes
+2554,20,Male,Undergraduate,Canada,LinkedIn,Single,9.7,5.9,3,6,7,Yes
+2555,25,Male,Undergraduate,USA,Instagram,Married,10.8,8.3,4,7,5,Yes
+2556,19,Female,Graduate,Canada,Facebook,In a Relationship,11.5,4.7,4,4,8,Yes
+2557,28,Female,Undergraduate,UK,Snapchat,In a Relationship,7.1,6.1,3,7,7,Yes
+2558,24,Male,Undergraduate,India,Snapchat,Single,10.8,7.3,3,9,8,Yes
+2559,19,Female,High School,Japan,Snapchat,Divorced,10.1,7.2,4,7,6,Yes
+2560,21,Female,Undergraduate,USA,LinkedIn,Single,8.2,6.8,3,7,3,Yes
+2561,24,Male,Undergraduate,France,TikTok,Single,9.4,5.5,4,5,6,Yes
+2562,20,Female,High School,Canada,LinkedIn,Divorced,7.0,5.8,2,8,7,Yes
+2563,19,Female,Undergraduate,Australia,Instagram,Single,11.5,5.5,3,7,5,Yes
+2564,28,Female,Undergraduate,China,Instagram,Married,9.4,5.5,3,6,5,Yes
+2565,27,Male,Undergraduate,Australia,Instagram,Single,8.4,6.9,4,10,4,Yes
+2566,24,Female,High School,USA,Instagram,Married,5.0,7.2,3,7,3,Yes
+2567,18,Female,Undergraduate,Germany,Instagram,Single,12.3,5.0,5,3,8,Yes
+2568,25,Male,Undergraduate,Japan,Twitter,In a Relationship,9.5,6.2,4,6,5,Yes
+2569,20,Male,High School,India,Snapchat,Divorced,9.6,3.9,3,4,7,Yes
+2570,29,Male,Graduate,France,LinkedIn,In a Relationship,7.4,7.2,3,8,7,Yes
+2571,29,Male,High School,Germany,Twitter,Single,6.7,7.7,3,8,5,Yes
+2572,19,Female,Undergraduate,Australia,LinkedIn,Single,9.1,5.7,3,8,6,Yes
+2573,20,Male,Undergraduate,Canada,TikTok,Married,11.1,5.5,4,5,9,Yes
+2574,22,Male,Undergraduate,Canada,Facebook,Single,8.2,7.0,2,8,3,Yes
+2575,28,Female,Graduate,Germany,Snapchat,Single,7.5,7.0,2,8,2,Yes
+2576,25,Male,Undergraduate,Canada,TikTok,Single,8.3,7.5,2,9,3,Yes
+2577,27,Non-binary,PhD,Australia,Twitter,In a Relationship,8.0,6.0,3,5,8,Yes
+2578,24,Male,Undergraduate,Germany,Facebook,Married,7.6,6.2,4,5,2,Yes
+2579,24,Male,Graduate,Australia,TikTok,In a Relationship,8.5,6.5,3,6,2,Yes
+2580,29,Male,Undergraduate,France,LinkedIn,Married,8.5,5.7,3,5,7,Yes
+2581,24,Male,Graduate,Japan,Facebook,In a Relationship,7.0,6.7,2,8,7,Yes
+2582,25,Male,Undergraduate,China,LinkedIn,Single,8.3,5.7,4,7,6,Yes
+2583,18,Female,Undergraduate,France,TikTok,In a Relationship,13.9,6.3,5,7,7,Yes
+2584,21,Non-binary,Undergraduate,France,Twitter,In a Relationship,9.3,5.7,4,6,4,Yes
+2585,23,Male,Undergraduate,Canada,LinkedIn,Married,7.1,7.2,3,7,4,Yes
+2586,26,Female,Graduate,USA,Facebook,Married,6.3,8.5,3,7,4,Yes
+2587,19,Female,Undergraduate,Brazil,TikTok,In a Relationship,7.3,7.3,2,9,5,Yes
+2588,18,Female,Undergraduate,Canada,LinkedIn,Married,13.3,6.2,4,5,9,Yes
+2589,27,Male,Graduate,USA,Twitter,Married,10.2,5.1,3,4,10,Yes
+2590,29,Male,Undergraduate,Australia,Snapchat,Married,5.2,8.6,2,10,4,Yes
+2591,19,Male,PhD,Brazil,Twitter,Divorced,10.2,7.6,4,6,7,Yes
+2592,24,Female,Graduate,Canada,Twitter,Married,11.2,6.2,4,4,9,Yes
+2593,20,Female,Undergraduate,Brazil,Snapchat,Divorced,9.5,6.2,4,5,3,Yes
+2594,27,Male,Graduate,Brazil,Twitter,Divorced,7.2,6.1,2,7,5,Yes
+2595,19,Male,High School,UK,Snapchat,Married,14.3,7.6,5,4,10,Yes
+2596,28,Female,Undergraduate,Japan,Snapchat,In a Relationship,4.2,8.2,2,9,4,Yes
+2597,24,Female,Undergraduate,UK,LinkedIn,Married,14.1,5.1,4,3,9,Yes
+2598,19,Non-binary,Undergraduate,USA,LinkedIn,Single,9.9,7.6,4,5,5,Yes
+2599,20,Female,Graduate,India,Snapchat,In a Relationship,12.2,7.5,5,5,6,Yes
+2600,28,Male,Graduate,Germany,TikTok,Divorced,5.6,7.1,2,8,8,Yes
+2601,24,Female,Undergraduate,China,Facebook,Divorced,7.3,6.6,4,8,6,Yes
+2602,21,Female,Undergraduate,India,TikTok,In a Relationship,7.2,5.9,3,8,7,Yes
+2603,18,Male,PhD,Germany,Snapchat,In a Relationship,9.8,7.2,4,5,6,Yes
+2604,22,Female,Undergraduate,USA,Facebook,Married,9.8,6.1,4,8,7,Yes
+2605,29,Female,Undergraduate,USA,LinkedIn,Divorced,9.9,6.0,4,10,3,Yes
+2606,26,Male,Undergraduate,Australia,Facebook,Single,5.0,7.2,3,7,3,Yes
+2607,25,Female,Graduate,China,Snapchat,Married,8.9,5.8,4,4,7,Yes
+2608,29,Female,Undergraduate,Japan,LinkedIn,In a Relationship,9.6,8.1,4,5,6,Yes
+2609,26,Female,Graduate,Brazil,Facebook,Divorced,10.6,7.4,3,6,5,Yes
+2610,27,Male,Graduate,UK,Facebook,In a Relationship,7.3,7.0,3,6,5,Yes
+2611,26,Male,Undergraduate,UK,TikTok,In a Relationship,7.5,6.0,3,7,5,Yes
+2612,24,Female,Undergraduate,USA,Facebook,In a Relationship,8.6,5.9,4,7,5,Yes
+2613,21,Male,Graduate,UK,Snapchat,Married,9.8,5.7,3,4,5,Yes
+2614,22,Female,Undergraduate,USA,Instagram,Single,11.8,5.0,4,5,4,Yes
+2615,18,Female,Graduate,Brazil,Instagram,Single,7.6,7.2,3,7,3,Yes
+2616,18,Male,Graduate,USA,Instagram,Divorced,8.4,6.1,2,10,6,Yes
+2617,20,Female,Undergraduate,Australia,Snapchat,In a Relationship,6.9,6.3,2,5,4,Yes
+2618,25,Female,Graduate,Japan,Instagram,Single,9.5,5.8,4,5,1,Yes
+2619,19,Male,Graduate,France,TikTok,In a Relationship,12.0,7.2,4,6,9,Yes
+2620,21,Female,Graduate,Canada,Snapchat,Divorced,6.6,6.3,3,6,5,Yes
+2621,19,Female,Undergraduate,Japan,LinkedIn,In a Relationship,10.0,7.8,3,9,9,Yes
+2622,22,Female,High School,Japan,Snapchat,Single,11.3,6.0,4,4,6,Yes
+2623,26,Female,Undergraduate,India,Snapchat,In a Relationship,10.0,5.3,4,4,5,Yes
+2624,18,Male,Undergraduate,China,Facebook,Single,11.5,6.7,4,8,4,Yes
+2625,22,Female,Undergraduate,China,Facebook,Divorced,6.8,7.9,3,6,5,Yes
+2626,26,Female,Graduate,Germany,Facebook,In a Relationship,9.9,5.7,3,7,10,Yes
+2627,18,Female,Undergraduate,Canada,Twitter,Single,9.6,6.6,3,6,3,Yes
+2628,26,Female,Undergraduate,Brazil,TikTok,Divorced,10.5,6.7,3,5,6,Yes
+2629,25,Male,Undergraduate,France,Snapchat,In a Relationship,9.5,6.7,3,6,6,Yes
+2630,21,Female,Graduate,France,Snapchat,Divorced,7.8,6.4,4,5,2,Yes
+2631,29,Male,Undergraduate,China,Facebook,Single,8.4,7.6,3,9,4,Yes
+2632,28,Male,Undergraduate,Japan,Snapchat,In a Relationship,9.6,6.3,3,6,7,Yes
+2633,27,Male,Undergraduate,Australia,LinkedIn,In a Relationship,7.2,6.3,3,8,2,Yes
+2634,22,Non-binary,Graduate,Germany,Snapchat,In a Relationship,9.5,4.8,4,7,7,Yes
+2635,22,Female,Undergraduate,USA,Instagram,Divorced,6.5,5.3,3,8,4,Yes
+2636,28,Female,Undergraduate,Germany,LinkedIn,Divorced,9.1,6.9,3,5,6,Yes
+2637,29,Female,PhD,India,LinkedIn,Single,7.7,6.8,3,6,3,Yes
+2638,23,Female,Graduate,Germany,Snapchat,Married,10.8,7.3,4,8,4,Yes
+2639,24,Female,PhD,Japan,Twitter,In a Relationship,9.8,7.7,4,7,6,Yes
+2640,25,Female,Undergraduate,Brazil,Facebook,In a Relationship,7.8,6.6,2,8,7,Yes
+2641,25,Male,Undergraduate,Japan,TikTok,Single,6.9,7.9,2,8,3,No
+2642,28,Male,Graduate,China,TikTok,In a Relationship,5.8,6.6,3,7,7,Yes
+2643,19,Female,Undergraduate,Brazil,Instagram,Divorced,8.8,6.5,3,8,2,Yes
+2644,26,Female,Graduate,UK,TikTok,Divorced,10.2,6.3,4,3,7,Yes
+2645,24,Male,Undergraduate,Brazil,TikTok,In a Relationship,5.3,8.8,2,8,5,No
+2646,21,Male,Undergraduate,Germany,Facebook,In a Relationship,7.3,5.6,3,7,5,Yes
+2647,21,Female,Undergraduate,Germany,Facebook,Divorced,11.1,6.4,3,6,8,Yes
+2648,28,Male,Undergraduate,Germany,Twitter,In a Relationship,10.7,5.7,3,4,8,Yes
+2649,25,Female,High School,UK,Instagram,Divorced,6.6,6.7,3,5,1,Yes
+2650,21,Non-binary,High School,China,TikTok,Married,7.3,6.6,3,7,8,Yes
+2651,23,Male,PhD,USA,Twitter,Married,11.8,6.3,4,6,7,Yes
+2652,22,Male,Undergraduate,Canada,Instagram,In a Relationship,9.0,8.0,4,10,7,Yes
+2653,20,Female,Undergraduate,China,LinkedIn,In a Relationship,7.8,8.7,3,7,4,No
+2654,27,Female,Graduate,Germany,TikTok,In a Relationship,10.3,7.1,3,6,7,Yes
+2655,28,Female,Undergraduate,China,TikTok,Divorced,9.0,5.7,3,9,3,Yes
+2656,19,Non-binary,Undergraduate,India,Facebook,Married,11.3,6.1,5,7,7,Yes
+2657,26,Male,Graduate,France,Snapchat,Married,6.7,7.3,3,6,5,Yes
+2658,27,Female,Undergraduate,France,Instagram,Single,8.9,6.3,4,7,6,Yes
+2659,26,Female,Graduate,Canada,TikTok,Single,10.9,6.1,4,7,3,Yes
+2660,18,Female,Graduate,Canada,Instagram,In a Relationship,11.3,6.2,4,6,10,Yes
+2661,27,Male,PhD,USA,Twitter,Divorced,10.0,7.3,3,5,7,Yes
+2662,20,Female,Undergraduate,India,Twitter,In a Relationship,12.4,6.7,4,5,8,Yes
+2663,25,Female,Undergraduate,Japan,Snapchat,Married,9.5,6.0,3,5,7,Yes
+2664,23,Male,Undergraduate,China,TikTok,In a Relationship,7.9,7.4,3,8,7,Yes
+2665,22,Male,High School,Brazil,Facebook,In a Relationship,11.0,8.1,4,6,8,Yes
+2666,22,Female,Graduate,Brazil,TikTok,Married,7.0,5.4,2,6,7,Yes
+2667,23,Male,Undergraduate,Japan,Instagram,Married,8.6,6.3,3,6,6,Yes
+2668,24,Male,Undergraduate,France,LinkedIn,Married,10.0,6.0,4,4,5,Yes
+2669,18,Male,Graduate,Japan,Twitter,Married,3.6,7.5,2,10,5,No
+2670,26,Female,Undergraduate,China,Instagram,Single,8.9,4.8,4,6,1,Yes
+2671,20,Female,Undergraduate,India,Snapchat,Divorced,10.2,7.8,3,9,6,Yes
+2672,21,Female,Undergraduate,Germany,Twitter,Divorced,7.1,7.0,2,6,5,Yes
+2673,27,Male,Graduate,UK,Facebook,Married,8.9,7.0,3,9,5,Yes
+2674,18,Female,Undergraduate,Germany,Twitter,Divorced,10.4,6.6,4,6,8,Yes
+2675,28,Female,Graduate,UK,LinkedIn,Divorced,8.1,6.3,3,8,3,Yes
+2676,27,Female,High School,Brazil,TikTok,Divorced,10.6,7.1,4,8,4,Yes
+2677,20,Female,Graduate,Canada,LinkedIn,Divorced,11.4,6.3,4,8,4,Yes
+2678,19,Male,Graduate,China,LinkedIn,Married,11.1,4.3,3,5,8,Yes
+2679,19,Female,Undergraduate,Germany,TikTok,In a Relationship,7.8,6.7,3,6,5,Yes
+2680,18,Male,Undergraduate,Japan,Twitter,In a Relationship,10.0,6.2,3,6,4,Yes
+2681,25,Female,Undergraduate,India,Snapchat,In a Relationship,11.0,7.0,4,7,8,Yes
+2682,20,Male,Graduate,India,TikTok,Single,9.2,9.3,3,7,4,Yes
+2683,20,Male,Undergraduate,France,TikTok,Divorced,12.7,6.5,4,5,9,Yes
+2684,23,Male,Undergraduate,India,Facebook,Married,10.3,8.6,4,5,8,Yes
+2685,25,Female,Undergraduate,India,Twitter,Married,12.0,5.5,4,4,9,Yes
+2686,26,Male,Undergraduate,Canada,TikTok,Single,6.3,6.4,2,8,5,Yes
+2687,26,Female,High School,Japan,Snapchat,Married,8.1,6.5,4,8,6,Yes
+2688,21,Male,Undergraduate,Brazil,Instagram,In a Relationship,9.3,7.0,4,8,8,Yes
+2689,22,Male,Undergraduate,India,Twitter,Single,10.4,5.8,3,9,4,Yes
+2690,19,Female,Graduate,Brazil,Facebook,Married,8.3,5.1,3,8,9,Yes
+2691,28,Male,Undergraduate,Canada,LinkedIn,Single,4.8,7.3,2,8,3,Yes
+2692,26,Male,Undergraduate,India,TikTok,Single,9.2,5.5,3,5,2,Yes
+2693,25,Female,PhD,China,Snapchat,Married,7.9,7.9,2,7,6,Yes
+2694,20,Male,Graduate,France,Twitter,In a Relationship,8.7,7.3,2,6,7,Yes
+2695,28,Male,Graduate,Germany,Snapchat,Married,6.6,6.3,2,7,6,Yes
+2696,29,Male,Undergraduate,China,Snapchat,Divorced,8.0,7.3,2,9,0,Yes
+2697,26,Female,Undergraduate,Australia,LinkedIn,Divorced,6.2,6.5,3,8,2,Yes
+2698,20,Female,High School,USA,Facebook,Married,9.2,6.6,4,9,4,Yes
+2699,26,Female,Graduate,India,Twitter,In a Relationship,6.7,7.0,2,8,3,Yes
+2700,19,Female,Undergraduate,Brazil,TikTok,Divorced,8.6,6.4,3,5,5,Yes
+2701,29,Male,Undergraduate,USA,Facebook,Divorced,8.5,7.6,3,6,3,Yes
+2702,27,Male,Undergraduate,UK,TikTok,Married,9.5,5.5,4,7,6,Yes
+2703,26,Female,Undergraduate,India,Instagram,Married,7.8,7.4,3,8,4,Yes
+2704,25,Male,Undergraduate,Australia,Snapchat,Married,10.5,6.7,3,8,10,Yes
+2705,26,Male,Undergraduate,Canada,Instagram,Single,6.5,5.6,2,7,3,Yes
+2706,22,Male,Undergraduate,France,Snapchat,Single,6.2,6.3,3,7,0,Yes
+2707,28,Male,Undergraduate,Australia,LinkedIn,Single,5.3,6.1,3,5,4,Yes
+2708,28,Non-binary,PhD,Brazil,Facebook,Married,5.8,6.8,2,6,4,Yes
+2709,19,Male,Graduate,Canada,TikTok,In a Relationship,7.2,7.0,4,8,8,Yes
+2710,25,Female,Graduate,Germany,LinkedIn,Divorced,12.6,5.2,4,5,6,Yes
+2711,29,Male,Graduate,Canada,TikTok,Single,4.7,8.3,2,10,1,No
+2712,23,Non-binary,Undergraduate,India,Facebook,In a Relationship,10.9,7.4,4,7,6,Yes
+2713,25,Male,Undergraduate,USA,Twitter,Married,8.5,8.0,3,7,5,Yes
+2714,28,Male,Undergraduate,USA,Instagram,Single,8.4,4.0,3,4,5,Yes
+2715,22,Female,Undergraduate,Brazil,Instagram,Married,7.4,8.8,3,8,4,Yes
+2716,27,Female,Undergraduate,Canada,TikTok,In a Relationship,8.9,6.8,3,7,9,Yes
+2717,19,Male,Undergraduate,Australia,TikTok,Single,8.0,6.8,3,9,5,Yes
+2718,23,Male,Undergraduate,Brazil,TikTok,Single,10.8,6.3,3,8,6,Yes
+2719,22,Male,Undergraduate,France,Facebook,Single,11.2,5.0,4,4,6,Yes
+2720,29,Male,Undergraduate,Brazil,Twitter,Single,7.5,7.2,3,6,4,Yes
+2721,29,Male,Undergraduate,Brazil,Instagram,In a Relationship,7.7,8.5,3,6,3,Yes
+2722,22,Female,Graduate,Germany,LinkedIn,Single,10.1,6.6,4,6,6,Yes
+2723,18,Male,Undergraduate,China,Snapchat,Divorced,10.8,5.3,5,5,9,Yes
+2724,19,Male,High School,India,Facebook,Divorced,11.8,4.7,3,9,7,Yes
+2725,25,Female,Undergraduate,Germany,Instagram,Married,10.6,6.1,4,4,8,Yes
+2726,20,Non-binary,Undergraduate,USA,Twitter,Single,9.5,5.8,3,6,2,Yes
+2727,27,Female,Undergraduate,USA,Facebook,Divorced,7.2,7.6,3,7,6,Yes
+2728,20,Male,Undergraduate,UK,LinkedIn,Divorced,11.2,7.7,4,7,7,Yes
+2729,25,Male,Undergraduate,UK,Instagram,Divorced,8.3,7.2,3,7,6,Yes
+2730,25,Female,Undergraduate,Australia,Facebook,In a Relationship,8.8,6.6,3,8,5,Yes
+2731,19,Male,Graduate,USA,Instagram,Single,10.9,6.2,4,6,5,Yes
+2732,25,Male,Graduate,China,Instagram,In a Relationship,10.6,6.5,3,7,4,Yes
+2733,28,Female,Undergraduate,Germany,Twitter,In a Relationship,8.5,5.6,3,5,3,Yes
+2734,18,Female,Undergraduate,France,Snapchat,Divorced,8.8,7.3,4,9,3,Yes
+2735,23,Female,Graduate,China,Twitter,Divorced,12.6,5.0,4,4,7,Yes
+2736,25,Male,High School,UK,Instagram,Married,11.7,7.4,4,4,7,Yes
+2737,20,Male,Undergraduate,Canada,Facebook,Single,7.6,6.5,3,7,2,Yes
+2738,25,Non-binary,Undergraduate,China,LinkedIn,Single,6.8,7.8,2,8,4,Yes
+2739,29,Male,Graduate,China,Twitter,Divorced,6.2,5.6,3,5,0,Yes
+2740,18,Female,High School,China,Snapchat,Divorced,11.7,7.1,3,7,5,Yes
+2741,28,Female,Undergraduate,China,Instagram,Single,11.7,7.6,5,5,7,Yes
+2742,28,Female,Graduate,China,LinkedIn,Married,7.0,5.7,3,5,5,Yes
+2743,26,Male,Undergraduate,UK,Twitter,Divorced,8.7,6.6,3,7,7,Yes
+2744,28,Male,High School,USA,Twitter,Married,6.5,7.4,3,9,4,Yes
+2745,26,Female,PhD,Brazil,Twitter,In a Relationship,11.8,6.6,4,4,7,Yes
+2746,22,Female,Undergraduate,China,Twitter,Divorced,10.8,6.0,4,7,3,Yes
+2747,27,Female,Undergraduate,China,LinkedIn,In a Relationship,6.6,6.5,2,4,4,Yes
+2748,21,Male,Undergraduate,India,Facebook,Divorced,5.2,7.5,2,9,3,No
+2749,28,Male,Undergraduate,USA,Snapchat,In a Relationship,10.1,6.8,4,5,9,Yes
+2750,23,Female,Undergraduate,Brazil,Snapchat,Divorced,7.9,6.2,4,6,8,Yes
+2751,29,Female,High School,France,Instagram,Married,9.5,5.7,4,9,8,Yes
+2752,24,Female,Undergraduate,France,TikTok,Married,9.4,7.8,4,6,4,Yes
+2753,22,Male,Graduate,Canada,Facebook,Married,5.5,7.3,2,8,7,Yes
+2754,28,Female,Undergraduate,Japan,Instagram,In a Relationship,6.4,4.8,3,5,6,Yes
+2755,27,Female,Undergraduate,Germany,Instagram,Married,7.5,8.1,3,9,6,Yes
+2756,26,Female,Undergraduate,India,Twitter,In a Relationship,7.0,6.4,3,8,8,Yes
+2757,20,Male,Graduate,USA,TikTok,Divorced,9.8,6.6,4,7,10,Yes
+2758,24,Male,High School,USA,TikTok,In a Relationship,9.6,6.9,3,8,6,Yes
+2759,27,Female,Undergraduate,Japan,Facebook,Divorced,11.8,4.7,4,4,4,Yes
+2760,27,Male,Undergraduate,Canada,TikTok,Single,9.1,6.3,3,8,7,Yes
+2761,28,Male,High School,Australia,Instagram,Single,11.0,7.7,4,9,11,Yes
+2762,22,Female,High School,UK,TikTok,Single,8.2,7.9,3,8,4,Yes
+2763,24,Male,Graduate,Canada,TikTok,In a Relationship,11.1,6.0,4,4,8,Yes
+2764,19,Female,Undergraduate,Brazil,Snapchat,Single,9.0,7.4,3,5,5,Yes
+2765,21,Male,High School,Canada,Instagram,Single,7.6,7.7,3,8,5,Yes
+2766,19,Female,Undergraduate,Japan,LinkedIn,Single,7.9,7.6,2,6,1,Yes
+2767,29,Non-binary,Graduate,Japan,TikTok,Divorced,2.5,6.5,2,6,2,No
+2768,24,Male,Undergraduate,Germany,TikTok,Married,10.5,8.1,4,8,8,Yes
+2769,19,Male,Undergraduate,India,Twitter,In a Relationship,7.2,6.5,3,6,6,Yes
+2770,28,Male,High School,China,TikTok,Single,10.8,6.5,3,10,6,Yes
+2771,18,Male,Undergraduate,France,TikTok,Divorced,9.7,6.2,3,5,5,Yes
+2772,26,Female,Undergraduate,Japan,Snapchat,Married,5.3,7.4,3,7,0,Yes
+2773,18,Female,Undergraduate,Germany,Instagram,Married,7.8,6.0,2,7,4,Yes
+2774,25,Male,Undergraduate,UK,Facebook,Married,9.0,6.4,4,7,8,Yes
+2775,19,Male,Undergraduate,France,Instagram,Divorced,6.0,7.3,1,8,5,Yes
+2776,29,Male,Undergraduate,Australia,Twitter,Single,9.0,7.9,3,7,4,Yes
+2777,25,Female,Undergraduate,USA,Instagram,Married,5.6,8.3,3,10,3,No
+2778,20,Male,High School,UK,TikTok,Divorced,8.1,7.9,3,10,5,Yes
+2779,23,Female,Graduate,Australia,Twitter,Divorced,9.4,7.5,3,8,5,Yes
+2780,20,Female,PhD,France,Instagram,In a Relationship,10.5,8.3,4,5,7,Yes
+2781,24,Female,PhD,UK,Twitter,Divorced,10.4,6.1,4,6,7,Yes
+2782,27,Male,Graduate,Germany,Facebook,Married,5.6,7.0,3,9,2,Yes
+2783,26,Female,Undergraduate,Australia,Instagram,Married,7.8,6.6,3,8,8,Yes
+2784,19,Male,Graduate,USA,LinkedIn,Divorced,12.0,6.1,4,7,3,Yes
+2785,29,Male,Undergraduate,China,TikTok,Married,7.2,5.5,3,6,4,Yes
+2786,29,Female,Undergraduate,Germany,Twitter,Divorced,8.4,7.0,3,7,2,Yes
+2787,22,Female,Undergraduate,Brazil,LinkedIn,Married,9.5,7.1,3,6,6,Yes
+2788,23,Male,Undergraduate,USA,LinkedIn,In a Relationship,11.6,6.0,4,8,8,Yes
+2789,21,Male,Graduate,India,Snapchat,Single,8.5,5.0,2,7,6,Yes
+2790,21,Male,Undergraduate,Canada,Twitter,In a Relationship,6.6,7.0,2,7,5,Yes
+2791,21,Male,Undergraduate,India,LinkedIn,In a Relationship,7.5,5.6,2,7,3,Yes
+2792,19,Male,Graduate,Japan,Snapchat,Single,10.2,6.9,4,6,1,Yes
+2793,21,Male,High School,China,LinkedIn,Married,6.3,7.2,2,6,7,Yes
+2794,28,Male,Undergraduate,Brazil,TikTok,Single,6.9,7.2,3,9,5,Yes
+2795,18,Female,Graduate,Brazil,Facebook,Divorced,10.2,5.4,3,6,7,Yes
+2796,29,Female,Undergraduate,Canada,Snapchat,Single,6.3,8.3,3,7,3,Yes
+2797,23,Female,Undergraduate,Australia,Facebook,In a Relationship,9.7,6.7,3,5,8,Yes
+2798,18,Male,Undergraduate,Canada,Twitter,Single,11.4,5.4,4,7,4,Yes
+2799,27,Female,Undergraduate,Japan,TikTok,Married,9.1,7.2,3,7,8,Yes
+2800,23,Female,Graduate,India,Snapchat,In a Relationship,5.9,7.2,2,7,4,Yes
+2801,18,Female,Undergraduate,Brazil,Twitter,Divorced,10.2,8.3,4,6,3,Yes
+2802,23,Female,Undergraduate,India,LinkedIn,Married,9.3,6.1,4,6,7,Yes
+2803,27,Female,High School,USA,Instagram,In a Relationship,7.4,5.6,3,7,6,Yes
+2804,25,Female,High School,China,Twitter,Divorced,9.2,6.9,3,7,6,Yes
+2805,28,Male,PhD,UK,Facebook,Married,8.6,7.7,3,5,4,Yes
+2806,19,Female,Undergraduate,Japan,TikTok,Divorced,9.6,8.9,3,8,7,Yes
+2807,19,Female,Undergraduate,UK,TikTok,Single,7.8,10.0,3,7,4,No
+2808,29,Female,High School,Japan,Twitter,Single,7.7,5.3,3,8,6,Yes
+2809,21,Female,Undergraduate,France,LinkedIn,Divorced,13.1,5.9,4,7,9,Yes
+2810,28,Male,Graduate,China,Instagram,Single,7.2,5.7,3,8,0,Yes
+2811,20,Male,Undergraduate,USA,Facebook,Divorced,11.7,6.0,4,2,8,Yes
+2812,21,Female,Undergraduate,China,Twitter,Married,9.5,9.1,4,7,9,Yes
+2813,29,Female,Undergraduate,Australia,Twitter,In a Relationship,6.2,6.3,2,7,3,Yes
+2814,24,Female,Graduate,Japan,TikTok,Divorced,8.2,6.7,2,8,1,Yes
+2815,28,Male,Undergraduate,UK,Facebook,In a Relationship,8.0,6.2,2,8,8,Yes
+2816,18,Male,Graduate,Japan,Instagram,In a Relationship,11.3,5.3,4,7,8,Yes
+2817,23,Female,Undergraduate,Australia,TikTok,Divorced,13.8,7.7,5,2,6,Yes
+2818,20,Female,Graduate,Japan,Twitter,Single,9.7,5.0,2,4,8,Yes
+2819,28,Female,Undergraduate,China,TikTok,Married,5.5,7.1,2,8,5,Yes
+2820,27,Male,Undergraduate,Germany,TikTok,In a Relationship,4.9,7.4,3,9,0,No
+2821,24,Female,Undergraduate,Japan,Snapchat,Married,8.0,6.8,3,8,4,Yes
+2822,27,Male,Undergraduate,France,TikTok,In a Relationship,5.9,6.8,1,8,7,Yes
+2823,19,Female,Graduate,France,LinkedIn,Divorced,10.9,8.0,4,6,6,Yes
+2824,19,Male,Graduate,Brazil,TikTok,Single,10.9,4.3,4,4,4,Yes
+2825,21,Male,Undergraduate,France,LinkedIn,Married,9.1,7.1,3,6,7,Yes
+2826,18,Female,Undergraduate,Japan,Facebook,In a Relationship,11.3,6.8,4,5,6,Yes
+2827,20,Female,Undergraduate,Japan,TikTok,Divorced,9.7,6.8,3,5,2,Yes
+2828,26,Male,Graduate,Germany,Instagram,Divorced,12.1,5.4,4,3,8,Yes
+2829,24,Female,Undergraduate,France,LinkedIn,In a Relationship,10.1,7.7,4,7,9,Yes
+2830,24,Male,Undergraduate,India,LinkedIn,In a Relationship,10.6,7.6,3,7,8,Yes
+2831,28,Male,Undergraduate,Japan,Twitter,In a Relationship,5.1,6.4,2,6,1,Yes
+2832,21,Male,High School,USA,Facebook,Single,7.1,5.7,2,4,7,Yes
+2833,19,Male,Undergraduate,USA,TikTok,In a Relationship,10.8,5.0,3,5,11,Yes
+2834,21,Female,Undergraduate,UK,Instagram,In a Relationship,6.3,7.3,2,10,8,Yes
+2835,23,Male,Undergraduate,Germany,Twitter,Single,7.8,6.9,3,7,5,Yes
+2836,28,Female,PhD,Australia,Facebook,Divorced,10.4,6.1,4,7,5,Yes
+2837,28,Female,Undergraduate,India,LinkedIn,In a Relationship,6.7,9.1,2,9,6,Yes
+2838,20,Male,Undergraduate,Japan,Instagram,Married,7.2,6.5,3,7,3,Yes
+2839,18,Female,Undergraduate,China,TikTok,Divorced,11.3,6.5,4,4,5,Yes
+2840,29,Male,Graduate,Canada,Snapchat,Married,11.9,6.0,3,5,7,Yes
+2841,25,Female,Undergraduate,Canada,Snapchat,In a Relationship,7.0,8.9,3,8,7,Yes
+2842,29,Male,Undergraduate,Australia,Facebook,Single,10.2,4.5,3,7,6,Yes
+2843,22,Male,High School,Brazil,Instagram,Single,7.3,6.6,3,7,2,Yes
+2844,22,Male,High School,China,Twitter,Single,9.0,7.3,3,9,1,Yes
+2845,28,Male,Undergraduate,Canada,Instagram,In a Relationship,7.9,6.6,4,9,7,Yes
+2846,21,Male,Graduate,Australia,LinkedIn,In a Relationship,7.8,5.5,4,5,4,Yes
+2847,23,Female,Graduate,Canada,Snapchat,Married,10.8,6.6,4,6,5,Yes
+2848,20,Female,High School,Germany,Facebook,Single,6.5,5.4,4,9,7,Yes
+2849,26,Female,Undergraduate,UK,TikTok,In a Relationship,8.8,7.4,2,8,11,Yes
+2850,22,Female,Graduate,Brazil,Instagram,Divorced,11.3,5.9,5,6,5,Yes
+2851,20,Male,Undergraduate,Germany,Snapchat,In a Relationship,11.2,5.7,4,7,4,Yes
+2852,28,Male,Graduate,China,Twitter,In a Relationship,9.0,7.7,3,8,9,Yes
+2853,18,Male,Undergraduate,Australia,Facebook,Divorced,13.2,5.0,4,5,7,Yes
+2854,27,Male,Graduate,India,TikTok,Single,7.8,5.3,2,7,5,Yes
+2855,29,Female,Graduate,China,Instagram,Divorced,4.8,6.4,2,7,1,Yes
+2856,23,Female,Graduate,China,Twitter,Single,9.3,8.7,3,6,3,Yes
+2857,19,Male,Undergraduate,France,TikTok,Divorced,9.5,5.6,3,3,4,Yes
+2858,20,Male,Undergraduate,India,LinkedIn,Married,5.4,7.6,2,8,5,Yes
+2859,18,Female,Graduate,USA,Snapchat,Single,7.7,7.7,3,8,2,Yes
+2860,26,Female,Undergraduate,France,LinkedIn,In a Relationship,5.9,6.2,2,8,8,Yes
+2861,25,Male,Undergraduate,Australia,Snapchat,Married,7.0,6.0,2,8,2,Yes
+2862,29,Female,Graduate,USA,Twitter,Single,7.1,7.1,2,7,4,Yes
+2863,19,Female,Graduate,Canada,LinkedIn,Single,9.2,6.8,3,10,5,Yes
+2864,29,Male,Graduate,Canada,Snapchat,Single,6.2,8.4,3,10,6,No
+2865,28,Male,Undergraduate,China,Facebook,Divorced,5.5,6.4,2,5,1,Yes
+2866,25,Female,Graduate,France,Twitter,Single,9.4,6.2,3,7,6,Yes
+2867,29,Female,Graduate,Japan,Snapchat,In a Relationship,8.0,9.6,4,10,7,Yes
+2868,26,Female,High School,India,Instagram,Single,8.7,4.9,3,3,5,Yes
+2869,18,Male,Undergraduate,USA,Snapchat,In a Relationship,13.6,4.0,4,4,7,Yes
+2870,22,Male,Undergraduate,India,LinkedIn,In a Relationship,9.5,5.2,4,7,5,Yes
+2871,25,Female,Undergraduate,France,Facebook,In a Relationship,7.9,7.9,3,8,5,Yes
+2872,28,Female,PhD,China,TikTok,Married,7.8,6.4,3,7,5,Yes
+2873,19,Male,Undergraduate,Germany,TikTok,In a Relationship,10.0,6.1,3,6,10,Yes
+2874,21,Female,Graduate,Canada,Snapchat,Divorced,10.6,5.4,3,7,6,Yes
+2875,24,Female,PhD,USA,TikTok,Single,8.7,7.6,3,10,6,Yes
+2876,20,Female,Undergraduate,USA,Snapchat,Divorced,5.7,5.8,3,8,0,Yes
+2877,29,Female,Graduate,Australia,Facebook,Married,6.9,6.4,3,9,2,Yes
+2878,22,Female,Undergraduate,USA,TikTok,Single,9.2,5.7,3,5,4,Yes
+2879,25,Male,Graduate,France,LinkedIn,In a Relationship,11.2,3.6,4,7,5,Yes
+2880,29,Female,Undergraduate,USA,LinkedIn,Single,6.2,6.6,2,8,3,Yes
+2881,27,Male,Graduate,USA,Instagram,Married,4.9,7.2,2,8,3,Yes
+2882,20,Female,Undergraduate,India,Snapchat,Married,9.7,5.8,3,7,7,Yes
+2883,21,Male,Undergraduate,China,TikTok,Divorced,11.1,6.1,4,5,4,Yes
+2884,26,Female,Graduate,UK,LinkedIn,Single,7.6,6.6,3,7,5,Yes
+2885,24,Male,Undergraduate,USA,Facebook,Single,13.6,5.8,5,5,5,Yes
+2886,18,Male,Undergraduate,Japan,Facebook,Single,14.3,4.8,4,3,3,Yes
+2887,29,Male,Undergraduate,China,Instagram,Divorced,7.7,5.7,3,7,6,Yes
+2888,21,Male,Graduate,Brazil,Facebook,Married,9.8,6.6,4,5,5,Yes
+2889,21,Female,Undergraduate,Australia,Facebook,In a Relationship,12.1,4.7,5,4,11,Yes
+2890,26,Female,High School,India,TikTok,Single,8.2,6.6,3,5,3,Yes
+2891,23,Female,Undergraduate,Australia,Snapchat,Divorced,7.4,8.5,3,7,2,Yes
+2892,26,Male,Undergraduate,Germany,Twitter,Divorced,10.2,6.4,4,5,5,Yes
+2893,29,Male,Undergraduate,USA,Facebook,In a Relationship,8.7,4.9,3,7,5,Yes
+2894,23,Male,Undergraduate,Canada,Facebook,Married,7.4,7.1,3,9,6,Yes
+2895,23,Male,Undergraduate,Japan,Twitter,Single,9.6,7.4,4,8,6,Yes
+2896,22,Female,High School,India,Facebook,Single,8.9,5.9,3,8,6,Yes
+2897,22,Male,Undergraduate,Australia,TikTok,Divorced,8.4,6.4,3,8,4,Yes
+2898,19,Male,Graduate,USA,TikTok,Married,8.2,5.9,3,5,3,Yes
+2899,25,Male,Undergraduate,Canada,Twitter,Single,8.8,6.2,4,6,8,Yes
+2900,25,Male,Undergraduate,Canada,LinkedIn,In a Relationship,8.1,6.1,3,9,5,Yes
+2901,28,Female,Undergraduate,Germany,Facebook,Married,8.6,7.1,3,6,5,Yes
+2902,18,Female,Undergraduate,China,LinkedIn,Married,11.6,7.9,4,9,8,Yes
+2903,25,Male,Graduate,Japan,Facebook,Divorced,9.1,6.7,3,6,4,Yes
+2904,22,Male,Undergraduate,UK,Snapchat,Divorced,9.7,5.0,4,3,1,Yes
+2905,19,Male,Undergraduate,Japan,Facebook,Single,8.7,9.2,3,8,5,Yes
+2906,19,Male,High School,Germany,TikTok,Divorced,12.1,6.8,4,7,4,Yes
+2907,23,Male,Undergraduate,France,Instagram,Married,7.3,7.7,3,10,5,Yes
+2908,28,Female,Undergraduate,China,Instagram,Single,4.8,7.2,2,6,6,No
+2909,26,Female,High School,India,Instagram,Single,6.3,7.3,3,9,5,Yes
+2910,18,Female,Undergraduate,China,Instagram,Married,12.1,5.8,4,7,11,Yes
+2911,29,Male,PhD,Germany,LinkedIn,Single,8.7,7.6,4,9,3,Yes
+2912,23,Male,Undergraduate,Germany,LinkedIn,In a Relationship,11.6,5.8,4,1,9,Yes
+2913,26,Female,Undergraduate,India,Facebook,In a Relationship,5.8,7.6,3,10,6,Yes
+2914,25,Female,Graduate,India,LinkedIn,Single,13.2,7.0,4,6,6,Yes
+2915,28,Female,Graduate,India,Facebook,Divorced,7.4,8.1,4,9,2,Yes
+2916,23,Male,Undergraduate,China,Snapchat,In a Relationship,5.5,8.2,2,10,7,Yes
+2917,20,Female,Graduate,USA,Facebook,Single,14.0,4.9,5,1,6,Yes
+2918,25,Male,Graduate,Australia,Instagram,In a Relationship,6.0,8.7,3,10,5,No
+2919,26,Female,Undergraduate,Brazil,Twitter,Divorced,7.6,7.5,3,10,6,Yes
+2920,18,Female,Undergraduate,India,Twitter,Married,9.6,6.9,4,5,5,Yes
+2921,29,Female,Undergraduate,Australia,TikTok,Single,8.7,7.1,3,7,2,Yes
+2922,26,Male,PhD,Brazil,TikTok,Single,6.8,6.8,3,7,8,Yes
+2923,23,Female,Undergraduate,China,Facebook,Single,11.1,5.9,4,6,4,Yes
+2924,23,Male,High School,Australia,Twitter,Single,10.5,6.1,3,7,8,Yes
+2925,29,Male,Graduate,India,Instagram,Single,7.8,8.1,3,7,4,Yes
+2926,21,Male,Undergraduate,UK,LinkedIn,Single,12.0,6.3,4,6,5,Yes
+2927,18,Female,High School,Germany,Instagram,Divorced,9.9,6.8,3,9,4,Yes
+2928,27,Male,Undergraduate,Australia,Instagram,Married,7.6,6.9,3,8,6,Yes
+2929,25,Male,Undergraduate,Canada,Facebook,Divorced,12.6,5.4,4,5,9,Yes
+2930,19,Female,Graduate,Canada,Facebook,Divorced,10.4,4.3,2,4,7,Yes
+2931,29,Male,Undergraduate,Australia,Snapchat,Married,5.8,7.9,3,10,4,Yes
+2932,18,Female,Graduate,India,Instagram,Divorced,8.3,7.4,3,7,0,Yes
+2933,19,Male,Undergraduate,Japan,Instagram,In a Relationship,9.8,6.5,4,3,7,Yes
+2934,18,Male,High School,India,Facebook,Divorced,5.2,6.1,2,8,3,Yes
+2935,18,Female,PhD,China,Facebook,Single,8.7,8.5,3,9,7,Yes
+2936,26,Male,Undergraduate,India,Snapchat,In a Relationship,8.2,6.4,3,6,3,Yes
+2937,18,Male,Undergraduate,China,Snapchat,In a Relationship,9.7,6.8,3,3,6,Yes
+2938,21,Female,Undergraduate,Japan,TikTok,Married,6.9,6.3,2,5,4,Yes
+2939,27,Female,Graduate,UK,Twitter,Divorced,7.3,5.6,3,6,4,Yes
+2940,23,Female,Undergraduate,China,Instagram,Divorced,11.4,6.9,4,5,6,Yes
+2941,24,Male,Undergraduate,France,Instagram,In a Relationship,10.7,4.9,3,6,8,Yes
+2942,19,Male,Undergraduate,Canada,Snapchat,Divorced,10.0,6.7,3,7,1,Yes
+2943,23,Female,Undergraduate,Germany,Snapchat,Divorced,8.9,6.9,3,6,5,Yes
+2944,24,Female,Graduate,Canada,TikTok,Married,8.5,5.6,2,4,7,Yes
+2945,27,Female,Undergraduate,China,Twitter,In a Relationship,8.7,5.4,2,8,7,Yes
+2946,27,Female,Undergraduate,France,TikTok,Single,8.4,6.0,3,7,4,Yes
+2947,19,Female,Undergraduate,USA,Twitter,In a Relationship,10.4,5.8,4,7,0,Yes
+2948,19,Female,Undergraduate,UK,LinkedIn,Married,10.8,4.9,4,6,9,Yes
+2949,27,Male,Graduate,UK,Instagram,Married,5.8,6.0,3,9,3,Yes
+2950,24,Female,Undergraduate,USA,TikTok,Married,8.2,6.8,2,6,7,Yes
+2951,29,Male,PhD,Germany,Snapchat,Divorced,8.2,8.8,2,9,7,Yes
+2952,18,Male,Undergraduate,Japan,TikTok,In a Relationship,8.1,7.8,3,8,3,Yes
+2953,25,Female,Undergraduate,Brazil,LinkedIn,Divorced,7.3,7.1,3,8,5,Yes
+2954,28,Female,Graduate,France,TikTok,Divorced,7.6,8.0,3,6,1,Yes
+2955,20,Male,Undergraduate,China,Instagram,In a Relationship,9.3,7.8,3,7,7,Yes
+2956,28,Male,Graduate,Brazil,LinkedIn,Married,8.4,6.4,4,7,6,Yes
+2957,23,Male,PhD,Germany,Snapchat,Single,7.3,7.2,3,10,5,Yes
+2958,26,Female,High School,Japan,Snapchat,Single,10.3,7.4,4,7,6,Yes
+2959,23,Female,High School,UK,Facebook,In a Relationship,8.6,7.8,3,9,7,Yes
+2960,26,Male,Graduate,China,LinkedIn,In a Relationship,8.7,7.8,2,5,3,Yes
+2961,24,Male,Undergraduate,China,Facebook,Married,8.1,5.8,3,5,1,Yes
+2962,26,Female,Undergraduate,Japan,Facebook,In a Relationship,8.9,7.8,3,8,8,Yes
+2963,19,Male,High School,Canada,Instagram,In a Relationship,13.1,7.9,4,7,10,Yes
+2964,29,Female,High School,France,TikTok,Married,7.0,8.4,2,7,4,No
+2965,25,Non-binary,Graduate,Japan,Snapchat,Married,7.5,5.8,3,8,6,Yes
+2966,25,Male,Undergraduate,India,Snapchat,Divorced,6.9,5.6,3,6,3,Yes
+2967,19,Female,Undergraduate,India,TikTok,In a Relationship,9.7,7.0,4,6,9,Yes
+2968,29,Male,Undergraduate,Japan,Snapchat,Single,7.7,8.3,3,8,4,Yes
+2969,21,Male,Undergraduate,UK,TikTok,In a Relationship,9.5,6.8,4,9,9,Yes
+2970,28,Female,High School,Japan,LinkedIn,Single,8.9,6.4,3,8,3,Yes
+2971,24,Male,Graduate,Australia,Instagram,Single,9.5,6.5,2,9,5,Yes
+2972,28,Non-binary,High School,Germany,Instagram,Single,8.0,7.8,3,8,3,Yes
+2973,21,Female,Graduate,India,Instagram,Divorced,13.3,5.7,5,8,5,Yes
+2974,21,Male,Graduate,Brazil,TikTok,Married,10.8,6.9,4,7,3,Yes
+2975,23,Male,Undergraduate,Japan,TikTok,Married,6.8,6.8,2,7,7,Yes
+2976,27,Male,Undergraduate,India,Twitter,Divorced,5.1,6.3,1,7,6,Yes
+2977,23,Male,Undergraduate,Germany,Snapchat,Married,7.6,5.9,3,6,3,Yes
+2978,27,Male,Undergraduate,Germany,Snapchat,Divorced,8.5,7.3,3,7,6,Yes
+2979,20,Male,Graduate,Brazil,Twitter,In a Relationship,8.0,4.1,3,5,7,Yes
+2980,26,Male,Graduate,China,Twitter,Divorced,7.1,7.4,3,7,3,Yes
+2981,29,Female,Undergraduate,Australia,Instagram,Married,7.9,6.6,3,8,4,Yes
+2982,27,Female,Undergraduate,Japan,Twitter,Married,7.5,7.8,4,7,8,Yes
+2983,28,Female,Graduate,USA,TikTok,In a Relationship,3.9,8.0,2,6,6,Yes
+2984,19,Male,PhD,Japan,Facebook,Divorced,12.0,6.2,5,3,7,Yes
+2985,23,Male,Undergraduate,China,TikTok,In a Relationship,10.7,5.3,4,2,6,Yes
+2986,29,Female,Undergraduate,France,Twitter,Single,5.2,6.2,2,5,5,Yes
+2987,24,Female,Undergraduate,Canada,Snapchat,Divorced,8.9,6.0,3,5,3,Yes
+2988,29,Male,PhD,UK,TikTok,In a Relationship,5.6,8.0,2,7,8,Yes
+2989,26,Female,Undergraduate,China,Snapchat,In a Relationship,7.2,8.7,3,9,9,No
+2990,20,Female,Undergraduate,Germany,TikTok,Married,10.6,6.7,4,4,10,Yes
+2991,27,Female,Undergraduate,USA,Snapchat,Divorced,9.8,5.9,3,5,6,Yes
+2992,20,Male,Undergraduate,UK,LinkedIn,Single,11.2,5.8,3,3,1,Yes
+2993,24,Female,Undergraduate,India,TikTok,Single,9.3,6.2,3,5,4,Yes
+2994,21,Female,PhD,Japan,Snapchat,Divorced,12.0,7.2,5,7,10,Yes
+2995,25,Female,High School,UK,Facebook,Divorced,7.4,6.4,3,7,6,Yes
+2996,24,Female,Undergraduate,India,Instagram,In a Relationship,8.0,6.8,4,7,7,Yes
+2997,22,Female,High School,Canada,TikTok,Married,4.0,8.7,1,9,3,No
+2998,24,Female,Undergraduate,India,Facebook,Married,8.6,6.1,3,5,8,Yes
+2999,20,Male,Undergraduate,USA,Instagram,Married,10.8,6.9,3,6,4,Yes
+3000,29,Female,Undergraduate,Germany,TikTok,Divorced,8.4,7.6,4,8,4,Yes
